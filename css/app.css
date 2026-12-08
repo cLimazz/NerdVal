@@ -1,0 +1,519 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: 'Bahnschrift', 'Segoe UI', sans-serif;
+    background-color: #17191e;
+    color: #e5e7eb;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.app-shell {
+    min-height: 100vh;
+    background-color: #17191e;
+    color: #e5e7eb;
+}
+
+/* TÍTULOS */
+
+h1, h2, h3, h4 {
+    color: #f3f4f6;
+    font-weight: 600;
+}
+
+/* LINKS */
+
+a {
+    color: #c5a3ff;
+    text-decoration: none;
+}
+
+    a:hover {
+        color: #dfcaff;
+    }
+
+/* MENSAGENS DE ERRO DO BLAZOR */
+
+#blazor-error-ui {
+    color-scheme: dark;
+    background: #3b2020;
+    color: #ffffff;
+    bottom: 0;
+    box-shadow: 0 -1px 4px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem 0.7rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+    #blazor-error-ui .dismiss {
+        cursor: pointer;
+        position: absolute;
+        right: 0.75rem;
+        top: 0.5rem;
+    }
+
+/* ERROS DE COMPONENTES */
+
+.blazor-error-boundary {
+    background: #8b2525;
+    padding: 1rem;
+    color: white;
+}
+
+    .blazor-error-boundary::after {
+        content: "Ocorreu um erro.";
+    }
+
+/* LAYOUT PRINCIPAL DO NERDVAL */
+
+.nerdval-page {
+    min-height: 100vh;
+    padding: 24px;
+}
+
+
+/* CABEÇALHO */
+
+.nerdval-header {
+    position: relative;
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #333842;
+}
+
+    .nerdval-header h1 {
+        margin: 0;
+        color: #dfcaff;
+        font-size: 32px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+    }
+
+    .nerdval-header p {
+        margin: 7px 0 0;
+        color: #9ca3af;
+        font-size: 13px;
+        letter-spacing: 0.2px;
+    }
+
+.project-info {
+    position: absolute;
+    right: 0;
+    bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.project-patch {
+    color: #dfcaff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.project-author {
+    color: #9ca3af;
+    font-size: 11px;
+    letter-spacing: 0.2px;
+}
+
+
+.nerdval-layout {
+    display: grid;
+    grid-template-columns: 240px 280px minmax(0, 1fr);
+    gap: 16px;
+    height: calc(100vh - 120px);
+    min-height: 0;
+}
+
+
+/* PAINÉIS PRINCIPAIS */
+
+.agents-panel,
+.abilities-panel,
+.details-panel {
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+    padding: 20px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: #1f2229;
+    border: 1px solid #383d48;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.empty-state {
+    padding: 20px 10px;
+    color: #9ca3af;
+}
+
+    .empty-state h2 {
+        color: #e5e7eb;
+        font-size: 18px;
+    }
+
+.agent-heading {
+    margin-bottom: 20px;
+}
+
+    .agent-heading h2 {
+        margin: 0;
+    }
+
+    .agent-heading p {
+        margin: 6px 0 0;
+        color: #9ca3af;
+    }
+
+/* ADAPTAÇÃO PARA TELAS MENORES */
+
+@media (max-width: 900px) {
+    .nerdval-layout {
+        grid-template-columns: 200px minmax(0, 1fr);
+    }
+
+    .details-panel {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .nerdval-page {
+        padding: 12px;
+    }
+
+    .nerdval-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .details-panel {
+        grid-column: auto;
+    }
+}
+
+
+/* LISTA DE AGENTES */
+
+.agent-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+}
+
+    .agent-list li {
+        margin: 0;
+        padding: 0;
+    }
+
+.agent-item {
+    display: block;
+    width: 100%;
+    padding: 11px 14px;
+    text-align: left;
+    color: #d1d5db;
+    font-size: 14px;
+    background-color: #272b34;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+    .agent-item:hover {
+        background-color: #323744;
+        border-color: #454c5a;
+        color: #ffffff;
+    }
+
+    .agent-item.selected {
+        background-color: #343044;
+        border-color: #9b80d0;
+        color: #dfcaff;
+    }
+
+/* LISTA DE HABILIDADES */
+
+.ability-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+}
+
+    .ability-list li {
+        margin: 0;
+        padding: 0;
+    }
+
+.ability-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 14px;
+    color: #d1d5db;
+    text-align: left;
+    background-color: #272b34;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+    .ability-item:hover {
+        background-color: #323744;
+        border-color: #454c5a;
+        color: #ffffff;
+    }
+
+    .ability-item.selected {
+        background-color: #343044;
+        border-color: #9b80d0;
+        color: #dfcaff;
+    }
+
+.ability-name {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.ability-key {
+    flex-shrink: 0;
+    min-width: 32px;
+    padding: 4px 8px;
+    color: #c5a3ff;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    background-color: #3a3449;
+    border: 1px solid #55476e;
+    border-radius: 5px;
+}
+
+
+/* DETALHES DA HABILIDADE */
+
+.ability-details {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.ability-details-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #333842;
+}
+
+    .ability-details-header h2 {
+        margin: 0;
+        font-size: 22px;
+    }
+
+.ability-details-key {
+    flex-shrink: 0;
+    padding: 6px 12px;
+    color: #dfcaff;
+    font-size: 13px;
+    font-weight: 600;
+    background-color: #3a3449;
+    border: 1px solid #55476e;
+    border-radius: 6px;
+}
+
+.ability-media {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.ability-image,
+.ability-youtube {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 300px;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.ability-youtube {
+    width: 533px;
+    height: 300px;
+    border: none;
+}
+
+.ability-description p {
+    margin: 0;
+    color: #d1d5db;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.ability-section {
+    padding-top: 16px;
+    border-top: 1px solid #333842;
+}
+
+    .ability-section h3 {
+        margin: 0 0 14px;
+        color: #c5a3ff;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+.statistics-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+    .statistics-list li {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 10px 12px;
+        background-color: #272b34;
+        border-radius: 6px;
+        font-size: 15px;
+    }
+
+    .statistics-list strong {
+        color: #e5e7eb;
+    }
+
+    .statistics-list span {
+        color: #c5a3ff;
+        text-align: right;
+    }
+
+.ability-text {
+    margin: 0;
+    color: #d1d5db;
+    font-size: 16px;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+/* PESQUISA DE AGENTES */
+
+.agent-search {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+    .agent-search input {
+        width: 100%;
+        padding: 11px 12px;
+        color: #e5e7eb;
+        font-family: inherit;
+        font-size: 13px;
+        background-color: #272b34;
+        border: 1px solid #3b414d;
+        border-radius: 7px;
+        outline: none;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+        .agent-search input::placeholder {
+            color: #858b98;
+        }
+
+        .agent-search input:focus {
+            border-color: #9b80d0;
+            box-shadow: 0 0 0 2px rgba(155, 128, 208, 0.15);
+        }
+
+/* OCULTAR BARRAS DE ROLAGEM */
+
+.agents-panel,
+.abilities-panel,
+.details-panel {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+    .agents-panel::-webkit-scrollbar,
+    .abilities-panel::-webkit-scrollbar,
+    .details-panel::-webkit-scrollbar {
+        display: none;
+    }
+
+/* TELA INICIAL */
+
+.welcome-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 100%;
+    margin: 0 auto;
+    padding: 32px;
+    text-align: center;
+}
+
+    .welcome-state h2 {
+        margin: 0 0 20px;
+        color: #dfcaff;
+        font-size: 28px;
+        font-weight: 600;
+    }
+
+    .welcome-state p {
+        max-width: 600px;
+        margin: 0 0 16px;
+        color: #d1d5db;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .welcome-state span {
+        margin-top: 16px;
+        color: #a78bce;
+        font-size: 13px;
+    }
+
+
+
+
+
+
+
+

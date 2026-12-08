@@ -1,0 +1,279 @@
+{
+  "Name": "Miks",
+  "Role": "Controlador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Pulso M",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Miks equipa e arremessa um dispositivo chamado Pulso M, que emite ondas sonoras ao atingir uma superfície.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos por carga"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,71s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Vida do dispositivo",
+          "Value": "50 HP"
+        },
+        {
+          "Name": "Tempo de preparação até o primeiro pulso",
+          "Value": "1s"
+        },
+        {
+          "Name": "Quantidade de pulsos",
+          "Value": "3"
+        },
+        {
+          "Name": "Intervalo entre pulsos",
+          "Value": "2s"
+        },
+        {
+          "Name": "Raio da área de efeito",
+          "Value": "5,5m"
+        },
+        {
+          "Name": "Diâmetro da área de efeito",
+          "Value": "11m"
+        },
+        {
+          "Name": "Cura por pulso",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Cura contínua",
+          "Value": "6,67 HP/s"
+        },
+        {
+          "Name": "Concussão máxima por pulso",
+          "Value": "2s"
+        }
+      ],
+      "Limitations": "O dispositivo possui 50 HP e pode ser destruído por disparos antes de completar seus pulsos.\n\nO modo Cura também pode restaurar a vida dos inimigos atingidos. Portanto, é necessário cuidado ao posicionar o dispositivo.\n\nO modo Concussão também pode prejudicar aliados e o próprio Miks caso estejam dentro da área.\n\nO dispositivo emite apenas três pulsos e desaparece após o último.\n\nPrecisa atingir uma superfície horizontal adequada para funcionar.\n\nExiste um intervalo de 1 segundo antes do primeiro pulso, permitindo que os jogadores se afastem da área.\n\nSe o dispositivo for destruído, os pulsos restantes não serão emitidos.",
+      "Tips": "A habilidade possui dois modos, selecionados pelo disparo alternativo:\n- Cura: Emite pulsos que restauram vida dos jogadores atingidos.\n- Concussão: Emite pulsos que aplicam Concussão aos jogadores atingidos, prejudicando sua capacidade de combate.\n\nNão necessita de linha de visão; seus efeitos atravessam paredes e obstáculos.\n\nO dispositivo afeta jogadores dentro de sua área de alcance, podendo beneficiar aliados ou prejudicá-los dependendo do modo selecionado.\n\nUtilize o modo Cura em locais onde seus aliados estejam agrupados para recuperar a vida de vários jogadores.\n\nEscolha o modo Concussão antes de lançar o dispositivo para prejudicar adversários que estejam avançando ou defendendo uma posição.\n\nEvite utilizar o modo Cura em locais onde inimigos também possam aproveitar seus efeitos.\n\nProcure posicionar o Pulso M em locais protegidos, dificultando sua destruição antes dos três pulsos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Miks/Images/PulsoM.png",
+      "VideoUrl": "https://www.youtube.com/embed/J3DHLyRdviE?autoplay=1&mute=1&loop=1&playlist=J3DHLyRdviE&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Harmonia",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Miks equipa a Harmonia e pode selecionar um aliado para conceder a ele e a si mesmo dois benefícios: Estimulante de Combate e Aceleração (Haste).",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,3s"
+        },
+        {
+          "Name": "Tempo de ativação",
+          "Value": "0,1s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,3s"
+        },
+        {
+          "Name": "Duração dos benefícios",
+          "Value": "8s"
+        },
+        {
+          "Name": "Aumento da velocidade de disparo",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de recarga",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de recuperação",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de equipagem",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de movimento",
+          "Value": "10%"
+        },
+        {
+          "Name": "Renovação após eliminação",
+          "Value": "Sim, se ambos estiverem vivos"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        }
+      ],
+      "Limitations": "No modo principal, Miks precisa selecionar um aliado válido para compartilhar os benefícios.\n\nA habilidade beneficia somente Miks e um aliado por ativação.\n\nOs benefícios duram 8 segundos e precisam ser renovados por eliminações para permanecerem ativos.\n\nA renovação por eliminação depende de Miks e do aliado harmonizado permanecerem vivos.\n\nAo utilizar o disparo alternativo, Miks recebe os benefícios sozinho, mas não pode renovar sua duração por eliminações.\n\nA habilidade possui apenas uma carga e não retorna durante a rodada após ser utilizada.",
+      "Tips": "A habilidade também possui um modo alternativo que permite aplicar os benefícios somente em Miks, sem precisar selecionar um aliado.\n\nQuando Miks e o aliado harmonizado conseguem eliminações enquanto ambos permanecem vivos, a duração dos benefícios é renovada.\n\nUtilize a Harmonia em um aliado que esteja prestes a iniciar um confronto, permitindo que ambos recebam os benefícios.\n\nAproveite a renovação dos benefícios para manter o Estimulante de Combate e a Aceleração ativos durante sequências de eliminações.\n\nUtilize o disparo alternativo quando precisar dos benefícios sem depender de outro jogador.\n\nCombine a habilidade com aliados que possuem funções de entrada, aproveitando o aumento de velocidade para executar avanços mais agressivos.\n\nProcure ativar a habilidade próximo ao início de um confronto, evitando desperdiçar parte dos 8 segundos antes da luta.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Miks/Images/Harmonia.png",
+      "VideoUrl": "https://www.youtube.com/embed/5I7kWIB4iEE?autoplay=1&mute=1&loop=1&playlist=5I7kWIB4iEE&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Ressonância",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Miks equipa um mapa tático que permite selecionar locais para posicionar suas fumaças.",
+      "Statistics": [
+        {
+          "Name": "Cargas máximas",
+          "Value": "2"
+        },
+        {
+          "Name": "Cargas gratuitas por rodada",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo da carga adicional",
+          "Value": "100 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "1s"
+        },
+        {
+          "Name": "Quantidade máxima de fumaças por ativação",
+          "Value": "2"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "55,5m"
+        },
+        {
+          "Name": "Raio da fumaça",
+          "Value": "4,72m"
+        },
+        {
+          "Name": "Diâmetro da fumaça",
+          "Value": "9,44m"
+        },
+        {
+          "Name": "Duração total da fumaça",
+          "Value": "16,75s"
+        },
+        {
+          "Name": "Aviso de desaparecimento",
+          "Value": "2s antes"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "40s"
+        }
+      ],
+      "Limitations": "Miks só consegue selecionar locais dentro do alcance de 55,5m de seu mapa tático.\n\nPode selecionar no máximo dois locais por ativação.\n\nExiste um intervalo de aproximadamente 1 segundo antes da implantação das fumaças.\n\nOs locais selecionados recebem indicadores visuais e sonoros antes da formação das fumaças, permitindo que os inimigos percebam sua implantação.\n\nAs fumaças desaparecem após 16,75 segundos.\n\nAs fumaças bloqueiam a visão entre os jogadores, mas não impedem a passagem de projéteis e jogadores.\n\nApós utilizar uma carga, é necessário aguardar 40 segundos para recuperá-la.",
+      "Tips": "Utilizando o disparo principal, ele marca os locais desejados no mapa. Com o disparo alternativo, ativa as fumaças nos pontos selecionados, criando esferas de fumaça que bloqueiam a visão dos jogadores.\n\nÉ possível selecionar até dois locais para gerar fumaças simultaneamente, permitindo bloquear diferentes ângulos de visão com uma única ativação.\n\nUtilize as duas fumaças para bloquear diferentes posições defensivas e facilitar a entrada da equipe.\n\nMarque os locais antecipadamente e ative as fumaças quando sua equipe estiver pronta para avançar.\n\nGuarde uma carga para bloquear ângulos durante uma retomada de bombsite.\n\nUtilize as fumaças para impedir que adversários tenham visão direta de corredores e entradas importantes.\n\nEvite gastar as duas cargas em uma única situação quando uma fumaça for suficiente para alcançar seu objetivo.\n\nCombine as fumaças com habilidades de entrada e controle de território para reduzir os ângulos que os adversários conseguem defender.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Miks/Images/Ressonancia.png",
+      "VideoUrl": "https://www.youtube.com/embed/hhdG2SyHos8?autoplay=1&mute=1&loop=1&playlist=hhdG2SyHos8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Melodia Sísmica",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Miks equipa sua habilidade suprema e concentra energia sonora antes de lançar uma onda de Radiância Sônica à sua frente.",
+      "Statistics": [
+        {
+          "Name": "Pontos de ultimate",
+          "Value": "8"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "1,85s"
+        },
+        {
+          "Name": "Tempo de carregamento",
+          "Value": "1,6s"
+        },
+        {
+          "Name": "Duração da emissão da onda",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Ângulo da onda",
+          "Value": "60°"
+        },
+        {
+          "Name": "Alcance máximo da onda",
+          "Value": "40m"
+        },
+        {
+          "Name": "Altura máxima da onda",
+          "Value": "30m"
+        },
+        {
+          "Name": "Duração da Surdez",
+          "Value": "8s"
+        },
+        {
+          "Name": "Duração da Lentidão",
+          "Value": "8s"
+        },
+        {
+          "Name": "Dano",
+          "Value": "0"
+        }
+      ],
+      "Limitations": "Miks precisa de 1,6 segundo para carregar a habilidade antes de liberar a onda, criando uma oportunidade para os adversários reagirem.\n\nA habilidade é lançada à frente de Miks e depende da direção em que ele estiver mirando.\n\nA onda possui um ângulo de 60°, portanto não cobre todas as direções ao redor de Miks.\n\nA onda alcança até 40m, não atingindo adversários que estejam além dessa distância.\n\nA habilidade não causa dano aos jogadores.\n\nA onda também pode atingir aliados, aplicando seus efeitos negativos. É necessário cuidado para não prejudicar a própria equipe.\n\nApós utilizar a habilidade, Miks precisa de 1,85 segundo para concluir a transição de volta ao equipamento anterior.",
+      "Tips": "A onda avança em uma área frontal, empurrando os jogadores atingidos para trás e aplicando Surdez e Lentidão. O efeito pode atingir tanto inimigos quanto aliados, portanto é importante considerar a posição da equipe antes de utilizar a habilidade.\n\nDiferentemente de uma habilidade de dano direto, Melodia Sísmica é voltada ao controle de espaço e à interrupção dos avanços adversários.\n\nUtilize a onda antes de avançar para empurrar os defensores e dificultar sua reação.\n\nAproveite o alcance frontal para pressionar inimigos posicionados em corredores e passagens estreitas.\n\nUtilize a habilidade para desorganizar equipes adversárias que estejam avançando em conjunto.\n\nCoordene o uso com habilidades ofensivas da equipe para aproveitar o período em que os adversários estão sob Surdez e Lentidão.\n\nProcure utilizar a habilidade quando os adversários estiverem ocupados com outro confronto, reduzindo a oportunidade de reagirem ao carregamento.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Miks/Images/MelodiaSismica.png",
+      "VideoUrl": "https://www.youtube.com/embed/dvgxG8yE5Ck?autoplay=1&mute=1&loop=1&playlist=dvgxG8yE5Ck&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "Name": "Skye",
+  "Role": "Iniciador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Reflorescer",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Skye equipa um amuleto de cura e pode canalizar uma energia restauradora que recupera a vida dos aliados próximos.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "150 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Reserva total de cura",
+          "Value": "100 HP"
+        },
+        {
+          "Name": "Cura por segundo",
+          "Value": "20 HP/s"
+        },
+        {
+          "Name": "Cura por intervalo",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Intervalo entre aplicações",
+          "Value": "0,05s"
+        },
+        {
+          "Name": "Raio de alcance",
+          "Value": "18m"
+        },
+        {
+          "Name": "Duração",
+          "Value": "Até esgotar a reserva"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "18m"
+        }
+      ],
+      "Limitations": "Skye não pode utilizar Reflorescer para recuperar a própria vida.\n\nA habilidade exige linha de visão direta entre Skye e os aliados.\n\nAliados fora do raio de 18 metros não recebem cura.\n\nA reserva possui um limite total de 100 HP.\n\nA habilidade não recupera escudos.\n\nA cura não é instantânea: os pontos de vida são restaurados gradualmente.",
+      "Tips": "A habilidade funciona como uma aura ao redor de Skye: aliados dentro do alcance e na linha de visão recebem cura gradualmente. A habilidade utiliza uma reserva limitada de cura, que pode ser utilizada em diferentes momentos até ser completamente esgotada.\n\nDiferentemente da habilidade de cura da Sage, Reflorescer não permite que Skye cure a si mesma.\n\nA reserva só é consumida enquanto a habilidade está efetivamente curando aliados.\n\nÉ possível interromper a canalização e reutilizar a habilidade posteriormente, desde que ainda exista cura disponível.\n\nProcure curar vários companheiros próximos para aproveitar melhor a habilidade.\n\nPosicione-se em locais protegidos enquanto canaliza a cura.\n\nNão é necessário gastar toda a cura de uma vez. Você pode interromper a habilidade e guardar o restante.\n\nObstáculos entre Skye e os aliados impedem a aplicação da cura.\n\nApós um confronto, utilize Reflorescer para recuperar a vida dos aliados antes de avançar novamente.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Skye/Images/Reflorescer.png",
+      "VideoUrl": "https://www.youtube.com/embed/Gt8PU8Dtd3M?autoplay=1&mute=1&loop=1&playlist=Gt8PU8Dtd3M&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Predador Explosivo",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Skye equipa um amuleto que invoca um predador semelhante a um tigre-da-Tasmânia. Ao disparar, ela libera a criatura e assume o controle dela, podendo movimentá-la pelo cenário para explorar áreas e localizar inimigos.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,18s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Vida do predador",
+          "Value": "80 HP"
+        },
+        {
+          "Name": "Duração de controle",
+          "Value": "6s"
+        },
+        {
+          "Name": "Raio de visão",
+          "Value": "22,5m"
+        },
+        {
+          "Name": "Distância máxima do salto",
+          "Value": "12m"
+        },
+        {
+          "Name": "Raio da explosão",
+          "Value": "3,5m"
+        },
+        {
+          "Name": "Dano por impacto direto",
+          "Value": "30 HP"
+        },
+        {
+          "Name": "Duração da Concussão",
+          "Value": "2,5 a 4s"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        }
+      ],
+      "Limitations": "Skye permanece parada e vulnerável enquanto controla o predador.\n\nSe Skye receber dano durante o controle, a habilidade é encerrada antecipadamente.\n\nO predador possui apenas 80 HP e pode ser destruído pelos inimigos.\n\nA duração de controle é limitada a 6 segundos.\n\nO predador se movimenta pelo chão e não consegue voar ou atravessar obstáculos sólidos.\n\nO salto encerra o controle e consome o restante da duração da habilidade.\n\nSe o predador for destruído durante o salto, a explosão de Concussão não acontece.\n\nA explosão também pode afetar aliados, portanto é necessário cuidado ao utilizá-la próximo da equipe.\n\nO dano de 30 HP depende do impacto direto do predador durante o salto; a explosão de Concussão não causa dano adicional.",
+      "Tips": "Enquanto controla o Predador Explosivo, Skye pode utilizar o disparo para fazê-lo saltar para a frente. Ao aterrissar, ele libera uma explosão que causa Concussão nos jogadores próximos. Se atingir diretamente um inimigo durante o salto, também causa dano.\n\nA habilidade é especialmente útil para verificar posições, limpar ângulos e preparar a entrada da equipe.\n\nUtilize o predador para verificar corredores, entradas e posições onde inimigos possam estar escondidos.\n\nUtilize o salto quando identificar inimigos próximos, preparando a entrada dos seus companheiros.\n\nO salto encerra o controle, então explore o máximo possível antes de utilizá-lo.\n\nComo Skye fica vulnerável enquanto controla a criatura, procure uma posição segura antes de ativar a habilidade.\n\nA explosão também pode aplicar Concussão nos companheiros próximos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Skye/Images/PredadorExplosivo.png",
+      "VideoUrl": "https://www.youtube.com/embed/Xr7av1Dfh3E?autoplay=1&mute=1&loop=1&playlist=Xr7av1Dfh3E&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Luz Desbravadora",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Skye equipa um amuleto em formato de falcão e pode lançá-lo para a frente. Enquanto a ave estiver voando, ela consegue controlar sua direção e trajetória utilizando a mira.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos por carga"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,85s"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "18m/s"
+        },
+        {
+          "Name": "Duração máxima do falcão em voo",
+          "Value": "2s"
+        },
+        {
+          "Name": "Tempo de preparação para ativação do clarão",
+          "Value": "0,3s"
+        },
+        {
+          "Name": "Tempo para atingir potência máxima",
+          "Value": "0,75s"
+        },
+        {
+          "Name": "Duração do clarão",
+          "Value": "1 a 2,25s"
+        },
+        {
+          "Name": "Recarga das cargas",
+          "Value": "60s"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Limitado pela duração do voo"
+        }
+      ],
+      "Limitations": "Skye possui apenas duas cargas da habilidade.\n\nO falcão tem duração máxima de 2 segundos em voo.\n\nA trajetória do falcão é limitada por obstáculos do cenário.\n\nO clarão só afeta jogadores que estejam na linha de visão da detonação.\n\nAliados também podem ser cegados pela habilidade.\n\nSe Skye for suprimida, não poderá continuar controlando o falcão.",
+      "Tips": "Ao reutilizar a habilidade durante o voo, Skye transforma o falcão em um clarão que cega os jogadores que estiverem olhando em sua direção.\n\nQuando um inimigo é atingido pelo clarão, Skye recebe um sinal sonoro e uma confirmação de voz, permitindo informar à equipe que alguém foi afetado.\n\nA habilidade também pode cegar aliados, portanto é importante coordenar o momento da ativação.\n\nO falcão não pode mais ser destruído por disparos inimigos desde o Patch 5.07.\n\nA duração do clarão depende do tempo de voo antes da ativação: quanto mais tempo o falcão voar, maior será a duração do efeito, até atingir seu limite.\n\nControle o falcão para contornar paredes e surpreender inimigos posicionados em ângulos.\n\nO sinal sonoro e a confirmação de voz permitem identificar quando um inimigo foi atingido.\n\nDeixe o falcão voar por tempo suficiente para atingir a potência máxima do clarão.\n\nControle a trajetória para atingir jogadores em posições elevadas ou mais baixas.\n\nObserve a posição dos companheiros antes de detonar o falcão.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Skye/Images/LuzDesbravadora.png",
+      "VideoUrl": "https://www.youtube.com/embed/mcXno6HMDJM?autoplay=1&mute=1&loop=1&playlist=mcXno6HMDJM&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Rastreadores",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Skye equipa um amuleto e, ao ativá-lo, libera três rastreadores que procuram automaticamente os três inimigos mais próximos.",
+      "Statistics": [
+        {
+          "Name": "Quantidade de rastreadores",
+          "Value": "3"
+        },
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,55s"
+        },
+        {
+          "Name": "Vida de cada rastreador",
+          "Value": "120 HP"
+        },
+        {
+          "Name": "Duração máxima",
+          "Value": "15s"
+        },
+        {
+          "Name": "Duração da Visão Turva",
+          "Value": "3s"
+        },
+        {
+          "Name": "Raio de visão após Visão Turva",
+          "Value": "7,5m"
+        },
+        {
+          "Name": "Duração da Lentidão",
+          "Value": "5s"
+        },
+        {
+          "Name": "Redução de velocidade",
+          "Value": "60%"
+        },
+        {
+          "Name": "Dano",
+          "Value": "0"
+        }
+      ],
+      "Limitations": "A habilidade libera exatamente três rastreadores.\n\nCada rastreador possui 120 HP e pode ser destruído pelos inimigos.\n\nOs rastreadores se movimentam pelo chão e precisam contornar obstáculos para alcançar seus alvos.\n\nA duração máxima de funcionamento é de 15 segundos.\n\nSe um rastreador for destruído antes de alcançar seu alvo, não aplicará os efeitos.\n\nA habilidade não causa dano.",
+      "Tips": "Cada rastreador escolhe um alvo diferente e percorre o cenário em sua direção, tentando alcançá-lo. Quando consegue atingir o alvo, aplica Visão Turva e Lentidão, dificultando a visão e a movimentação do inimigo.\n\nOs rastreadores podem ser destruídos pelos adversários antes de alcançarem seus alvos. Por isso, a habilidade é muito útil para obter informações sobre posições inimigas e pressionar vários adversários simultaneamente.\n\nCada rastreador procura um inimigo diferente entre os três adversários mais próximos no momento da ativação.\n\nA Visão Turva e a Lentidão só são aplicadas quando o rastreador alcança o inimigo.\n\nUtilize Rastreadores para descobrir posições inimigas antes de iniciar uma entrada.\n\nComo são três rastreadores, a habilidade pode incomodar diferentes posições simultaneamente.\n\nOs inimigos recebem indicadores visuais de aproximação, o que pode revelar suas posições.\n\nQuando um rastreador alcançar um inimigo, utilize o momento para avançar enquanto ele estiver com a visão prejudicada.\n\nInimigos atentos podem destruir os rastreadores antes que eles atinjam seus alvos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Skye/Images/Rastreadores.png",
+      "VideoUrl": "https://www.youtube.com/embed/4nW_bMVxGVk?autoplay=1&mute=1&loop=1&playlist=4nW_bMVxGVk&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

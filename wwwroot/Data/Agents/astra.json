@@ -1,0 +1,223 @@
+{
+  "Name": "Astra",
+  "Role": "Controlador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Forma Astral",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "A Forma Astral permite que Astra entre em uma dimensão que reproduz o mapa inteiro visto de cima. Nesse estado, ela pode se movimentar livremente pelo plano astral e posicionar Estrelas, que podem ser utilizadas para ativar suas outras habilidades. Seu corpo físico permanece no local original.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "Statistics": [
+        {
+          "Name": "Duração do plano astral",
+          "Value": "Sem limite enquanto ativa"
+        },
+        {
+          "Name": "Estrelas disponíveis",
+          "Value": "Até 5"
+        },
+        {
+          "Name": "Custo por Estrela",
+          "Value": "150 créditos"
+        },
+        {
+          "Name": "Ativação das Estrelas",
+          "Value": "1,4 s após a queda das barreiras"
+        },
+        {
+          "Name": "Tempo de posicionamento",
+          "Value": "Aproximadamente 1,5 s"
+        },
+        {
+          "Name": "Alcance de posicionamento",
+          "Value": "Global (todo o mapa)"
+        },
+        {
+          "Name": "Recuperação após recolhimento",
+          "Value": "25 s"
+        },
+        {
+          "Name": "Recuperação na fase de compra",
+          "Value": "Imediata"
+        }
+      ],
+      "Limitations": "O corpo físico de Astra permanece imóvel no local onde entrou na Forma Astral, podendo receber dano de disparos e habilidades inimigas.\n\nAstra não consegue caminhar, correr, pular ou reposicionar seu corpo físico enquanto está nessa dimensão, embora possa movimentar sua representação astral livremente.\n\nPara utilizar Poço Gravitacional, Pulso Nova e Nebulosa, é necessário ter uma Estrela posicionada no mapa.\n\nA representação da Spike no plano astral é estática e não mostra o andamento do plant ou do desarme.",
+      "Tips": "Posicione as Estrelas durante a fase de compra para preparar os principais pontos do mapa antes do início dos confrontos.\n\nDistribua as Estrelas entre possíveis pontos de ataque, defesa e rotação, preservando opções para diferentes situações.\n\nNão transforme todas as Estrelas imediatamente. Uma das maiores vantagens da Astra é poder decidir posteriormente qual habilidade utilizar em cada uma.\n\nEvite permanecer muito tempo na dimensão astral durante os confrontos, pois seu corpo físico continua vulnerável.\n\nAstra consegue ouvir os sons próximos ao seu corpo físico enquanto está na Forma Astral.\n\nA localização da Spike pode ser visualizada durante a rodada, mas sua representação não mostra o progresso do plant ou do desarme.",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Astra/Images/FormaAstral.png",
+      "VideoUrl": "https://www.youtube.com/embed/K9XTubKhy0A?autoplay=1&mute=1&loop=1&playlist=K9XTubKhy0A&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+
+    {
+      "Name": "Poço Gravitacional",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Astra ativa uma Estrela posicionada no mapa, transformando-a em um Poço Gravitacional que atrai todos os jogadores dentro de sua área de efeito em direção ao centro. Após a atração, o poço explode, aplicando o efeito Vulnerável aos jogadores que ainda estiverem dentro de sua área.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Duração da atração",
+          "Value": "2 segundos"
+        },
+        {
+          "Name": "Duração do Vulnerável",
+          "Value": "2,5 segundos"
+        },
+        {
+          "Name": "Raio de alcance",
+          "Value": "4,75 metros"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "60 segundos"
+        },
+        {
+          "Name": "Multiplicador de dano recebido",
+          "Value": "2x"
+        }
+      ],
+      "Limitations": "Os jogadores fora do raio de 4,75 metros não são afetados.\n\nOs jogadores podem utilizar comandos de movimentação para resistir parcialmente à força gravitacional.\n\nSomente jogadores que permanecerem dentro da área quando o poço explodir recebem o efeito.\n\nApós a ativação, Astra precisa aguardar 60 segundos para recuperar a carga da habilidade.",
+      "Tips": "Posicione uma Estrela próxima à Spike e ative o Poço Gravitacional quando um adversário começar a desarmá-la para interromper o desarme da Spike. Em situações muito específicas, também pode atrapalhar o plant quando o jogador inimigo estiver plantando no limite do bomb.\n\nCorredores e entradas são excelentes locais para dificultar a movimentação dos adversários.\n\nCoordene a ativação com seus aliados para aproveitar os 2,5 segundos de vulnerabilidade e causar dano dobrado.\n\nComo existe um tempo de preparação de 1,25 segundo, procure ativar a habilidade prevendo onde os adversários estarão, em vez de esperar que já tenham atravessado a região.\n\nÉ necessário ter precauções quanto ao pulo de agentes dentro da área do poço gravitacional, pois mesmo que um jogador use uma habilidade de pulo, caso ele esteja na área de explosão será aplicado o efeito de Vulnerável.",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Astra/Images/PocoGravitacional.png",
+      "VideoUrl": "https://www.youtube.com/embed/ijfakEypNdI?autoplay=1&mute=1&loop=1&playlist=ijfakEypNdI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+
+    {
+      "Name": "Pulso Nova",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Astra ativa uma Estrela posicionada no mapa, transformando-a em um Pulso Nova. Após um breve período de preparação, a Estrela libera uma explosão de energia que aplica o efeito Concussão a todos os jogadores dentro de sua área de alcance, incluindo aliados e a própria Astra, caso estejam dentro da área.",
+      "Statistics": [
+        {
+          "Name": "Cargas máximas",
+          "Value": "1 por Estrela disponível"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "1 segundo"
+        },
+        {
+          "Name": "Raio de alcance",
+          "Value": "4,75 metros"
+        },
+        {
+          "Name": "Duração da Concussão",
+          "Value": "2,5 segundos"
+        },
+        {
+          "Name": "Recarga após ativação",
+          "Value": "60 segundos"
+        }
+      ],
+      "Limitations": "Jogadores que estiverem fora do raio de 4,75 metros não serão atingidos.\n\nJogadores completamente abaixo da área do Pulso Nova não são afetados pela explosão.\n\nA Concussão também afeta aliados e a própria Astra, caso estejam dentro da área.\n\nExiste um intervalo de 1 segundo entre a ativação e a explosão, permitindo que adversários atentos tentem escapar.\n\nA habilidade aplica exclusivamente o efeito de Concussão, não causando dano direto aos jogadores.\n\nApós a ativação, Astra precisa aguardar 60 segundos para recuperar a carga correspondente.",
+      "Tips": "Os jogadores atingidos sofrem redução severa na velocidade de movimentação e na cadência de tiro, além de terem sua visão prejudicada e ficarem impossibilitados de utilizar miras telescópicas ou a função de mira alternativa (ADS). O efeito dificulta significativamente a capacidade de reação e combate dos adversários.\n\nPosicione uma Estrela em entradas e corredores para dificultar a aproximação dos adversários.\n\nAtive o Pulso Nova antes de seus aliados avançarem sobre uma região ocupada por adversários.\n\nComo existe um segundo de preparação, procure ativar a Estrela em locais onde os adversários provavelmente estarão quando ocorrer a explosão.\n\nComunique a ativação e procure posicionar a Estrela de maneira que sua equipe não seja prejudicada pela Concussão.",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Astra/Images/PulsoNova.png",
+      "VideoUrl": "https://www.youtube.com/embed/qSeVBS7JNBE?autoplay=1&mute=1&loop=1&playlist=qSeVBS7JNBE&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+
+    {
+      "Name": "Nebulosa/Dissipar",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "A Astra utiliza uma Estrela posicionada no mapa para criar uma Nebulosa, uma cortina de fumaça esférica que bloqueia a visão dos jogadores e impede que enxerguem através dela.",
+      "Statistics": [
+        {
+          "Name": "Tecla secundária (Dissipar)",
+          "Value": "F"
+        },
+        {
+          "Name": "Utilizações",
+          "Value": "2"
+        },
+        {
+          "Name": "Tempo de preparação da Nebulosa",
+          "Value": "0,75 segundo"
+        },
+        {
+          "Name": "Duração da Nebulosa",
+          "Value": "14,25 segundos"
+        },
+        {
+          "Name": "Raio da fumaça",
+          "Value": "4,75 metros"
+        },
+        {
+          "Name": "Duração da fumaça do Dissipar",
+          "Value": "1 segundo"
+        },
+        {
+          "Name": "Recarga da Nebulosa",
+          "Value": "35 segundos"
+        },
+        {
+          "Name": "Recarga da Estrela após Dissipar",
+          "Value": "25 segundos"
+        }
+      ],
+      "Limitations": "Após utilizar uma Nebulosa, é necessário aguardar 35 segundos para recuperar sua utilização. As recargas acontecem sequencialmente.\n\nA fumaça convencional desaparece após 14,25 segundos.\n\nDissipar não recupera a Estrela imediatamente. Após recolhê-la, Astra precisa aguardar 25 segundos para posicioná-la novamente.\n\nDissipar cria apenas uma fumaça de 1 segundo, não substituindo a duração de uma Nebulosa convencional.\n\nA fumaça bloqueia a visão, mas não impede disparos ou projéteis de atravessarem sua área.\n\nJogadores dentro da fumaça continuam vulneráveis a ataques e habilidades.",
+      "Tips": "Utilize Nebulosas para impedir que adversários posicionados em locais estratégicos, como corredores e pontos elevados, tenham visão sobre seus aliados.\n\nQuando uma fumaça deixar de ser necessária, recolha sua Estrela para recuperá-la e utilizá-la em outro momento.\n\nUtilize Dissipar para criar uma fumaça temporária, fazendo com que os inimigos pensem que uma Nebulosa convencional foi ativada.\n\nCrie Nebulosas antes de seus aliados entrarem em um bomb, dificultando a visão dos defensores.\n\nNão utilize todas as Estrelas exclusivamente para fumaças. Preserve algumas para o Poço Gravitacional e o Pulso Nova.\n\nA Nebulosa apresenta sinais visuais e sonoros 1,5 segundo antes de desaparecer. Utilize esse aviso para preparar sua próxima ação.",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Astra/Images/NebulosaDissipar.png",
+      "VideoUrl": "https://www.youtube.com/embed/jeBjYnfstH0?autoplay=1&mute=1&loop=1&playlist=jeBjYnfstH0&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+,
+
+    {
+      "Name": "Divisa Cósmica",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Astra entra na Forma Astral e utiliza sua ultimate para selecionar dois pontos no mapa. Após confirmar os pontos, cria uma enorme barreira cósmica que conecta as duas extremidades selecionadas, atravessando o mapa de acordo com o posicionamento escolhido.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "7 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "2,67 segundos"
+        },
+        {
+          "Name": "Duração total efetiva",
+          "Value": "21 segundos"
+        },
+        {
+          "Name": "Tempo de desaparecimento",
+          "Value": "2,5 segundos"
+        },
+        {
+          "Name": "Bloqueio de disparos",
+          "Value": "Sim"
+        },
+        {
+          "Name": "Bloqueio de visão",
+          "Value": "Sim"
+        },
+        {
+          "Name": "Bloqueio de áudio",
+          "Value": "Completamente"
+        },
+        {
+          "Name": "Pode ser destruída",
+          "Value": "Não"
+        }
+      ],
+      "Limitations": "Exige 7 pontos de ultimate para ser habilitada.\n\nÉ necessário selecionar duas posições no mapa para determinar a orientação da barreira.\n\nProjéteis e diversas habilidades podem atravessar a barreira, mesmo quando disparos convencionais não conseguem.\n\nJogadores podem atravessar a Divisa Cósmica caminhando ou correndo.\n\nA barreira não causa dano, não aplica Concussão e não provoca Vulnerável.",
+      "Tips": "A barreira bloqueia completamente a passagem de disparos e sons entre seus dois lados, além de impedir a visão dos jogadores através dela. Entretanto, habilidades e projéteis que não dependem de impacto direto podem atravessá-la, permitindo que os jogadores continuem utilizando determinadas habilidades através da barreira. A Divisa Cósmica permanece ativa por um período limitado, oferecendo proteção para avanços, plantações da Spike, defesas e retakes.\n\nDesaparece após aproximadamente 21 segundos de duração efetiva.\n\nNão possui pontos de vida e não pode ser removida por disparos convencionais.\n\nJogadores de lados opostos não conseguem ouvir normalmente os sons produzidos do outro lado da barreira.\n\nPosicione a barreira para bloquear as principais linhas de visão dos defensores enquanto seus aliados realizam o plantio.\n\nDivida o bombsite para dificultar que os adversários defendam simultaneamente diferentes ângulos.\n\nUtilize a barreira para impedir que os adversários identifiquem movimentações, disparos e outras ações sonoras da sua equipe através dela.\n\nApesar de bloquear disparos e visão, ela não impede a passagem de jogadores. Um adversário pode atravessá-la e surpreender sua equipe.\n\nAcompanhe o tempo de duração e prepare sua equipe para a retomada das linhas de visão quando a barreira terminar.",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Astra/Images/DivisaCosmica.png",
+      "VideoUrl": "https://www.youtube.com/embed/lihMRcBH6DQ?autoplay=1&mute=1&loop=1&playlist=lihMRcBH6DQ&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+
+  ]
+}

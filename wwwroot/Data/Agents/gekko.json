@@ -1,0 +1,358 @@
+{
+  "Name": "Gekko",
+  "Role": "Iniciador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Glóbulo",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "A passiva permite que Gekko recupere suas criaturas depois que elas utilizam suas habilidades.",
+      "Statistics": [
+        {
+          "Name": "Tempo de permanência do Glóbulo",
+          "Value": "20s"
+        },
+        {
+          "Name": "Tempo para recolher o Glóbulo",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "15s"
+        },
+        {
+          "Name": "Habilidades recuperáveis",
+          "Value": "Mosh Pit, Wingman, Dizzy e Thrash"
+        },
+        {
+          "Name": "Recuperações de Thrash",
+          "Value": "1 vez"
+        }
+      ],
+      "Limitations": "O Glóbulo permanece disponível no chão por apenas 20 segundos.\n\nGekko precisa se aproximar e completar a interação para recuperá-lo.\n\nO recolhimento exige 1,5 segundo, deixando Gekko vulnerável durante o processo.\n\nApós recuperar uma criatura, é necessário aguardar 15 segundos para receber novamente sua carga.\n\nThrash só pode ser recuperada uma vez.\n\nSe Gekko não recuperar o Glóbulo dentro do tempo disponível, perderá a oportunidade de reutilizar aquela carga.\n\nOs Glóbulos podem ser recolhidos apenas pelo próprio Gekko.",
+      "Tips": "Após a utilização, as criaturas elegíveis se transformam em Glóbulos inativos e permanecem no chão. Gekko pode se aproximar e utilizar a tecla de interação para recolhê-los.\n\nDepois de recolhido, o Glóbulo concede novamente a carga da habilidade correspondente após um período de recarga.\n\nEssa mecânica permite que Gekko reutilize suas habilidades durante a mesma rodada, desde que consiga recuperar os Glóbulos.\n\nExceção: Thrash, sua ultimate, só pode ser recuperada uma vez.\n\nSempre que possível, recolha os Glóbulos após utilizar suas habilidades para recuperar cargas.\n\nEvite recolher Glóbulos em locais expostos aos inimigos.\n\nPlaneje o uso das criaturas considerando os 15 segundos necessários para recuperar uma habilidade.\n\nDê preferência às criaturas que serão mais úteis na próxima etapa da rodada.\n\nComo Thrash só pode ser recuperada uma vez, escolha cuidadosamente o momento de utilizar e recolher sua criatura.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Gekko/Images/Globulo.png",
+      "VideoUrl": "https://www.youtube.com/embed/2QHnHBvwz00?autoplay=1&mute=1&loop=1&playlist=2QHnHBvwz00&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Mosh Pit",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Gekko equipa Mosh, uma criatura explosiva que pode ser lançada como uma granada.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,9s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,85s"
+        },
+        {
+          "Name": "Tempo de preparação da explosão",
+          "Value": "3s"
+        },
+        {
+          "Name": "Raio interno",
+          "Value": "5,5m"
+        },
+        {
+          "Name": "Raio externo",
+          "Value": "6,2m"
+        },
+        {
+          "Name": "Dano contínuo",
+          "Value": "10 HP/s"
+        },
+        {
+          "Name": "Duração do dano contínuo",
+          "Value": "3s"
+        },
+        {
+          "Name": "Dano da explosão - Região interna",
+          "Value": "150 HP"
+        },
+        {
+          "Name": "Dano da explosão - Região externa",
+          "Value": "75 HP"
+        },
+        {
+          "Name": "Dano a aliados",
+          "Value": "Reduzido (Percentual não confirmado)"
+        },
+        {
+          "Name": "Aplicações de dano da explosão",
+          "Value": "3"
+        },
+        {
+          "Name": "Intervalo entre aplicações",
+          "Value": "0,1s"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "15s"
+        },
+        {
+          "Name": "Ricochetes",
+          "Value": "Sem limite fixo"
+        }
+      ],
+      "Limitations": "Possui apenas 1 carga inicialmente.\n\nMosh não pode ser controlado manualmente após o lançamento.\n\nA habilidade precisa tocar uma superfície horizontal para iniciar sua expansão.\n\nO dano contínuo e a explosão afetam aliados e o próprio Gekko, embora o dano contra aliados seja reduzido.\n\nOs adversários podem abandonar a área antes da explosão para evitar parte do dano.\n\nApós a utilização, é necessário recuperar o Glóbulo para obter novamente a habilidade.\n\nO Glóbulo desaparece se não for recolhido dentro de 20 segundos.",
+      "Tips": "Ao utilizar o disparo principal, Mosh é arremessado em uma trajetória mais longa. Com o disparo alternativo, Gekko realiza um lançamento por baixo, permitindo atingir locais mais próximos.\n\nAo tocar uma superfície horizontal, Mosh se divide em várias cópias, formando uma grande área circular de efeito. Essa região causa dano contínuo aos jogadores e, após um curto período de preparação, explode causando dano adicional.\n\nA explosão possui duas zonas de dano: uma região interna, que causa dano maior, e uma região externa, que causa dano reduzido.\n\nApós terminar sua utilização, Mosh se transforma em um Glóbulo que pode ser recuperado por Gekko.\n\nA região externa causa menos dano que a região interna.\n\nUtilize Mosh em locais onde inimigos costumam permanecer escondidos, obrigando-os a abandonar suas posições.\n\nArremesse Mosh sobre a Spike para dificultar ou impedir uma tentativa de desarme.\n\nUtilize a concussão do Wingman para dificultar a fuga dos inimigos enquanto Mosh causa dano.\n\nUtilize o disparo alternativo para atingir áreas próximas sem lançar a criatura muito longe.\n\nAproveite a grande área de efeito para bloquear passagens e impedir avanços adversários.\n\nSempre que possível, recolha o Glóbulo após a utilização para recuperar Mosh depois dos 15 segundos de recarga.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Gekko/Images/MoshPit.png",
+      "VideoPath": "Resources/Agents/Gekko/Videos/MoshPit.mp4",
+      "VideoUrl": "https://www.youtube.com/embed/B6L1_Vr8Vg4?autoplay=1&mute=1&loop=1&playlist=B6L1_Vr8Vg4&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Wingman",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Gekko equipa Wingman, uma de suas criaturas, e o envia para avançar pelo terreno.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Vida de Wingman",
+          "Value": "60 HP"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,9s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Velocidade de movimentação",
+          "Value": "6,3m/s"
+        },
+        {
+          "Name": "Duração máxima de busca",
+          "Value": "5s"
+        },
+        {
+          "Name": "Alcance máximo de detecção",
+          "Value": "15m"
+        },
+        {
+          "Name": "Distância necessária para atacar",
+          "Value": "6m"
+        },
+        {
+          "Name": "Tempo de preparação da Concussão",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Duração da Concussão",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "15s"
+        },
+        {
+          "Name": "Tempo de plantio da Spike",
+          "Value": "4s"
+        },
+        {
+          "Name": "Tempo de desarme da Spike",
+          "Value": "4s"
+        },
+        {
+          "Name": "Ricochetes",
+          "Value": "Sem limite fixo (Ricocheteia nas paredes)"
+        }
+      ],
+      "Limitations": "Wingman possui apenas 60 HP e pode ser destruído por disparos inimigos.\n\nSua busca por adversários dura no máximo 5 segundos quando não está executando uma ordem de plantio ou desarme.\n\nA detecção depende de seu campo de visão frontal.\n\nSe o inimigo sair do alcance de detecção durante a perseguição, Wingman pode interromper a perseguição.\n\nA Concussão também pode atingir aliados e o próprio Gekko caso estejam dentro da área da explosão.\n\nPara realizar o plantio, Gekko precisa estar carregando a Spike.\n\nWingman precisa alcançar fisicamente o local selecionado para plantar ou desarmar.\n\nSe for destruído durante o transporte da Spike, ela será deixada no local onde ele foi eliminado.",
+      "Tips": "Com o disparo principal, Wingman procura inimigos em sua área de detecção. Ao encontrar um adversário, ele corre em sua direção e, ao se aproximar, libera uma explosão que aplica Concussão nos inimigos atingidos.\n\nCom o disparo alternativo, Wingman pode executar duas funções especiais:\n- Plantio: Se Gekko estiver carregando a Spike, poderá selecionar um ponto válido do bombsite para que Wingman realize o plantio.\n- Desarme: Quando a Spike estiver plantada, Gekko poderá direcionar Wingman até ela para realizar o desarme.\n\nDurante seu deslocamento, Wingman consegue ricochetear nas paredes e em obstáculos, permitindo que percorra caminhos com mudanças de direção sem necessariamente parar ao encontrar uma superfície.\n\nAproveite os ricochetes nas paredes para enviar Wingman por corredores e ângulos indiretos, surpreendendo inimigos que não estejam diretamente à sua frente.\n\nDepois de concluir sua ação, atingir o limite de duração ou ser destruído, Wingman se transforma em um Glóbulo inativo, que pode ser recuperado por Gekko.\n\nDepois de concluir sua ação, transforma-se em Glóbulo e precisa ser recuperado para reutilização.\n\nUtilize Wingman para plantar a Spike enquanto você permanece em uma posição protegida, dando cobertura à criatura.\n\nAproveite a possibilidade de direcionar Wingman até a Spike para realizar o desarme enquanto você protege outra posição.\n\nEnvie Wingman antes de avançar para obrigar inimigos escondidos a revelar suas posições.\n\nUtilize Mosh Pit para dificultar que os inimigos destruam Wingman durante o plantio.\n\nUtilize Dizzy para prejudicar a visão dos adversários enquanto Wingman avança.\n\nEcolha o Glóbulo após a utilização para recuperar Wingman depois dos 15 segundos de recarga.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Gekko/Images/Wingman.png",
+      "VideoUrl": "https://www.youtube.com/embed/_BXblPCTmxI?autoplay=1&mute=1&loop=1&playlist=_BXblPCTmxI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Dizzy",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Gekko equipa Dizzy e a lança em direção à região desejada. Durante o voo, ela procura automaticamente inimigos dentro de seu campo de visão.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,9s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,85s"
+        },
+        {
+          "Name": "Tempo de preparação após lançamento",
+          "Value": "0,65s"
+        },
+        {
+          "Name": "Tempo de preparação para mirar no alvo",
+          "Value": "0,35s"
+        },
+        {
+          "Name": "Duração da atividade",
+          "Value": "1s"
+        },
+        {
+          "Name": "Vida da Dizzy",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Alcance máximo de detecção",
+          "Value": "45m"
+        },
+        {
+          "Name": "Raio da explosão de plasma",
+          "Value": "2,5m"
+        },
+        {
+          "Name": "Duração total da Cegueira",
+          "Value": "2s"
+        },
+        {
+          "Name": "Duração da Cegueira máxima",
+          "Value": "1s"
+        },
+        {
+          "Name": "Tempo de dissipação da Cegueira",
+          "Value": "1s"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "15s"
+        },
+        {
+          "Name": "Ricochetes",
+          "Value": "Sem limite fixo"
+        }
+      ],
+      "Limitations": "Possui apenas 1 carga.\n\nDizzy possui somente 20 HP e pode ser destruída pelos adversários.\n\nSua detecção depende da linha de visão: Inimigos escondidos atrás de obstáculos não serão identificados.\n\nA atividade de Dizzy dura apenas 1 segundo.\n\nA cegueira não é instantânea: O plasma precisa atingir o alvo para aplicar o efeito.\n\nA explosão de plasma possui um raio limitado de 2,5m.\n\nO plasma também pode atingir aliados e o próprio Gekko caso estejam próximos do alvo atingido.\n\nApós sua utilização, é necessário recuperar o Glóbulo para reutilizar Dizzy.\n\nA recarga após recolhimento é de 15 segundos.",
+      "Tips": "Ao identificar adversários, Dizzy dispara projéteis de plasma que explodem ao atingir seus alvos, aplicando Cegueira aos jogadores atingidos.\n\nO efeito cobre grande parte da tela dos adversários com plasma, dificultando sua visão. A cegueira possui intensidade máxima durante o primeiro segundo e desaparece gradualmente no segundo seguinte.\n\nDizzy pode atingir vários inimigos durante sua atividade. Ao terminar sua utilização ou ser destruída, transforma-se em um Glóbulo que Gekko pode recuperar.\n\nLance Dizzy antes de entrar em uma região para identificar inimigos escondidos.\n\nProcure atingir adversários próximos uns dos outros para aproveitar o raio de explosão do plasma.\n\nProcure lançar Dizzy em ângulos elevados ou locais que dificultem sua destruição\n\nRecolha o Glóbulo após a utilização para recuperar Dizzy depois dos 15 segundos de recarga.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Gekko/Images/Dizzy.png",
+      "VideoUrl": "https://www.youtube.com/embed/zIwb-i7_giU?autoplay=1&mute=1&loop=1&playlist=zIwb-i7_giU&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Thrash",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Gekko equipa Thrash, uma criatura que pode ser controlada diretamente após seu lançamento.",
+      "Statistics": [
+        {
+          "Name": "Pontos de ultimate",
+          "Value": "8"
+        },
+        {
+          "Name": "Vida de Thrash",
+          "Value": "180 HP"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,9s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Velocidade de movimentação",
+          "Value": "11,22m/s"
+        },
+        {
+          "Name": "Duração máxima de controle",
+          "Value": "6s"
+        },
+        {
+          "Name": "Alcance máximo de visão",
+          "Value": "20m"
+        },
+        {
+          "Name": "Distância do avanço final",
+          "Value": "13m"
+        },
+        {
+          "Name": "Duração do avanço final",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Raio da explosão",
+          "Value": "5m"
+        },
+        {
+          "Name": "Duração da Detenção",
+          "Value": "6s"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "15s"
+        },
+        {
+          "Name": "Recuperações por rodada",
+          "Value": "1"
+        }
+      ],
+      "Limitations": "Exige 8 pontos de ultimate.\n\nThrash possui 180 HP e pode ser destruída pelos adversários.\n\nEnquanto Gekko controla Thrash, seu próprio personagem permanece parado e vulnerável.\n\nA criatura possui alcance de visão limitado a 20 metros.\n\nO controle termina após 6 segundos, caso Gekko não utilize o avanço final.\n\nO avanço final possui distância limitada de 13 metros.\n\nA explosão possui raio de apenas 5 metros.\n\nA Detenção também afeta aliados e o próprio Gekko caso estejam dentro da área de explosão.\n\nThrash só pode ser recuperada uma vez por rodada.\n\nCaso não seja recuperada dentro dos 20 segundos de permanência do Glóbulo, ela desaparece.",
+      "Tips": "Ao utilizar o disparo principal, Gekko assume o controle de Thrash e passa a direcioná-la pelo terreno, podendo explorar posições inimigas sem precisar movimentar seu próprio personagem.\n\nDurante o controle, Gekko pode utilizar o disparo novamente para fazer Thrash avançar rapidamente em direção ao local desejado e explodir.\n\nA explosão aplica Detenção (Detain) aos jogadores atingidos dentro de sua área de efeito, impedindo que utilizem armas e habilidades e limitando severamente sua movimentação.\n\nApós terminar sua utilização, Thrash transforma-se em um Glóbulo que pode ser recuperado por Gekko. Entretanto, ela só pode ser recuperada uma vez por rodada.\n\nControle Thrash para explorar posições inimigas antes de sua equipe avançar.\n\nProcure atingir vários adversários com a explosão, facilitando a entrada de seus aliados.\n\nPeça cobertura aos aliados, pois seu personagem permanece vulnerável enquanto controla a criatura.\n\nUtilize o avanço final quando identificar uma oportunidade de atingir um inimigo, sem esperar necessariamente o término dos 6 segundos.\n\nRecolha o Glóbulo após a utilização para recuperar Thrash e aproveitar sua única reutilização por rodada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Gekko/Images/Thrash.png",
+      "VideoUrl": "https://www.youtube.com/embed/-wQD05Ga9B8?autoplay=1&mute=1&loop=1&playlist=-wQD05Ga9B8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

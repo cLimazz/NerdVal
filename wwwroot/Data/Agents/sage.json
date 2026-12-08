@@ -1,0 +1,263 @@
+{
+  "Name": "Sage",
+  "Role": "Sentinela",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Orbe de Barreira",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Sage equipa um orbe capaz de criar uma parede sólida de gelo, formada por quatro segmentos individuais.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "1,35s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Quantidade de segmentos",
+          "Value": "4"
+        },
+        {
+          "Name": "Comprimento de cada segmento",
+          "Value": "2,6m"
+        },
+        {
+          "Name": "Altura de cada segmento",
+          "Value": "1,5m"
+        },
+        {
+          "Name": "Comprimento total",
+          "Value": "10,4m"
+        },
+        {
+          "Name": "Vida inicial por segmento",
+          "Value": "400 HP"
+        },
+        {
+          "Name": "Vida fortalecida por segmento",
+          "Value": "600 HP"
+        },
+        {
+          "Name": "Tempo para fortalecimento",
+          "Value": "2s"
+        },
+        {
+          "Name": "Duração total",
+          "Value": "40s"
+        },
+        {
+          "Name": "Início da deterioração",
+          "Value": "Após 35s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "15m"
+        }
+      ],
+      "Limitations": "Cada segmento possui sua própria barra de vida e pode ser destruído individualmente.\n\nA parede precisa ter contato com uma superfície horizontal válida para formar cada segmento.\n\nCaso parte do posicionamento não tenha suporte adequado, determinados segmentos podem não aparecer.\n\nSe algum segmento surgir em contato com a Spike plantada, ele será destruído imediatamente.\n\nA parede desaparece após 40 segundos. Sua deterioração começa aos 35 segundos.\n\nA parede impede a passagem de jogadores e bloqueia a linha de visão, inclusive de aliados.\n\nA parede pode ser danificada ou destruída por habilidades capazes de causar dano aos objetos.\n\nA orientação precisa ser definida antes da implantação. Depois que a parede começa a surgir, não é possível alterar sua posição.",
+      "Tips": "Ao utilizar o disparo principal, Sage posiciona a parede no local indicado, fazendo com que os segmentos surjam do chão. A parede bloqueia a passagem de jogadores, projéteis e a linha de visão.\n\nApós sua formação, os segmentos começam com 400 HP cada e se fortalecem depois de um breve intervalo, alcançando 600 HP individualmente.\n\nSage também pode alterar a orientação da parede antes de posicioná-la, utilizando a reativação da habilidade ou mantendo o disparo alternativo para controlar sua rotação.\n\nOs segmentos começam com 400 HP e precisam permanecer intactos durante 2 segundos para alcançar 600 HP.\n\nUtilize a parede para impedir avanços inimigos e atrasar a entrada em determinados locais.\n\nCrie uma barreira para proteger companheiros enquanto plantam ou desarmam a Spike.\n\nUtilize a parede para alcançar posições superiores e criar ângulos inesperados.\n\nQuando possível, posicione a parede antes do confronto para permitir que os segmentos alcancem 600 HP.\n\nAproveite os quatro segmentos para bloquear corredores e separar adversários de seus companheiros.\n\nUtilize a rotação da parede para adaptar o bloqueio ao formato do ambiente.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Sage/Images/OrbeDeBarreira.png",
+      "VideoUrl": "https://www.youtube.com/embed/GEzoyAR3FXI?autoplay=1&mute=1&loop=1&playlist=GEzoyAR3FXI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Orbe de Lentidão",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Sage equipa um orbe de lentidão e o arremessa para a frente. Ao atingir uma superfície horizontal, o orbe se rompe e cria uma área coberta por cristais de radianita.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos por carga"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Tempo de preparação do projétil",
+          "Value": "Aproximadamente 0,5s"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "29m/s"
+        },
+        {
+          "Name": "Duração da área",
+          "Value": "7s"
+        },
+        {
+          "Name": "Raio da área",
+          "Value": "4,5m"
+        },
+        {
+          "Name": "Diâmetro da área",
+          "Value": "9m"
+        },
+        {
+          "Name": "Redução da velocidade de movimentação",
+          "Value": "50%"
+        },
+        {
+          "Name": "Redução da velocidade de avanço (dash)",
+          "Value": "50%"
+        }
+      ],
+      "Limitations": "O orbe é um projétil sujeito à gravidade e detona ao entrar em contato com uma superfície horizontal.\n\nA habilidade também afeta os companheiros de equipe, aplicando a mesma redução de velocidade.\n\nA área permanece ativa por 7 segundos e depois desaparece.\n\nO orbe não causa dano aos jogadores.\n\nUtilizar duas áreas simultaneamente não duplica a redução de velocidade.",
+      "Tips": "Os jogadores que entrarem nessa área sofrem Lentidão, reduzindo significativamente sua velocidade de movimentação. O efeito também reduz a velocidade de deslocamento durante saltos e a velocidade de avanços realizados por habilidades de movimentação.\n\nEnquanto estiverem sobre os cristais, os jogadores produzem sinais sonoros ao correr ou saltar, permitindo que sua movimentação seja percebida pelos adversários.\n\nA Lentidão reduz a velocidade de corrida, movimentação aérea e avanços realizados por habilidades.\n\nCorrer ou saltar sobre a área produz sinais sonoros perceptíveis, que podem denunciar a posição dos jogadores.\n\nUtilize o orbe em corredores e entradas para dificultar o avanço dos adversários.\n\nLance a habilidade em locais onde os inimigos precisam passar para alcançar o objetivo.\n\nCombine a Lentidão com habilidades de dano de seus companheiros para dificultar a fuga dos adversários.\n\nAproveite os sinais sonoros produzidos pelos jogadores que correm ou saltam sobre os cristais.\n\nUtilize o orbe para dificultar a perseguição de adversários durante uma retirada.\n\nAplique a Lentidão em locais onde adversários possam utilizar habilidades de avanço para surpreender sua equipe.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Sage/Images/OrbeDeLentidao.png",
+      "VideoUrl": "https://www.youtube.com/embed/fHuqTH_zrSQ?autoplay=1&mute=1&loop=1&playlist=fHuqTH_zrSQ&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Orbe de Cura",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Sage equipa um orbe de cura que pode ser utilizado de duas maneiras.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Duração da cura",
+          "Value": "5s"
+        },
+        {
+          "Name": "Cura em aliados",
+          "Value": "60 HP"
+        },
+        {
+          "Name": "Cura em Sage",
+          "Value": "100 HP"
+        },
+        {
+          "Name": "Cura por segundo em aliados",
+          "Value": "12 HP/s"
+        },
+        {
+          "Name": "Cura por segundo em Sage",
+          "Value": "20 HP/s"
+        },
+        {
+          "Name": "Tempo de recarga",
+          "Value": "45s"
+        }
+      ],
+      "Limitations": "A cura em aliados exige linha de visão direta entre Sage e o alvo.\n\nA cura é interrompida temporariamente quando o alvo recebe dano.\n\nA habilidade não recupera escudos, apenas vida.\n\nSage só pode utilizar uma carga por vez.\n\nO tempo de recarga é de 45 segundos.",
+      "Tips": "- Disparo principal: Mira em um aliado ferido para aplicar uma cura gradual.\n- Disparo alternativo: Enquanto estiver ferida, Sage pode utilizar o orbe para curar a si mesma.\n\nA cura é aplicada ao longo de 5 segundos. Se o alvo receber dano, o processo de cura é interrompido temporariamente.\n\nCure companheiros que sobreviveram a confrontos e precisam recuperar vida.\n\nProcure utilizar a habilidade quando o alvo não estiver recebendo disparos.\n\nO disparo alternativo permite recuperar até 100 HP.\n\nPosicione-se de maneira que consiga enxergar o aliado antes de tentar curá-lo.\n\nSe o aliado estiver prestes a receber dano novamente, pode ser melhor esperar uma oportunidade mais segura.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Sage/Images/OrbeDeCura.png",
+      "VideoUrl": "https://www.youtube.com/embed/ZI8IY1yEGOY?autoplay=1&mute=1&loop=1&playlist=ZI8IY1yEGOY&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Ressurreição",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Sage equipa sua habilidade de ressurreição e pode mirar no corpo de um aliado eliminado para trazê-lo de volta à vida.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "7 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "1s"
+        },
+        {
+          "Name": "Alcance máximo de ativação",
+          "Value": "12m"
+        },
+        {
+          "Name": "Tempo de canalização",
+          "Value": "2s"
+        },
+        {
+          "Name": "Animação de ressurreição",
+          "Value": "1,3s"
+        },
+        {
+          "Name": "Duração total da animação",
+          "Value": "3,3s"
+        },
+        {
+          "Name": "Invulnerabilidade do aliado ressuscitado",
+          "Value": "2s"
+        },
+        {
+          "Name": "Vida restaurada",
+          "Value": "100 HP"
+        },
+        {
+          "Name": "Escudos restaurados",
+          "Value": "0"
+        }
+      ],
+      "Limitations": "O corpo do aliado precisa estar dentro do alcance máximo de 12 metros.\n\nSage precisa manter a mira sobre o corpo do aliado para iniciar a ressurreição.\n\nSage fica vulnerável durante a canalização e pode ser eliminada antes de concluir a habilidade.\n\nO aliado ressuscitado retorna com 100 HP, mas não recupera os escudos que possuía antes de morrer.\n\nDurante a animação de retorno, o aliado não consegue se movimentar ou utilizar armas e habilidades imediatamente.\n\nApós retornar, o aliado possui 2 segundos de invulnerabilidade. Quando esse efeito termina, ele pode receber dano normalmente.",
+      "Tips": "Após iniciar a canalização, o aliado é envolvido por cristais de radianita e ressuscitado com a vida completamente restaurada. Durante parte da animação, o aliado permanece invulnerável, mas não consegue agir imediatamente.\n\nA habilidade custa 7 pontos de ultimate e possui alcance máximo de ativação de 12 metros. Esse alcance foi aumentado de 6 para 12 metros no Patch 11.04.\n\nEvite ressuscitar aliados quando houver inimigos com visão direta sobre o corpo.\n\nProcure paredes, barreiras ou posições protegidas para realizar a canalização.\n\nRessuscitar um companheiro que possui ultimate disponível pode mudar o resultado de uma rodada.\n\nO aliado ressuscitado pode utilizar os 2 segundos de proteção para se preparar e identificar ameaças.\n\nO aliado não recupera o controle imediatamente após ser ressuscitado. Considere esse intervalo antes de escolher o momento da habilidade.\n\nDesde o Patch 11.04, o alcance de ativação é de 12 metros, permitindo ressuscitar aliados de posições mais distantes.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Sage/Images/Ressurreicao.png",
+      "VideoUrl": "https://www.youtube.com/embed/Qxbu1VfV4Yg?autoplay=1&mute=1&loop=1&playlist=Qxbu1VfV4Yg&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

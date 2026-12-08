@@ -1,0 +1,311 @@
+{
+  "Name": "Sova",
+  "Role": "Iniciador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Drone Coruja",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Sova equipa um drone voador que pode ser lançado e controlado remotamente. Durante o controle, ele consegue sobrevoar o cenário e explorar posições inimigas sem que Sova precise se deslocar fisicamente.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "400 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,9s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,18s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Vida do drone",
+          "Value": "100 HP"
+        },
+        {
+          "Name": "Duração máxima",
+          "Value": "7s"
+        },
+        {
+          "Name": "Quantidade de dardos",
+          "Value": "Limitada pela duração"
+        },
+        {
+          "Name": "Recarga entre disparos",
+          "Value": "5s"
+        },
+        {
+          "Name": "Quantidade de pulsos de revelação",
+          "Value": "2"
+        },
+        {
+          "Name": "Duração de cada pulso de revelação",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Intervalo entre os pulsos",
+          "Value": "1,2s"
+        },
+        {
+          "Name": "Primeiro pulso após o impacto",
+          "Value": "1,6s"
+        }
+      ],
+      "Limitations": "Sova permanece parado e vulnerável enquanto controla o drone.\n\nSe Sova receber dano durante o controle, a utilização do drone é interrompida.\n\nO drone possui 100 HP e pode ser destruído pelos inimigos.\n\nA duração máxima de funcionamento é de 7 segundos.\n\nO drone produz ruído durante o voo, permitindo que inimigos próximos percebam sua presença.\n\nO dardo rastreador possui um intervalo de 5 segundos entre disparos.\n\nA revelação acontece em dois pulsos, não permanecendo ativa continuamente.\n\nO drone não causa dano aos inimigos.\n\nO drone não pode atravessar obstáculos sólidos.",
+      "Tips": "Consegue sobrevoar o cenário e explorar posições inimigas sem que Sova precise se deslocar fisicamente.\n\nEnquanto controla o drone, Sova pode disparar um dardo rastreador contra os adversários. Quando um inimigo é atingido, sua localização é revelada periodicamente por alguns segundos, permitindo que Sova e sua equipe acompanhem sua posição.\n\nO drone pode ser destruído pelos inimigos antes de terminar sua operação.\n\n Utilize o drone para verificar corredores, entradas e posições inimigas.\n\nProcure uma posição segura antes de controlar o drone, pois seu corpo permanece parado.\n\nTente atingir adversários que estejam defendendo posições estratégicas.\n\nA revelação permite acompanhar a movimentação do inimigo mesmo depois do impacto inicial.\n\nComo o drone possui apenas 7 segundos de duração, planeje sua trajetória antes de lançá-lo.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Sova/Images/DroneCoruja.png",
+      "VideoUrl": "https://www.youtube.com/embed/ORED8aJdKbw?autoplay=1&mute=1&loop=1&playlist=ORED8aJdKbw&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Flecha de Choque",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Sova equipa seu arco com uma flecha explosiva carregada de energia elétrica. Ao dispará-la, a flecha percorre uma trajetória e explode ao entrar em contato com uma superfície, causando dano aos jogadores próximos.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "150 créditos por carga"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de preparação do disparo",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Níveis de carregamento",
+          "Value": "3"
+        },
+        {
+          "Name": "Tempo para nível 1",
+          "Value": "0,333s"
+        },
+        {
+          "Name": "Tempo para nível 2",
+          "Value": "0,667s"
+        },
+        {
+          "Name": "Tempo para nível 3",
+          "Value": "1s"
+        },
+        {
+          "Name": "Ricochetes máximos",
+          "Value": "2"
+        },
+        {
+          "Name": "Dano máximo",
+          "Value": "75 HP"
+        },
+        {
+          "Name": "Dano mínimo",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Raio interno da explosão",
+          "Value": "1,5m"
+        },
+        {
+          "Name": "Raio externo da explosão",
+          "Value": "4m"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        }
+      ],
+      "Limitations": "A flecha pode ricochetear no máximo duas vezes.\n\nO carregamento influencia a trajetória e a distância percorrida pela flecha.\n\nA explosão pode causar dano a aliados e ao próprio Sova, embora o dano recebido por aliados seja reduzido.\n\nO dano diminui conforme o jogador se distancia do centro da explosão.\n\nA flecha pode ser interceptada por obstáculos e superfícies antes de alcançar o destino desejado.\n\nA habilidade não revela inimigos nem aplica efeitos de controle de grupo.",
+      "Tips": "A habilidade permite controlar a distância do disparo por meio do carregamento do arco. Também é possível configurar até dois ricochetes utilizando o disparo alternativo, fazendo com que a flecha mude de direção ao atingir superfícies.\n\nA explosão possui uma área de efeito: Jogadores mais próximos do centro recebem dano maior, enquanto aqueles próximos à borda recebem dano reduzido.\n\nA flecha explode ao entrar em contato com uma superfície após consumir os ricochetes configurados.\n\nO número de ricochetes precisa ser configurado antes do disparo.\n\nUtilize paredes e superfícies para atingir inimigos escondidos atrás de coberturas.\n\nUtilize níveis diferentes para ajustar a distância do disparo.\n\nMisture carregamento e ricochetes para criar trajetórias difíceis de prever.\n\nDispare contra locais onde vários inimigos estejam agrupados.\n\nA ameaça de dano pode obrigar inimigos a abandonar posições defensivas.\n\nA explosão também pode causar dano à sua equipe.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Sova/Images/FlechaDeChoque.png",
+      "VideoUrl": "https://www.youtube.com/embed/tQ9FCZ13Cvs?autoplay=1&mute=1&loop=1&playlist=tQ9FCZ13Cvs&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Flecha Rastreadora",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Sova equipa seu arco com uma flecha de reconhecimento que, ao atingir uma superfície, fixa-se no local e começa a emitir pulsos de sonar.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de preparação dos pulsos",
+          "Value": "0,667s"
+        },
+        {
+          "Name": "Níveis de carregamento",
+          "Value": "3"
+        },
+        {
+          "Name": "Tempo para nível 1",
+          "Value": "0,333s"
+        },
+        {
+          "Name": "Tempo para nível 2",
+          "Value": "0,667s"
+        },
+        {
+          "Name": "Tempo para nível 3",
+          "Value": "1s"
+        },
+        {
+          "Name": "Ricochetes máximos",
+          "Value": "2"
+        },
+        {
+          "Name": "Vida da flecha",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Raio de reconhecimento",
+          "Value": "30m"
+        },
+        {
+          "Name": "Quantidade de pulsos",
+          "Value": "2"
+        },
+        {
+          "Name": "Intervalo entre os pulsos",
+          "Value": "1,6s"
+        },
+        {
+          "Name": "Duração de cada revelação",
+          "Value": "0,75s"
+        },
+        {
+          "Name": "Duração total aproximada",
+          "Value": "3,2s"
+        },
+        {
+          "Name": "Tempo de recarga",
+          "Value": "50s"
+        }
+      ],
+      "Limitations": "A flecha possui apenas 20 HP e pode ser destruída pelos inimigos.\n\nO reconhecimento depende da linha de visão entre a flecha e o inimigo.\n\nInimigos protegidos por obstáculos que bloqueiem a visão não serão revelados.\n\nA flecha emite apenas dois pulsos de sonar.\n\nO raio de reconhecimento é limitado a 30 metros.\n\nA habilidade não causa dano.\n\nA flecha pode realizar no máximo dois ricochetes, configurados pelo disparo alternativo.\n\nApós ser utilizada, a habilidade precisa aguardar 50 segundos para ser recuperada.",
+      "Tips": "Os pulsos revelam a localização dos inimigos que estiverem dentro do alcance e na linha de visão da flecha. A revelação mostra a silhueta dos adversários por um breve período, permitindo que Sova e sua equipe acompanhem suas posições.\n\nAssim como na Flecha de Choque, Sova pode controlar a distância do disparo carregando o arco e configurar até dois ricochetes utilizando o disparo alternativo.\n\nDiferentemente da Flecha de Choque, a Flecha Rastreadora não causa dano, mas pode ser destruída pelos inimigos antes de completar seus pulsos de reconhecimento.\n\nO carregamento influencia a trajetória e a distância percorrida pela flecha.\n\nCada revelação dura aproximadamente 0,75 segundo.\n\nUtilize a flecha para verificar locais onde adversários possam estar escondidos.\n\nCombine os dois ricochetes com diferentes níveis de carregamento para alcançar ângulos inesperados.\n\nProcure superfícies menos expostas para dificultar sua destruição.\n\nCompartilhe as informações reveladas para preparar avanços e ataques.\n\nDispare a flecha antes de avançar por corredores ou áreas perigosas.\n\nEvite utilizar sempre as mesmas trajetórias, pois os inimigos podem aprender a localizar e destruir suas flechas.\n\nA revelação acontece em intervalos, portanto acompanhe os dois pulsos para obter o máximo de informação.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Sova/Images/FlechaRastreadora.png",
+      "VideoUrl": "https://www.youtube.com/embed/hJUUopLNeZg?autoplay=1&mute=1&loop=1&playlist=hJUUopLNeZg&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Fúria do Caçador",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Sova equipa seu arco com três disparos de energia de longo alcance capazes de atravessar paredes e outros obstáculos.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "3 disparos"
+        },
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "1s"
+        },
+        {
+          "Name": "Janela de utilização",
+          "Value": "6s"
+        },
+        {
+          "Name": "Tempo de preparação por disparo",
+          "Value": "1s"
+        },
+        {
+          "Name": "Intervalo entre disparos",
+          "Value": "2,125s"
+        },
+        {
+          "Name": "Dano por disparo",
+          "Value": "80 HP"
+        },
+        {
+          "Name": "Duração da revelação",
+          "Value": "1s"
+        },
+        {
+          "Name": "Alcance longitudinal",
+          "Value": "66m"
+        },
+        {
+          "Name": "Raio do disparo",
+          "Value": "1,76m"
+        },
+        {
+          "Name": "Recuo de Sova por disparo",
+          "Value": "1,5m"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "66m"
+        }
+      ],
+      "Limitations": "A habilidade possui exatamente três disparos.\n\nOs três disparos precisam ser utilizados dentro da janela de 6 segundos.\n\nSova fica vulnerável enquanto prepara e executa os disparos.\n\nDurante a execução, Sova não consegue se movimentar normalmente.\n\nCada disparo causa 80 HP de dano aos inimigos atingidos.\n\nA habilidade também pode causar dano a aliados e ao próprio Sova, mas o dano é reduzido.\n\nA revelação dos inimigos atingidos dura apenas 1 segundo e é exclusiva para Sova.\n\nOs disparos atravessam paredes e obstáculos, mas possuem alcance e largura limitados.\n\nA direção dos disparos precisa ser ajustada manualmente.",
+      "Tips": "Ao disparar, ele libera um poderoso raio de energia em linha reta na direção da mira, causando dano aos jogadores atingidos e revelando temporariamente a localização dos inimigos.\n\nA habilidade pode ser utilizada até três vezes durante sua janela de ativação. Sova consegue ajustar a direção dos disparos entre uma utilização e outra, permitindo atingir diferentes posições do cenário.\n\nOs inimigos atingidos são revelados exclusivamente para Sova, facilitando o acompanhamento de suas posições e permitindo que a equipe aproveite a pressão causada pela ultimate.\n\nUtilize a habilidade de reconhecimento para identificar posições inimigas antes de disparar a ultimate.\n\nDispare através de paredes para atingir inimigos escondidos atrás de coberturas.\n\nNão é necessário utilizar os três disparos na mesma posição. Ajuste a mira para acompanhar a movimentação dos adversários.\n\n Utilize a habilidade para obrigar inimigos a abandonar posições estratégicas.\n\nQuando atingir um inimigo, utilize a informação para ajustar o próximo disparo.\n\nOs raios também causam dano aos companheiros, então evite disparar quando eles estiverem na trajetória.\n\nComo existe uma janela limitada de utilização, procure identificar previamente as posições que deseja atingir.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Sova/Images/FuriaDoCacador.png",
+      "VideoUrl": "https://www.youtube.com/embed/1sCHLlyMtys?autoplay=1&mute=1&loop=1&playlist=1sCHLlyMtys&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

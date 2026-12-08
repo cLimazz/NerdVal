@@ -1,0 +1,295 @@
+{
+  "Name": "KAY/O",
+  "Role": "Iniciador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "FRAG/mento",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "KAY/O equipa um fragmento explosivo que pode ser lançado.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo de preparação após aterrissar",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Raio interno",
+          "Value": "1m"
+        },
+        {
+          "Name": "Raio externo",
+          "Value": "4m"
+        },
+        {
+          "Name": "Diâmetro total",
+          "Value": "8m"
+        },
+        {
+          "Name": "Quantidade de explosões",
+          "Value": "4"
+        },
+        {
+          "Name": "Intervalo entre explosões",
+          "Value": "1s"
+        },
+        {
+          "Name": "Duração total",
+          "Value": "4s"
+        },
+        {
+          "Name": "Dano por explosão (centro)",
+          "Value": "60 HP"
+        },
+        {
+          "Name": "Dano por explosão (borda)",
+          "Value": "25 HP"
+        },
+        {
+          "Name": "Dano total máximo",
+          "Value": "240 HP"
+        },
+        {
+          "Name": "Dano total mínimo",
+          "Value": "100 HP"
+        }
+      ],
+      "Limitations": "O fragmento precisa atingir uma superfície horizontal para iniciar sua sequência de explosões.\n\nO dano diminui conforme o jogador se afasta do centro da explosão.\n\nA sequência dura apenas 4 segundos, com uma explosão por segundo.\n\nPara receber os 240 HP de dano máximo, o jogador precisa permanecer na região central durante as quatro explosões.\n\nA habilidade também causa dano aos companheiros de equipe, mas com redução.",
+      "Tips": "O fragmento pode ser lançado de duas maneiras:\n- Disparo primário: Lança o fragmento em uma trajetória normal.\n- Disparo alternativo: Lança o fragmento por baixo, realizando um arremesso mais curto.\n\nAo atingir uma superfície horizontal, o fragmento gruda no chão e começa a explodir repetidamente, causando dano em uma área circular.\n\nCada explosão causa dano aos jogadores dentro da área. Quanto mais próximo do centro, maior o dano recebido.\n\nTambém pode causar dano a determinados objetos do mapa.\n\nUtilize FRAG/mento para impedir que inimigos permaneçam em posições importantes.\n\nLance o fragmento em locais fechados para dificultar a fuga dos adversários.\n\nProcure posicionar o fragmento próximo ao centro da área ocupada pelos inimigos para maximizar o dano.\n\nUtilize a habilidade antes de avançar com sua equipe, forçando os adversários a abandonar suas posições.\n\nAproveite o disparo alternativo para lançar o fragmento em distâncias menores e locais mais próximos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Kayo/Images/FRAGmento.png",
+      "VideoUrl": "https://www.youtube.com/embed/C094E6K-LNg?autoplay=1&mute=1&loop=1&playlist=C094E6K-LNg&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "GRANADA/clarão",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "KAY/O equipa uma granada de clarão que pode ser lançada.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos por carga"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo máximo até a detonação (primário)",
+          "Value": "1,6s"
+        },
+        {
+          "Name": "Tempo máximo até a detonação (alternativo)",
+          "Value": "1s"
+        },
+        {
+          "Name": "Tempo de detonação após ricochete",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Aviso visual e sonoro antes da explosão",
+          "Value": "0,3s"
+        },
+        {
+          "Name": "Duração máxima da Cegueira (primário)",
+          "Value": "2,25s"
+        },
+        {
+          "Name": "Duração máxima da Cegueira (alternativo)",
+          "Value": "2,25s"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        }
+      ],
+      "Limitations": "A granada só cega jogadores que estejam dentro da linha de visão da explosão.\n\nTambém pode cegar companheiros de equipe e o próprio KAY/O.\n\nO disparo primário demora até 1,6 segundo para explodir, permitindo que adversários reajam.\n\nO disparo alternativo possui uma trajetória mais curta, limitando a distância de lançamento.\n\nO disparo primário pode ricochetear, mas o aviso de 0,8 segundo permite que jogadores atentos reajam à explosão.\n\nA Cegueira pode durar até 2,25 segundos, mas sua duração efetiva depende da exposição do jogador ao clarão.\n\nPossui somente duas cargas por rodada e não pode ser recarregada.",
+      "Tips": "A granada de clarão pode ser lançada de duas maneiras:\n- Disparo primário: Lança a granada por cima, permitindo que ela percorra uma distância maior antes de explodir.\n- Disparo alternativo: Lança a granada por baixo, realizando um arremesso mais curto e com detonação mais rápida.\n\nAo explodir, a granada cega todos os jogadores que estiverem olhando em sua direção e dentro de sua linha de visão, incluindo aliados e o próprio KAY/O.\n\nNo disparo primário, a granada pode ricochetear em superfícies. Quando isso acontece, inicia uma contagem regressiva especial de 0,8 segundo antes da explosão, caso ainda não esteja próxima de detonar.\n\nUtilize o lançamento por baixo para realizar clarões rápidos em confrontos próximos.\n\nAproveite a trajetória mais longa para lançar a granada por cima de obstáculos.\n\nUtilize paredes para fazer a granada explodir fora do campo de visão inicial dos adversários.\n\nCombine a Cegueira com a entrada da equipe para aproveitar o breve período em que os adversários não conseguem enxergar.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Kayo/Images/GRANADAclarao.png",
+      "VideoUrl": "https://www.youtube.com/embed/rWsiNIHgM5E?autoplay=1&mute=1&loop=1&playlist=rWsiNIHgM5E&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "PONTO/zero",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "KAY/O equipa uma lâmina de supressão e a arremessa. Ao atingir uma superfície, ela fica presa e inicia uma preparação de 1 segundo. Depois, libera um pulso que atravessa terrenos e suprime os inimigos dentro do alcance.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de recarga",
+          "Value": "50 segundos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8 segundo"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,5 segundo"
+        },
+        {
+          "Name": "Vida da lâmina",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "1 segundo"
+        },
+        {
+          "Name": "Raio do pulso",
+          "Value": "15 metros"
+        },
+        {
+          "Name": "Diâmetro do pulso",
+          "Value": "30 metros"
+        },
+        {
+          "Name": "Duração da supressão",
+          "Value": "8 segundos"
+        }
+      ],
+      "Limitations": "Inimigos podem destruir a lâmina antes que ela complete a preparação. Ela possui apenas 20 HP.\n\nA equipe recebe informações sobre os agentes atingidos, mas não sobre suas posições exatas.\n\nExiste um intervalo de 1 segundo entre a lâmina atingir a superfície e liberar o pulso, dando aos inimigos uma oportunidade de destruí-la.\n\nInimigos fora do raio de 15 metros não são afetados.\n\nA habilidade não causa dano aos agentes.",
+      "Tips": "Os inimigos atingidos ficam impossibilitados de usar habilidades durante a supressão. KAY/O e seus aliados recebem uma indicação de quantos inimigos foram atingidos e quais agentes foram afetados, mas não recebem a localização exata deles.\n\nO pulso afeta somente inimigos, não KAY/O nem seus aliados.\n\nO pulso atravessa terrenos, permitindo atingir inimigos escondidos atrás de paredes e outras superfícies.\n\nUtilize a habilidade para descobrir quais agentes estão próximos de uma região, mesmo sem revelar suas posições.\n\nLance a lâmina antes de sua equipe avançar, dificultando que os inimigos utilizem habilidades defensivas.\n\nProcure superfícies que dificultem que os adversários encontrem e destruam a lâmina durante a preparação.\n\nCombine a supressão com as habilidades de entrada da equipe para reduzir as possibilidades de reação dos adversários.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Kayo/Images/PONTOzero.png",
+      "VideoUrl": "https://www.youtube.com/embed/I3rczayyIaI?autoplay=1&mute=1&loop=1&playlist=I3rczayyIaI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "ANULAR/cmd",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "KAY/O sobrecarrega seu núcleo com energia de radianita polarizada, emitindo pulsos de energia ao seu redor. Os inimigos atingidos por esses pulsos são suprimidos, ficando impossibilitados de utilizar habilidades temporariamente.",
+      "Statistics": [
+        {
+          "Name": "Pontos de ultimate",
+          "Value": "8"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "1s"
+        },
+        {
+          "Name": "Raio dos pulsos",
+          "Value": "42,5m"
+        },
+        {
+          "Name": "Diâmetro dos pulsos",
+          "Value": "85m"
+        },
+        {
+          "Name": "Quantidade de pulsos",
+          "Value": "5"
+        },
+        {
+          "Name": "Intervalo entre pulsos",
+          "Value": "3s"
+        },
+        {
+          "Name": "Duração da sobrecarga",
+          "Value": "12s"
+        },
+        {
+          "Name": "Duração da supressão por pulso",
+          "Value": "4s"
+        },
+        {
+          "Name": "Aumento da cadência de disparo",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de recarga",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de recuperação",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de equipagem",
+          "Value": "10%"
+        },
+        {
+          "Name": "Vida durante o estado derrubado",
+          "Value": "850 HP"
+        },
+        {
+          "Name": "Tempo máximo no estado derrubado",
+          "Value": "15s"
+        },
+        {
+          "Name": "Tempo de estabilização pelos aliados",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Tempo de reanimação",
+          "Value": "1,55s"
+        },
+        {
+          "Name": "Vida após ser reanimado",
+          "Value": "Até 100 HP"
+        },
+        {
+          "Name": "Escudo após ser reanimado",
+          "Value": "0"
+        }
+      ],
+      "Limitations": "A supressão atinge apenas inimigos dentro do raio de 42,5m no momento em que cada pulso é emitido.\n\nOs pulsos são emitidos a cada 3s, permitindo que os inimigos utilizem habilidades nos intervalos caso não estejam sob efeito da supressão.\n\nKAY/O não pode se mover, utilizar habilidades ou controlar livremente sua visão enquanto aguarda ser reanimado.\n\nOs aliados precisam estabilizá-lo antes que os 15 segundos terminem.\n\nOs aliados precisam permanecer próximos e realizar a reanimação, ficando vulneráveis durante o processo.\n\nSe KAY/O for o último integrante vivo da equipe, não poderá ser reanimado dessa maneira.\n\nKAY/O retorna com até 100 HP, sem escudo, e perde o estímulo de combate. Os pulsos restantes ainda podem ser emitidos.",
+      "Tips": "Durante a sobrecarga, KAY/O recebe um estímulo de combate que aumenta a cadência de disparo, a velocidade de recarga, a velocidade de recuperação e a velocidade de equipagem de armas.\n\nUma característica especial da habilidade ocorre quando KAY/O recebe dano letal durante a ultimate: Em vez de morrer imediatamente, ele é derrubado e entra em estado de instabilidade. Seus aliados podem estabilizá-lo e reanimá-lo antes que o tempo termine.\n\nUtilize o estímulo de combate para avançar contra os inimigos, aproveitando a maior velocidade de disparo e de equipagem de armas.\n\nProcure utilizar a ultimate em regiões com vários inimigos para limitar as possibilidades de uso de habilidades da equipe adversária.\n\nTente ser derrubado em uma posição protegida, dificultando que os inimigos impeçam seus aliados de realizar a reanimação.\n\nMesmo depois de ser derrubado e reanimado, os pulsos restantes continuam suprimindo os inimigos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Kayo/Images/ANULARcmd.png",
+      "VideoUrl": "https://www.youtube.com/embed/fVGFTSJq5Go?autoplay=1&mute=1&loop=1&playlist=fVGFTSJq5Go&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

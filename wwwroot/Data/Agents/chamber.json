@@ -1,0 +1,329 @@
+{
+  "Name": "Chamber",
+  "Role": "Sentinela",
+  "Description": "",
+  "Abilities": [
+
+    {
+      "Name": "Marca Registrada",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Chamber equipa uma armadilha que detecta adversários próximos. Ao identificar um inimigo visível dentro de seu alcance de detecção, o dispositivo inicia uma breve preparação e dispara um projétil contra o alvo.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1 segundo"
+        },
+        {
+          "Name": "Tempo para desequipar após o posicionamento",
+          "Value": "0,7 segundo"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "12 metros"
+        },
+        {
+          "Name": "Tempo de ativação inicial",
+          "Value": "2 segundos"
+        },
+        {
+          "Name": "Alcance de detecção",
+          "Value": "10 metros"
+        },
+        {
+          "Name": "Tempo de preparação antes do disparo",
+          "Value": "0,9 segundo"
+        },
+        {
+          "Name": "Vida da armadilha",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Raio da área de Lentidão",
+          "Value": "6 metros"
+        },
+        {
+          "Name": "Duração da Lentidão",
+          "Value": "4 segundos"
+        },
+        {
+          "Name": "Redução da velocidade de movimentação",
+          "Value": "50%"
+        },
+        {
+          "Name": "Tempo para recolher a armadilha",
+          "Value": "0,75 segundo"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "30 segundos"
+        },
+        {
+          "Name": "Dano",
+          "Value": "Não causa"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Sem limite de distância"
+        }
+      ],
+      "Limitations": "A armadilha precisa ser colocada em uma superfície válida e dentro do alcance de posicionamento de Chamber.\n\nApós ser posicionada, demora aproximadamente 2 segundos para ficar operacional.\n\nA armadilha precisa identificar um adversário visível dentro de seu alcance de detecção para iniciar o disparo.\n\nDepois de identificar um alvo, existe um intervalo de aproximadamente 0,9 segundo antes de disparar.\n\nA armadilha possui apenas 20 HP e pode ser destruída pelos adversários.\n\nA área de Lentidão também pode afetar Chamber e seus aliados caso estejam dentro dela.\n\nCaso Chamber recolha a armadilha, precisa aguardar 30 segundos para posicioná-la novamente.\n\nChamber possui apenas uma armadilha por rodada.",
+      "Tips": "Quando atinge o adversário, a armadilha desestabiliza o terreno ao redor dele, criando uma área que aplica Lentidão aos jogadores que permanecerem dentro dela.\n\nO dispositivo pode ser recolhido por Chamber para ser reposicionado em outro local. É uma habilidade de vigilância e controle de território, especialmente útil para proteger flancos, monitorar entradas e identificar tentativas de avanço dos adversários.\n\nPosicione a armadilha em entradas secundárias para identificar adversários tentando surpreender sua equipe.\n\nUtilize locais estratégicos para detectar movimentações inimigas sem precisar permanecer próximo.\n\nPosicione a armadilha em entradas importantes para receber informações sobre possíveis invasões.\n\nRecolha a armadilha quando sua equipe mudar de região e utilize-a para proteger uma nova posição.\n\nUtilize as informações fornecidas pela armadilha para preparar confrontos com a Headhunter ou outras armas de longo alcance.\n\nQuando a armadilha atingir um adversário, aproveite a redução de velocidade para facilitar disparos e impedir sua fuga.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Chamber/Images/MarcaRegistrada.png",
+      "VideoUrl": "https://www.youtube.com/embed/7aBdQ0Nnl_8?autoplay=1&mute=1&loop=1&playlist=7aBdQ0Nnl_8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+
+    {
+      "Name": "Caçador de Cabeças",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Chamber equipa uma pistola pesada personalizada que utiliza munição adquirida individualmente durante a fase de compra. A arma possui grande poder de fogo e precisão, sendo capaz de eliminar um adversário com um único disparo na cabeça, independentemente da distância.",
+      "Statistics": [
+        {
+          "Name": "Munição máxima",
+          "Value": "8 disparos"
+        },
+        {
+          "Name": "Custo por disparo",
+          "Value": "100 créditos"
+        },
+        {
+          "Name": "Custo para munição máxima",
+          "Value": "800 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,3 segundo"
+        },
+        {
+          "Name": "Intervalo entre disparos",
+          "Value": "0,25 segundo"
+        },
+        {
+          "Name": "Cadência de tiro",
+          "Value": "4 disparos por segundo"
+        },
+        {
+          "Name": "Dano na cabeça",
+          "Value": "159"
+        },
+        {
+          "Name": "Dano no corpo",
+          "Value": "55"
+        },
+        {
+          "Name": "Dano nas pernas",
+          "Value": "46"
+        },
+        {
+          "Name": "Multiplicador de dano na cabeça",
+          "Value": "2,9x"
+        },
+        {
+          "Name": "Multiplicador de dano nas pernas",
+          "Value": "0,85x"
+        },
+        {
+          "Name": "Ampliação da mira alternativa",
+          "Value": "1,5x"
+        },
+        {
+          "Name": "Alcance sem redução de dano",
+          "Value": "Sem redução por distância"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        },
+        {
+          "Name": "Dano a aliados",
+          "Value": "Não causa"
+        }
+      ],
+      "Limitations": "Chamber pode carregar no máximo 8 disparos, sem munição reserva.\n\nA habilidade não possui mecanismo de recarga. Depois de utilizar os disparos adquiridos, é necessário esperar outra fase de compra para adquirir mais munição.\n\nA estabilidade da arma diminui quando vários disparos são realizados rapidamente, especialmente após o segundo disparo consecutivo.\n\nA arma possui intervalo de aproximadamente 0,25 segundo entre disparos.\n\nO modo ADS possui ampliação de 1,5x, mas não transforma a arma em um rifle de precisão.\n\nApesar de não perder dano com a distância, isso não significa que os disparos atravessem qualquer obstáculo. A penetração depende das características das superfícies atingidas.",
+      "Tips": "A habilidade também possui um modo de mira alternativa (ADS), que permite utilizar uma mira telescópica com ampliação de 1,5x.\n\nO Caçador de Cabeças é especialmente útil em rodadas econômicas, permitindo que Chamber tenha acesso a uma arma secundária poderosa sem precisar comprar uma pistola convencional.\n\nUtilize o Caçador de Cabeças quando precisar economizar créditos sem abrir mão de uma arma secundária poderosa.\n\nComo a arma causa 159 de dano na cabeça, um único acerto pode eliminar adversários independentemente da distância.\n\nEvite disparar repetidamente sem precisão, pois a estabilidade diminui após disparos consecutivos.\n\nAproveite a ampliação de 1,5x para realizar disparos mais precisos em distâncias maiores.\n\nUtilize o teletransporte para realizar disparos de ângulos inesperados e reposicionar-se rapidamente.\n\nA ausência de redução de dano por distância permite enfrentar adversários em confrontos de longo alcance.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Chamber/Images/CacadorDeCabecas.png",
+      "VideoUrl": "https://www.youtube.com/embed/Y5ZjIqf_LJU?autoplay=1&mute=1&loop=1&playlist=Y5ZjIqf_LJU&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Rendezvous",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Chamber equipa uma âncora de teletransporte que pode ser posicionada no terreno. Enquanto estiver dentro do alcance da âncora, ele pode reativar a habilidade para se teletransportar instantaneamente até sua localização.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Quantidade de âncoras",
+          "Value": "1"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8 segundo"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "8,5 metros"
+        },
+        {
+          "Name": "Alcance máximo de ativação do teletransporte",
+          "Value": "18 metros"
+        },
+        {
+          "Name": "Vida da âncora",
+          "Value": "50 HP"
+        },
+        {
+          "Name": "Tempo total do teletransporte",
+          "Value": "1,3 segundo"
+        },
+        {
+          "Name": "Tempo de preparação do teletransporte",
+          "Value": "0,1 segundo"
+        },
+        {
+          "Name": "Tempo de chegada ao destino",
+          "Value": "1,2 segundo"
+        },
+        {
+          "Name": "Tempo para recolher a âncora",
+          "Value": "0,7 segundo"
+        },
+        {
+          "Name": "Recarga após utilizar o teletransporte",
+          "Value": "30 segundos"
+        },
+        {
+          "Name": "Recarga após recolher a âncora",
+          "Value": "30 segundos"
+        },
+        {
+          "Name": "Recarga após destruição da âncora",
+          "Value": "Não possui (indisponível pelo restante da rodada)"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Sem limite de distância para manter a âncora ativa"
+        }
+      ],
+      "Limitations": "Chamber precisa estar dentro de um raio de 18 metros da âncora para conseguir se teletransportar.\n\nA âncora precisa ser colocada em uma superfície válida e dentro do alcance máximo de posicionamento.\n\nA âncora possui 50 HP e pode ser destruída pelos adversários.\n\nCaso a âncora seja destruída, Chamber não poderá utilizá-la novamente naquela rodada.\n\nApós utilizar o teletransporte ou recolher a âncora, é necessário aguardar 30 segundos para utilizá-la novamente.\n\nExiste um pequeno intervalo antes da conclusão do teletransporte, durante o qual a habilidade pode ser interrompida por efeitos de supressão.\n\nO teletransporte produz um aviso sonoro na localização de saída e na localização de chegada, podendo revelar a movimentação de Chamber.\n\nChamber precisa estar em uma posição válida para realizar o teletransporte. Não basta estar dentro do alcance horizontal se a posição não permitir a ativação.",
+      "Tips": "A habilidade permite que Chamber realize jogadas agressivas e recue rapidamente para uma posição segura, sendo especialmente útil para conquistar ângulos de vantagem e escapar após realizar disparos.\n\nA âncora pode ser recolhida por Chamber e reposicionada posteriormente. Entretanto, caso seja destruída pelos adversários, ficará indisponível pelo restante da rodada.\n\nPosicione a âncora em um local seguro antes de avançar para obter ângulos inesperados contra os adversários.\n\nUtilize o teletransporte logo depois de realizar disparos para evitar que os inimigos consigam responder.\n\nProcure posicioná-la em locais difíceis de serem encontrados ou destruídos pelos adversários.\n\nUtilize a habilidade para alcançar posições em diferentes níveis de altura, desde que estejam dentro do alcance permitido.\n\nRecolha a âncora quando sua equipe mudar de região e coloque-a em uma nova posição estratégica.\n\nUtilize a pistola especial para realizar disparos agressivos e o teletransporte para escapar rapidamente.\n\nObserve o indicador visual que aparece quando Chamber está dentro da área de ativação da âncora.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Chamber/Images/Rendezvous.png",
+      "VideoUrl": "https://www.youtube.com/embed/kTyMVHDXMFI?autoplay=1&mute=1&loop=1&playlist=kTyMVHDXMFI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Tour de Force",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Tour de Force permite que Chamber invoque um rifle de precisão personalizado com capacidade de eliminar inimigos com um único disparo no tronco ou na cabeça.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de Ultimate"
+        },
+        {
+          "Name": "Munição",
+          "Value": "5 disparos"
+        },
+        {
+          "Name": "Reserva de munição",
+          "Value": "Nenhuma"
+        },
+        {
+          "Name": "Tempo de invocação",
+          "Value": "2,3 segundos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,667 segundo"
+        },
+        {
+          "Name": "Dano na cabeça",
+          "Value": "255"
+        },
+        {
+          "Name": "Dano no corpo",
+          "Value": "150"
+        },
+        {
+          "Name": "Dano nas pernas",
+          "Value": "127"
+        },
+        {
+          "Name": "Taxa de disparo",
+          "Value": "0,9 disparo por segundo"
+        },
+        {
+          "Name": "Intervalo entre disparos",
+          "Value": "1,111 segundo"
+        },
+        {
+          "Name": "Penetração de paredes",
+          "Value": "Alta"
+        },
+        {
+          "Name": "Ampliação da mira",
+          "Value": "2,5x a 5x"
+        },
+        {
+          "Name": "Raio da área de Lentidão",
+          "Value": "6 metros"
+        },
+        {
+          "Name": "Duração da Lentidão",
+          "Value": "4 segundos"
+        },
+        {
+          "Name": "Redução de movimento",
+          "Value": "50%"
+        },
+        {
+          "Name": "Tempo para desequipar sem munição",
+          "Value": "1 segundo"
+        }
+      ],
+      "Limitations": "O rifle possui apenas 5 disparos e não conta com munição reserva.\n\nA cadência é de aproximadamente um disparo a cada 1,111 segundos.\n\nA Lentidão só é criada quando Chamber elimina um inimigo com o rifle.\n\nSe o inimigo for eliminado muito acima do solo, a área de Lentidão pode não ser criada.\n\nA área de Lentidão também afeta Chamber e seus companheiros.\n\nA invocação inicial leva aproximadamente 2,3 segundos.",
+      "Tips": "Ao conseguir um abate com o rifle, uma área de Lentidão é criada no local onde o inimigo morreu, afetando todos os jogadores que entrarem nela, incluindo aliados.\n\nO rifle possui munição limitada, alta penetração de paredes e uma mira telescópica com ampliação ajustável.\n\nO dano no tronco e na cabeça elimina instantaneamente a maioria dos inimigos, independentemente de estarem com 100 ou 150 de vida.\n\nA alta penetração permite eliminar inimigos através de determinadas superfícies.\n\nComo existem apenas cinco munições, evite desperdiçar disparos em situações desfavoráveis.\n\nApós conseguir um abate, utilize a Lentidão criada para dificultar a aproximação dos inimigos.\n\nUtilize o teleporte para assumir posições agressivas e escapar rapidamente depois de conseguir um abate.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Chamber/Images/TourDeForce.png",
+      "VideoUrl": "https://www.youtube.com/embed/nuNpTgY2Oi4?autoplay=1&mute=1&loop=1&playlist=nuNpTgY2Oi4&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

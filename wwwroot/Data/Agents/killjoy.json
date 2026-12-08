@@ -1,0 +1,359 @@
+{
+  "Name": "Killjoy",
+  "Role": "Sentinela",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Nanoenxame",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Killjoy equipa uma granada de nanobots e a arremessa em direção ao local desejado. Ao tocar uma superfície horizontal, ela fica discretamente posicionada e pode ser ativada remotamente por Killjoy.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos por carga"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,74s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Vida da granada",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Atraso até o início do dano",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Raio da área de efeito",
+          "Value": "4,5m"
+        },
+        {
+          "Name": "Diâmetro da área de efeito",
+          "Value": "9m"
+        },
+        {
+          "Name": "Duração",
+          "Value": "5s"
+        },
+        {
+          "Name": "Dano por segundo",
+          "Value": "45 HP"
+        },
+        {
+          "Name": "Dano total máximo",
+          "Value": "180 HP"
+        },
+        {
+          "Name": "Aplicações de dano por segundo",
+          "Value": "45"
+        },
+        {
+          "Name": "Dano por aplicação",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Dano contra objetos",
+          "Value": "50% do dano normal"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Sem limite de distância"
+        }
+      ],
+      "Limitations": "A granada possui 20 HP e pode ser destruída pelos adversários antes de sua ativação.\n\nO enxame também causa dano aos aliados e à própria Killjoy, mas com redução. O percentual exato dessa redução não está confirmado.\n\nA granada precisa atingir uma superfície adequada para permanecer posicionada.\n\nO enxame não é ativado automaticamente quando um inimigo entra na área. Killjoy precisa acioná-lo.\n\nExiste um intervalo entre a ativação e o início do dano, permitindo que os jogadores tentem sair da área.\n\nEmbora fique discretamente posicionada, a granada pode ser identificada pelos adversários que se aproximarem suficientemente.",
+      "Tips": "Quando ativada, a granada libera um enxame de nanobots que causa dano contínuo a todos os jogadores dentro da área de efeito, incluindo aliados.\n\nPosicione as granadas em locais estratégicos para impedir avanços e dificultar a passagem dos adversários.\n\nCombine o Nanoenxame com o Robô de Alarme para aplicar Vulnerável aos inimigos e aumentar o dano recebido.\n\nUtilize o enxame próximo à Spike para dificultar ou impedir que os adversários realizem o desarme.\n\nEvite posicionar as granadas em locais muito evidentes, dificultando que os inimigos as encontrem antes da ativação.\n\nAproveite a possibilidade de ativar as granadas à distância para proteger posições enquanto permanece em outro local.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Killjoy/Images/Nanoenxame.png",
+      "VideoUrl": "https://www.youtube.com/embed/k10olIQBoMg?autoplay=1&mute=1&loop=1&playlist=k10olIQBoMg&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Robô de Alarme",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Killjoy equipa um pequeno robô de alarme e o posiciona no chão. Após ser colocado, ele fica camuflado e aguarda a aproximação de um inimigo.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,85s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,75s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "1,85s"
+        },
+        {
+          "Name": "Vida do robô",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "10m"
+        },
+        {
+          "Name": "Raio de detecção de inimigos",
+          "Value": "5,5m"
+        },
+        {
+          "Name": "Distância em que o robô se torna visível aos inimigos",
+          "Value": "7m"
+        },
+        {
+          "Name": "Distância necessária para alcançar o alvo e explodir",
+          "Value": "2,5m"
+        },
+        {
+          "Name": "Tempo de preparação inicial",
+          "Value": "1s"
+        },
+        {
+          "Name": "Tempo de alerta",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo de preparação após o alerta",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Duração da Vulnerabilidade",
+          "Value": "4s"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "40m"
+        },
+        {
+          "Name": "Tempo de reativação ao retornar ao alcance",
+          "Value": "2s"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "20s"
+        }
+      ],
+      "Limitations": "O Robô de Alarme possui apenas 20 HP e pode ser destruído pelos adversários.\n\nO robô é desativado quando Killjoy fica a mais de 40m dele. Ao retornar, precisa aguardar 2 segundos para voltar a funcionar.\n\nSe Killjoy for suprimida, o robô deixa de funcionar temporariamente.\n\nQuando Killjoy morre, o robô é desativado.\n\nEmbora fique camuflado após a implantação, pode ser identificado por inimigos que se aproximem a até 7m.\n\nO robô precisa detectar um inimigo dentro de seu alcance e não funciona como um sensor capaz de identificar adversários através de qualquer obstáculo.\n\nSó pode ser implantado em superfícies adequadas e dentro do alcance de posicionamento.\n\nApós ser recolhido, precisa aguardar 20 segundos para poder ser utilizado novamente.",
+      "Tips": "Quando detecta um adversário dentro de seu alcance, o robô se revela, persegue o alvo e explode ao alcançá-lo, aplicando Vulnerável aos inimigos atingidos pela explosão.\n\nKilljoy também pode recolher o robô manualmente para reposicioná-lo.\n\nPosicione o Robô de Alarme próximo a uma granada Nanoenxame. Quando um inimigo for perseguido pelo robô e receber Vulnerabilidade, ative a granada para aumentar a pressão sobre ele.\n\nUtilize o robô para monitorar entradas e passagens que não estejam sob sua visão direta.\n\nEvite locais muito expostos, nos quais os adversários possam identificar e destruir o robô facilmente.\n\nMantenha-se dentro dos 40m de alcance para garantir que o robô permaneça ativo.\n\nAproveite o aviso de ativação para identificar a aproximação de adversários, mesmo quando estiver olhando para outra direção.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Killjoy/Images/RoboDeAlarme.png",
+      "VideoUrl": "https://www.youtube.com/embed/P_MX74i6w7k?autoplay=1&mute=1&loop=1&playlist=P_MX74i6w7k&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Torreta",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Killjoy equipa uma torreta automática e a posiciona em uma superfície adequada. Após ser implantada, ela monitora uma área em formato de cone de 100° e dispara automaticamente contra inimigos que entram em seu campo de visão.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,1s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "2,7s"
+        },
+        {
+          "Name": "Vida da Torreta",
+          "Value": "100 HP"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "4,5m"
+        },
+        {
+          "Name": "Ângulo de detecção",
+          "Value": "100°"
+        },
+        {
+          "Name": "Alcance de detecção",
+          "Value": "45m"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "40m"
+        },
+        {
+          "Name": "Tempo de preparação para disparo",
+          "Value": "0,75s"
+        },
+        {
+          "Name": "Disparos por rajada",
+          "Value": "3"
+        },
+        {
+          "Name": "Intervalo entre disparos",
+          "Value": "0,083s"
+        },
+        {
+          "Name": "Intervalo entre rajadas",
+          "Value": "1s"
+        },
+        {
+          "Name": "Ciclo completo de disparo",
+          "Value": "1,25s"
+        },
+        {
+          "Name": "Dano por disparo (0–20m)",
+          "Value": "8 HP"
+        },
+        {
+          "Name": "Dano por rajada (0–20m)",
+          "Value": "24 HP"
+        },
+        {
+          "Name": "Dano por disparo (20–35m)",
+          "Value": "6 HP"
+        },
+        {
+          "Name": "Dano por rajada (20–35m)",
+          "Value": "18 HP"
+        },
+        {
+          "Name": "Dano por disparo (acima de 35m)",
+          "Value": "4 HP"
+        },
+        {
+          "Name": "Dano por rajada (acima de 35m)",
+          "Value": "12 HP"
+        },
+        {
+          "Name": "Lentidão por disparo",
+          "Value": "50%"
+        },
+        {
+          "Name": "Tempo de reativação após retornar ao alcance",
+          "Value": "2s"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "20s"
+        },
+        {
+          "Name": "Recarga após destruição",
+          "Value": "45s"
+        }
+      ],
+      "Limitations": "A Torreta possui 100 HP e pode ser destruída pelos adversários.\n\nKilljoy precisa permanecer a até 40m da Torreta. Ao ultrapassar essa distância, ela é desativada.\n\nAo retornar ao alcance de funcionamento, a Torreta precisa de 2 segundos para voltar a operar.\n\nA Torreta é desativada quando Killjoy morre ou sofre supressão.\n\nA Torreta só dispara contra alvos dentro de seu cone de detecção de 100° e que estejam em sua linha de visão.\n\nSó pode ser implantada em superfícies horizontais adequadas e dentro do alcance de posicionamento.",
+      "Tips": "A Torreta dispara rajadas de três projéteis, causando dano que varia conforme a distância do alvo. Killjoy pode alterar a direção para a qual a Torreta está voltada ou recolhê-la para reposicioná-la.\n\nA habilidade é gratuita e possui uma única carga.\n\nSe for destruída, a habilidade retorna após 45 segundos. Se for recolhida manualmente, retorna após 20 segundos.\n\nPosicione a Torreta em entradas e corredores para receber avisos sobre inimigos que estejam avançando.\n\nUtilize a Torreta para vigiar uma direção enquanto você concentra sua atenção em outra.\n\nAproveite a possibilidade de girar a Torreta para ajustar seu campo de visão sem precisar recolhê-la.\n\nCombine a Torreta com o Nanoenxame para criar armadilhas e dificultar o avanço dos adversários.\n\nOs disparos aplicam 50% de lentidão, dificultando a movimentação dos inimigos atingidos.\n\nPosicione a Torreta em locais nos quais os adversários tenham dificuldade para destruí-la rapidamente.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Killjoy/Images/Torreta.png",
+      "VideoUrl": "https://www.youtube.com/embed/jjk42fxPSs0?autoplay=1&mute=1&loop=1&playlist=jjk42fxPSs0&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Confinamento",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Killjoy equipa um dispositivo de contenção e o instala no chão. Após sua ativação, ele começa a emitir uma área esférica de energia que se expande ao redor do dispositivo.",
+      "Statistics": [
+        {
+          "Name": "Pontos de ultimate",
+          "Value": "9"
+        },
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,15s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,52s"
+        },
+        {
+          "Name": "Vida do dispositivo",
+          "Value": "200 HP"
+        },
+        {
+          "Name": "Raio da área de contenção",
+          "Value": "32,5m"
+        },
+        {
+          "Name": "Diâmetro da área de contenção",
+          "Value": "65m"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "13s"
+        },
+        {
+          "Name": "Atraso do pulso após preparação",
+          "Value": "0,15s"
+        },
+        {
+          "Name": "Duração da Detenção",
+          "Value": "8s"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Não se aplica"
+        }
+      ],
+      "Limitations": "O dispositivo possui 200 HP e pode ser destruído pelos adversários antes de liberar o pulso.\n\nOs inimigos possuem 13 segundos para localizar e destruir o dispositivo ou sair da área de contenção.\n\nApenas inimigos que estiverem dentro do raio de 32,5m no momento da ativação do pulso serão detidos.\n\nO dispositivo emite sinais sonoros e visuais durante a preparação, alertando os inimigos sobre sua ativação.\n\nPrecisa ser instalado em uma superfície adequada e não pode ser colocado em qualquer distância de Killjoy.\n\nO efeito impede os inimigos atingidos de utilizar armas, habilidades e equipamentos, mas não os elimina automaticamente.",
+      "Tips": "Quando os 13 segundos de preparação terminam, o dispositivo libera um pulso que aplica Detenção a todos os inimigos dentro de sua área de alcance.\n\nOs inimigos atingidos ficam impossibilitados de utilizar armas, habilidades ou equipamentos durante o efeito. O dispositivo pode ser destruído pelos adversários antes de completar sua preparação.\n\nUtilize o Confinamento para obrigar os adversários a abandonar posições defensivas ou arriscar serem detidos.\n\nInstale-o em locais protegidos, dificultando que os inimigos o destruam durante os 13 segundos de preparação.\n\nUtilize a habilidade para facilitar a entrada em um bombsite ou impedir que os adversários permaneçam próximos à Spike.\n\nCombine o Confinamento com o Nanoenxame para controlar as rotas de fuga e dificultar a movimentação dos inimigos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Killjoy/Images/Confinamento.png",
+      "VideoUrl": "https://www.youtube.com/embed/hT0nCuA7QoI?autoplay=1&mute=1&loop=1&playlist=hT0nCuA7QoI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

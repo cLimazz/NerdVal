@@ -1,0 +1,259 @@
+{
+  "Name": "Veto",
+  "Role": "Sentinela",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Travessia",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "EQUIPE um vórtice. DISPARE para posicioná-lo no chão. Enquanto estiver dentro do alcance e olhando para o vórtice, ATIVE para se teleportar até ele. Durante a FASE DE COMPRA, o vórtice pode ser recolhido e REPOSICIONADO.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo por carga",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Vida do vórtice",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,5 s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "20 m"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "30 m"
+        },
+        {
+          "Name": "Tempo para armar após posicionamento",
+          "Value": "0,75 s"
+        },
+        {
+          "Name": "Tempo de preparação do teletransporte",
+          "Value": "1 s"
+        },
+        {
+          "Name": "Tempo de chegada após preparação",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Duração total do teletransporte",
+          "Value": "1,6 s"
+        }
+      ],
+      "Limitations": "O vórtice pode ser destruído pelos inimigos, possuindo 20 HP.\n\nVeto precisa estar dentro do raio de funcionamento de 30 metros e olhando em direção ao vórtice para realizar o teletransporte.\n\nO posicionamento só pode ser feito em superfícies horizontais consideradas válidas pelo jogo.\n\nO teletransporte possui um breve período de preparação, durante o qual Veto ainda pode ser eliminado.\n\nO vórtice pode ser recolhido e reposicionado somente durante a Fase de Compra.",
+      "Tips": "A habilidade permite que Veto prepare um ponto de teletransporte no chão e retorne a ele posteriormente, desde que esteja dentro do alcance e olhando diretamente para o vórtice.\n\nPosicione o vórtice em locais protegidos dos disparos inimigos para evitar que seja destruído antes de sua utilização.\n\nUtilize a habilidade para criar rotas de fuga e retornar rapidamente a posições defensivas.\n\nDurante a Fase de Compra, aproveite a possibilidade de recolher e reposicionar o vórtice para adaptar sua estratégia.\n\nLembre-se de que o alcance de funcionamento é de 30 metros, então evite se afastar demais do dispositivo.\n\nO teletransporte emite sinais sonoros na posição inicial e na posição de chegada, podendo revelar sua movimentação aos inimigos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Veto/Images/Travessia.png",
+      "VideoUrl": "https://www.youtube.com/embed/WMRz6f7stqM?autoplay=1&mute=1&loop=1&playlist=WMRz6f7stqM&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Imobilidade",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "EQUIPE um fragmento viscoso da sua mutação. DISPARE para lançá-lo. O fragmento é acionado com o impacto no chão, criando uma armadilha que prende os inimigos no lugar. Inimigos presos sofrem Surdez e Deterioração. Inimigos podem destruir a armadilha antes da ativação.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Vida da armadilha",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,5 s"
+        },
+        {
+          "Name": "Tempo para armar após o impacto",
+          "Value": "1,5 s"
+        },
+        {
+          "Name": "Raio de detecção de inimigos",
+          "Value": "6,6 m"
+        },
+        {
+          "Name": "Duração dos efeitos",
+          "Value": "4,5 s"
+        },
+        {
+          "Name": "Deterioração aplicada",
+          "Value": "75 HP"
+        },
+        {
+          "Name": "Recuperação da deterioração",
+          "Value": "4,5 s"
+        }
+      ],
+      "Limitations": "A armadilha pode ser destruída pelos inimigos antes de ser ativada, possuindo apenas 20 HP.\n\nA ativação depende da presença de inimigos visíveis dentro do raio de detecção.\n\nA armadilha precisa terminar seu tempo de preparação após o impacto antes de começar a detectar inimigos.\n\nOs inimigos atingidos ficam presos no local, mas ainda podem utilizar suas armas enquanto estiverem sob o efeito.",
+      "Tips": "A Imobilidade é uma armadilha arremessável que se torna camuflada após pousar. Quando um inimigo visível entra em seu alcance de detecção, ela é ativada, prendendo-o e aplicando efeitos negativos.\n\nA habilidade pode ser recuperada durante a Fase de Compra.\n\nPosicione a armadilha em passagens estreitas e locais onde os inimigos tenham pouca liberdade de movimentação.\n\nUtilize a habilidade para proteger entradas e impedir avanços inesperados dos adversários.\n\nCombine a Imobilidade com outras habilidades de dano para aproveitar os inimigos presos na armadilha.\n\nLembre-se de que a armadilha fica camuflada após pousar, dificultando sua identificação pelos adversários.\n\nEvite posicioná-la em locais muito expostos, pois os inimigos podem destruí-la antes da ativação.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Veto/Images/Imobilidade.png",
+      "VideoUrl": "https://www.youtube.com/embed/MGWKKgKyxB0?autoplay=1&mute=1&loop=1&playlist=MGWKKgKyxB0&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Interceptador",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "EQUIPE o Interceptador. DISPARE para posicioná-lo no local determinado. Depois de posicionado, REPITA para ativar. Uma vez ativado, ele destruirá qualquer utilitário que ricochetearia em um jogador e/ou que seria destruído naturalmente por tiros. Inimigos podem destruir o Interceptador.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Recarga após utilização",
+          "Value": "45 s"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "20 s"
+        },
+        {
+          "Name": "Vida do dispositivo",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,7 s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "7 m"
+        },
+        {
+          "Name": "Tempo de deslocamento até o local",
+          "Value": "0,35 s"
+        },
+        {
+          "Name": "Tempo de preparação após posicionamento",
+          "Value": "0,5 s"
+        },
+        {
+          "Name": "Tempo de ativação",
+          "Value": "0,5 s"
+        },
+        {
+          "Name": "Duração ativa",
+          "Value": "9 s"
+        },
+        {
+          "Name": "Raio de funcionamento",
+          "Value": "18 m"
+        },
+        {
+          "Name": "Dano por disparo",
+          "Value": "100"
+        },
+        {
+          "Name": "Frequência de disparos",
+          "Value": "8 por segundo"
+        },
+        {
+          "Name": "Intervalo entre disparos",
+          "Value": "0,125 s"
+        },
+        {
+          "Name": "Atraso para selecionar novo alvo",
+          "Value": "0,2 s"
+        }
+      ],
+      "Limitations": "O Interceptador possui apenas 20 HP e pode ser destruído pelos inimigos.\n\nO dispositivo precisa ter linha de visão para atingir os utilitários detectados.\n\nNão destrói todas as habilidades inimigas. Seu funcionamento é limitado a utilitários que podem ser destruídos por tiros ou que ricocheteariam em jogadores.\n\nAlguns utilitários só podem ser atingidos em condições específicas, como quando estão revelados ou durante sua trajetória de lançamento.\n\nO dispositivo emite um sinal sonoro enquanto aguarda ativação, podendo revelar sua posição.\n\nApós ser ativado, permanece funcionando por 9 segundos e depois desaparece.",
+      "Tips": "O Interceptador é um dispositivo defensivo que, quando ativado, detecta e ataca utilitários inimigos válidos dentro de seu alcance e linha de visão. Ele não neutraliza indiscriminadamente todas as habilidades: Seu funcionamento depende do tipo de utilitário.\n\nPosicione o Interceptador em locais protegidos, mas que ofereçam boa linha de visão para as entradas do bomb.\n\nAtive-o quando houver maior probabilidade de utilização de habilidades inimigas, evitando desperdiçar sua duração.\n\nUtilize o dispositivo para proteger equipamentos defensivos importantes, como a Torreta da Killjoy.\n\nCombine o Interceptador com outras armadilhas para dificultar a execução dos ataques adversários.\n\nLembre-se de que o dispositivo pode ser recolhido, permitindo reposicioná-lo e recuperá-lo após 20 segundos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Veto/Images/Interceptador.png",
+      "VideoUrl": "https://www.youtube.com/embed/2kTxD5991aI?autoplay=1&mute=1&loop=1&playlist=2kTxD5991aI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Evolução",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "INSTANTANEAMENTE comece a sofrer uma mutação completa, recebendo Estímulo de Combate, regeneração e IMUNIDADE a todas as formas de efeitos negativos.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "7 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "1 s"
+        },
+        {
+          "Name": "Regeneração de vida",
+          "Value": "40 HP por segundo"
+        },
+        {
+          "Name": "Velocidade de equipar",
+          "Value": "+10%"
+        },
+        {
+          "Name": "Velocidade de disparo",
+          "Value": "+10%"
+        },
+        {
+          "Name": "Velocidade de recarga",
+          "Value": "+10%"
+        },
+        {
+          "Name": "Velocidade de recuperação",
+          "Value": "+10%"
+        },
+        {
+          "Name": "Duração",
+          "Value": "Até ser eliminado ou a rodada terminar"
+        }
+      ],
+      "Limitations": "A transformação possui um tempo de preparação de aproximadamente 1 segundo, durante o qual Veto ainda pode ser eliminado.\n\nA regeneração não impede que Veto seja eliminado caso receba dano suficiente em um curto intervalo.\n\nA imunidade não protege contra disparos de armas. Ela protege contra danos de habilidades e efeitos negativos.",
+      "Tips": "Ao ativar a Evolução, Veto passa por uma transformação que aprimora suas capacidades de combate, regenera sua vida continuamente e o torna imune a efeitos negativos e danos de habilidades.\n\nA Evolução não concede invulnerabilidade contra tiros, portanto Veto ainda precisa utilizar cobertura e movimentação durante os confrontos.\n\nAtive a Evolução antes de iniciar confrontos importantes para aproveitar os bônus de combate.\n\nAproveite a regeneração para recuperar vida durante confrontos prolongados.\n\nUtilize a imunidade para enfrentar agentes que dependem de efeitos negativos, como lentidão, concussão e supressão.\n\nCombine os bônus de velocidade de disparo e equipar para obter vantagem em duelos diretos.\n\nNão confunda imunidade a habilidades com invulnerabilidade: Tiros continuam causando dano normalmente.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Veto/Images/Evolucao.png",
+      "VideoUrl": "https://www.youtube.com/embed/d_9CDez0qLY?autoplay=1&mute=1&loop=1&playlist=d_9CDez0qLY&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

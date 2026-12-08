@@ -1,0 +1,255 @@
+{
+  "Name": "Waylay",
+  "Role": "Duelista",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Saturação",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Waylay equipa um aglomerado de luz prismática e o lança em direção ao local desejado. Ao tocar o chão, o aglomerado permanece por um breve instante e explode, aplicando o efeito negativo Retenção aos jogadores próximos.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Tempo de desequipar",
+          "Value": "0,3 s"
+        },
+        {
+          "Name": "Tempo de permanência antes da explosão",
+          "Value": "0,6 s"
+        },
+        {
+          "Name": "Raio da explosão",
+          "Value": "6 m"
+        },
+        {
+          "Name": "Duração da Retenção",
+          "Value": "3 s"
+        },
+        {
+          "Name": "Tempo máximo no ar antes de cair",
+          "Value": "1 s"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "29 m/s"
+        },
+        {
+          "Name": "Alcance máximo de lançamento",
+          "Value": "45 m"
+        },
+        {
+          "Name": "Dano causado",
+          "Value": "0 HP"
+        }
+      ],
+      "Limitations": "A habilidade exige que Waylay a equipe antes de lançá-la. Não pode mais ser utilizada instantaneamente.\n\nO aglomerado precisa tocar uma superfície horizontal para iniciar a preparação da explosão.\n\nSe permanecer no ar, o projétil começa a cair verticalmente após aproximadamente 1 segundo.\n\nA explosão possui um raio de 6 metros, portanto jogadores fora dessa área não são afetados.\n\nA Retenção dura apenas 3 segundos.\n\nO efeito também pode atingir Waylay e seus aliados.\n\nA habilidade não causa dano diretamente.\n\nA Retenção não impede completamente os inimigos de atirar ou utilizar habilidades; ela prejudica a movimentação e o manuseio das armas.\n\nA habilidade não pode mais ser lançada instantaneamente durante um avanço ou como reação imediata ao contato com um adversário.",
+      "Tips": "A Retenção provoca uma desaceleração intensa, prejudicando tanto a movimentação quanto o manuseio das armas dos jogadores atingidos.\n\nDurante o efeito, os adversários sofrem redução na velocidade de movimento, velocidade de disparo, velocidade de recarga, velocidade de equipar armas e recuperação do recuo. Também têm sua capacidade de salto prejudicada.\n\nA habilidade pode afetar todos os jogadores próximos à explosão, incluindo Waylay e seus aliados.\n\nUtilize a Saturação antes de entrar em um confronto. A Retenção prejudica a capacidade de reação dos adversários, criando uma oportunidade para Waylay e sua equipe avançarem.\n\nCombine a habilidade com Velocidade da Luz (Q). Lance a Saturação na posição dos defensores e utilize o avanço para entrar no confronto enquanto eles ainda estão afetados.\n\nProcure atingir áreas onde os inimigos estejam agrupados. Como a explosão pode afetar vários jogadores, um único lançamento pode prejudicar toda uma defesa posicionada em uma passagem estreita.\n\nLembre-se de que a Retenção também prejudica a velocidade de disparo e a recuperação do recuo. Isso pode proporcionar uma vantagem importante em confrontos diretos.\n\nEvite lançar a habilidade muito cedo. Como ela precisa ser equipada e possui um pequeno intervalo antes da explosão, o momento do lançamento é fundamental para aproveitar os três segundos de Retenção.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Waylay/Images/Saturacao.png",
+      "VideoUrl": "https://www.youtube.com/embed/Flrz3iYImFU?autoplay=1&mute=1&loop=1&playlist=Flrz3iYImFU&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Velocidade da Luz",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Waylay equipa sua habilidade e prepara uma explosão de velocidade. Ao utilizar o disparo principal, realiza dois avanços consecutivos para a frente. Com o disparo alternativo, realiza apenas um avanço.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Tempo de equipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo de desequipar",
+          "Value": "0 s"
+        },
+        {
+          "Name": "Quantidade de avanços com disparo principal",
+          "Value": "2"
+        },
+        {
+          "Name": "Quantidade de avanços com disparo alternativo",
+          "Value": "1"
+        },
+        {
+          "Name": "Duração de cada avanço",
+          "Value": "0,45 s"
+        },
+        {
+          "Name": "Distância de cada avanço",
+          "Value": "Aproximadamente 9 m"
+        }
+      ],
+      "Limitations": "Waylay precisa equipar a habilidade antes de utilizá-la.\n\nO disparo principal realiza dois avanços, enquanto o alternativo realiza apenas um.\n\nSomente o primeiro avanço permite ganhar altura. O segundo não consegue impulsionar Waylay para cima.\n\nA habilidade não concede invulnerabilidade durante os avanços.\n\nO avanço não atravessa livremente paredes e obstáculos sólidos; a geometria do mapa limita o deslocamento.\n\nO avanço pode ser utilizado para reposicionamento, entrada em confrontos e evasão, mas não substitui a proteção contra disparos inimigos.",
+      "Tips": "O primeiro avanço acompanha a direção para a qual Waylay está olhando, permitindo que ela também se impulsione verticalmente. O segundo avanço, entretanto, não permite ganhar altura: ele pode ser realizado horizontalmente, para baixo ou acompanhando o terreno.\n\nUma característica importante é que Waylay não recebe dano de queda ao aterrissar depois de utilizar Velocidade da Luz, mesmo que tenha permanecido no ar durante o avanço.\n\nA direção do primeiro avanço depende da mira de Waylay no momento da ativação.\n\nUtilize o disparo principal para percorrer distâncias maiores ou combinar deslocamento horizontal com impulso vertical. Isso permite alcançar posições elevadas e criar ângulos inesperados.\n\nO disparo alternativo é interessante quando você precisa de apenas um avanço. Dessa maneira, pode evitar utilizar os dois deslocamentos quando não forem necessários.\n\nCombine o primeiro avanço vertical com saltos e movimentação aérea para alcançar posições que normalmente exigiriam uma rota mais longa.\n\nUtilize Velocidade da Luz junto com Saturação (C). A Retenção prejudica a movimentação e o manuseio das armas dos adversários, enquanto os avanços permitem que Waylay aproveite a vantagem para entrar no confronto.\n\nAproveite a ausência de dano de queda para realizar deslocamentos a partir de posições elevadas sem precisar se preocupar com o dano causado pela aterrissagem.\n\nEvite utilizar os dois avanços sem planejamento. Guardar o segundo deslocamento para corrigir sua posição ou escapar de uma situação desfavorável pode fazer diferença durante o confronto.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Waylay/Images/VelocidadeDaLuz.png",
+      "VideoUrl": "https://www.youtube.com/embed/8BBvkd7PHYE?autoplay=1&mute=1&loop=1&playlist=8BBvkd7PHYE&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Refração",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Waylay cria instantaneamente um sinalizador luminoso no chão, exatamente na posição em que está. Após um breve intervalo de preparação, ela pode reativar a habilidade para retornar ao sinalizador.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Recarga por abates",
+          "Value": "2 abates"
+        },
+        {
+          "Name": "Tempo de preparação inicial",
+          "Value": "1 s"
+        },
+        {
+          "Name": "Janela para reativação",
+          "Value": "8 s"
+        },
+        {
+          "Name": "Atraso após reativação",
+          "Value": "0,05 s"
+        },
+        {
+          "Name": "Tempo de deslocamento",
+          "Value": "0,35 a 2 s"
+        },
+        {
+          "Name": "Distância mínima para tempo mínimo de deslocamento",
+          "Value": "Menos de 2,5 m"
+        },
+        {
+          "Name": "Distância para tempo máximo de deslocamento",
+          "Value": "Mais de 50 m"
+        },
+        {
+          "Name": "Tempo de desequipar após retorno",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Duração da visão reduzida após retorno",
+          "Value": "0,2 s"
+        },
+        {
+          "Name": "Invulnerabilidade durante deslocamento",
+          "Value": "Sim"
+        }
+      ],
+      "Limitations": "A carga é recuperada a cada dois abates. Não existe um tempo de recarga convencional independente dos abates.\n\nO sinalizador é criado na posição atual de Waylay. Não é possível escolher manualmente outro local para posicioná-lo.\n\nA janela para reativar a habilidade é de 8 segundos. Se não for utilizada nesse período, Waylay perde a oportunidade de retornar ao sinalizador.\n\nDurante o deslocamento, Waylay fica invulnerável, mas não consegue enxergar os inimigos.\n\nO deslocamento pode durar entre 0,35 e 2 segundos, dependendo da distância até o sinalizador.\n\nAo chegar ao destino, Waylay sofre uma breve redução de visão de 0,2 segundo.\n\nA Refração não é um teletransporte instantâneo: existe um intervalo de deslocamento durante o qual Waylay permanece vulnerável a limitações de posicionamento e trajetória, embora esteja invulnerável a dano.",
+      "Tips": "Ao reativar, Waylay transforma-se em uma partícula de luz pura e percorre o caminho de volta até a posição marcada. Durante esse deslocamento, fica invulnerável, mas também perde a capacidade de enxergar os inimigos.\n\nO retorno segue o caminho mais curto possível, respeitando a geometria do mapa. Waylay precisa contornar ou passar por cima de obstáculos e não atravessa livremente paredes.\n\nAo chegar ao sinalizador, ela recupera sua forma normal, mas sofre um breve efeito de visão reduzida.\n\nA Refração possui uma carga e é recarregada automaticamente a cada dois abates.\n\nAntes de iniciar um confronto, posicione o sinalizador em um local seguro. Assim, Waylay pode avançar agressivamente e utilizar a Refração para retornar caso a situação fique desfavorável.\n\nCombine a Refração com Velocidade da Luz (Q). Utilize os avanços para entrar no bombsite e explorar os ângulos adversários, mantendo o sinalizador em uma posição segura para possibilitar a retirada.\n\nEvite posicionar o sinalizador em locais que possam ser facilmente alcançados pelos adversários. Um retorno para uma posição comprometida pode deixar Waylay em uma situação perigosa.\n\nAproveite a invulnerabilidade durante o deslocamento para escapar de disparos e habilidades inimigas. Entretanto, lembre-se de que não poderá acompanhar visualmente a movimentação dos adversários durante esse percurso.\n\nNão espere necessariamente o último instante para reativar a habilidade. O tempo de deslocamento pode chegar a 2 segundos, então considere a distância até o sinalizador ao decidir quando retornar.\n\nUtilize a Refração para criar pressão psicológica. Os adversários precisam considerar a possibilidade de Waylay retornar à posição marcada, dificultando a previsão de onde ela estará durante o confronto.\n\nAproveite a recarga por abates. Como a habilidade recupera uma carga a cada dois abates, Waylay pode voltar a utilizar sua ferramenta de mobilidade ao longo da rodada sem depender de uma recarga baseada em tempo.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Waylay/Images/Refracao.png",
+      "VideoUrl": "https://www.youtube.com/embed/f2ZGerUxwHA?autoplay=1&mute=1&loop=1&playlist=f2ZGerUxwHA&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Caminhos Convergentes",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Waylay concentra seu poder prismático e, ao disparar, cria uma imagem residual de luz que projeta um feixe à sua frente.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipar",
+          "Value": "0,7 s"
+        },
+        {
+          "Name": "Tempo de canalização",
+          "Value": "0,6 s"
+        },
+        {
+          "Name": "Tempo de preparação inicial",
+          "Value": "1 s"
+        },
+        {
+          "Name": "Tempo de desequipar",
+          "Value": "0,5 s"
+        },
+        {
+          "Name": "Distância entre Waylay e início da área",
+          "Value": "3 m"
+        },
+        {
+          "Name": "Comprimento da área",
+          "Value": "36 m"
+        },
+        {
+          "Name": "Largura da área",
+          "Value": "13,5 m"
+        },
+        {
+          "Name": "Duração da Aceleração",
+          "Value": "7 s"
+        },
+        {
+          "Name": "Aumento de velocidade de movimento",
+          "Value": "10%"
+        },
+        {
+          "Name": "Duração da Retenção",
+          "Value": "6 s"
+        },
+        {
+          "Name": "Intervalo entre aplicações da Retenção",
+          "Value": "0,125 s"
+        },
+        {
+          "Name": "Quantidade de aplicações da Retenção",
+          "Value": "4"
+        },
+        {
+          "Name": "Dano causado",
+          "Value": "0 HP"
+        }
+      ],
+      "Limitations": "Waylay precisa equipar a habilidade antes de utilizá-la.\n\nDurante a preparação, sua movimentação e rotação da mira ficam temporariamente restringidas, de maneira semelhante à ultimate de Breach.\n\nO alcance da área é limitado às dimensões de 36 metros de comprimento por 13,5 metros de largura.\n\nOs jogadores precisam ser atingidos pelo feixe em expansão para receber Retenção. Sair da área antes de ser atingido pode evitar o efeito.\n\nA habilidade pode atingir aliados de Waylay, aplicando Retenção a eles. A própria Waylay não é afetada pela Retenção da sua ultimate.\n\nA habilidade não causa dano diretamente.\n\nA Aceleração não concede invulnerabilidade. Waylay continua vulnerável a disparos e outras habilidades durante o avanço.",
+      "Tips": "Após um breve período de preparação, Waylay recebe o efeito Aceleração, aumentando sua velocidade de movimento em 10% durante 7 segundos. Simultaneamente, o feixe se expande pela área à frente, aplicando Retenção aos jogadores atingidos.\n\nA Retenção prejudica intensamente a movimentação e o manuseio das armas dos adversários, dificultando sua capacidade de reagir ao avanço de Waylay e de sua equipe.\n\nO feixe se expande a partir da região central da área até suas extremidades. A habilidade não causa dano diretamente: sua finalidade é criar uma abertura para que Waylay avance enquanto os inimigos estão prejudicados.\n\nA área é projetada à frente de Waylay, começando aproximadamente 3 metros de sua posição.\n\nUtilize Caminhos Convergentes para iniciar uma entrada em bombsites. O bônus de velocidade permite que Waylay avance rapidamente enquanto o feixe prejudica os adversários posicionados à frente.\n\nCombine a ultimate com Saturação (C). A Retenção da Saturação pode dificultar a movimentação dos inimigos antes mesmo de o feixe da ultimate alcançá-los.\n\nProcure utilizar a habilidade quando tiver informações sobre a posição dos adversários. Conhecer a distribuição dos inimigos ajuda a direcionar o feixe para atingir o maior número possível de jogadores.\n\nAproveite os 7 segundos de Aceleração para avançar, conquistar posições e pressionar os adversários. Não desperdice o bônus permanecendo muito tempo atrás de cobertura.\n\nLembre-se de que o feixe se expande pela área. Utilize esse comportamento para pressionar diferentes posições e dificultar que os adversários encontrem uma rota segura para escapar.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Waylay/Images/CaminhosConvergentes.png",
+      "VideoUrl": "https://www.youtube.com/embed/J8QklTMl0Oc?autoplay=1&mute=1&loop=1&playlist=J8QklTMl0Oc&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

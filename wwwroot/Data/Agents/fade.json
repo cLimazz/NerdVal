@@ -1,0 +1,313 @@
+{
+  "Name": "Fade",
+  "Role": "Iniciador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Rastros de Terror",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "A passiva Rastros de Terror permite que Fade acompanhe a localização e a movimentação de inimigos marcados por suas habilidades.",
+      "Statistics": [
+        {
+          "Name": "Habilidades que aplicam a marca",
+          "Value": "Assombrar (E) e Véu da Noite (X)"
+        },
+        {
+          "Name": "Duração dos Rastros de Terror",
+          "Value": "12s"
+        },
+        {
+          "Name": "Visibilidade dos rastros",
+          "Value": "Fade e aliados"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Não se aplica"
+        }
+      ],
+      "Limitations": "Apenas inimigos atingidos por Assombrar ou Véu da Noite recebem a marca.\n\nOs rastros desaparecem quando a marca termina.\n\nTeletransportes interrompem a continuidade do rastro. Se a marca continuar ativa, um novo rastro poderá surgir na nova posição do inimigo.\n\nYoru pode remover a marca utilizando sua habilidade Passagem Dimensional (X).\n\nOs rastros não revelam permanentemente a posição do inimigo: Eles acompanham sua movimentação enquanto a marca estiver ativa.",
+      "Tips": "Quando um inimigo é atingido por Assombrar (E) ou Véu da Noite (X), ele recebe uma marca que produz rastros sombrios no chão, indicando seu deslocamento.\n\nEsses rastros podem ser visualizados e seguidos por Fade e seus aliados. Além disso, o Espreitador (C) consegue detectar e perseguir automaticamente esses rastros, revelando a identidade do agente perseguido para Fade.\n\nUtilize os rastros para acompanhar inimigos que tentam fugir após serem revelados.\n\nEnvie o Espreitador na direção dos rastros para perseguir automaticamente o adversário.\n\nObserve a direção dos rastros para prever possíveis rotações e movimentações inimigas.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Fade/Images/RastrosDeTerror.png",
+      "VideoUrl": "https://www.youtube.com/embed/eAxlsVW4aq4?autoplay=1&mute=1&loop=1&playlist=eAxlsVW4aq4&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Espreitador",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Fade equipa e lança uma criatura sombria que avança pelo terreno. Ela pode ser direcionada manualmente enquanto percorre o caminho e detecta automaticamente o primeiro inimigo ou Rastro de Terror que encontrar em seu campo de visão.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo por carga",
+          "Value": "250 créditos"
+        },
+        {
+          "Name": "Vida do Espreitador",
+          "Value": "60 HP"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,1s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Duração sem detectar alvo",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Alcance de detecção de agentes",
+          "Value": "15m"
+        },
+        {
+          "Name": "Alcance de detecção de Rastros de Terror",
+          "Value": "10m"
+        },
+        {
+          "Name": "Velocidade inicial",
+          "Value": "10m/s"
+        },
+        {
+          "Name": "Velocidade perseguindo agente",
+          "Value": "12m/s"
+        },
+        {
+          "Name": "Velocidade seguindo Rastro de Terror",
+          "Value": "15m/s"
+        },
+        {
+          "Name": "Distância necessária para atingir o alvo",
+          "Value": "2,5m"
+        },
+        {
+          "Name": "Tempo de preparação da mordida",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Duração da Visão Turva",
+          "Value": "2,75s"
+        },
+        {
+          "Name": "Raio de visão durante a Visão Turva",
+          "Value": "7m"
+        }
+      ],
+      "Limitations": "O Espreitador possui apenas 60 HP e pode ser destruído por disparos inimigos.\n\nSua detecção depende do campo de visão frontal da criatura. Inimigos fora desse campo podem não ser identificados.\n\nSem detectar inimigos ou Rastros de Terror, desaparece após 2,5 segundos.\n\nA Visão Turva só é aplicada se a criatura conseguir completar a mordida.\n\nInimigos podem escapar da perseguição utilizando teletransportes ou quebrando a trajetória de perseguição.\n\nSe Fade for suprimida, não poderá continuar controlando o Espreitador.",
+      "Tips": "Ao identificar um alvo, o Espreitador passa a persegui-lo. Se alcançar um agente inimigo, prepara uma mordida e aplica Visão Turva, reduzindo drasticamente o campo de visão da vítima.\n\nQuando segue um Rastro de Terror, também permite que Fade identifique o agente perseguido.\n\nAo iniciar uma perseguição, Fade perde o controle manual da criatura.\n\nNão afeta aliados.\n\nEnvie o Espreitador antes de entrar em locais perigosos para verificar possíveis posições inimigas.\n\nSegure o botão de disparo para direcionar a criatura ao redor de obstáculos e explorar caminhos específicos.\n\nUtilize o Espreitador para perseguir os Rastros de Terror criados por Assombrar, facilitando a localização dos inimigos.\n\nCombine a mordida com uma entrada agressiva da equipe, aproveitando a redução do campo de visão do adversário.\n\nEvite lançar as duas cargas simultaneamente sem necessidade. Utilize uma para obter informações e preserve a outra para a entrada ou retake.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Fade/Images/Espreitador.png",
+      "VideoUrl": "https://www.youtube.com/embed/n-rW_M8Ko-E?autoplay=1&mute=1&loop=1&playlist=n-rW_M8Ko-E&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Clausura",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Fade equipa um nó de medo e o arremessa em direção à área desejada. Durante o voo, é possível reativar a habilidade para fazer o nó cair imediatamente. Ao tocar uma superfície horizontal, o nó inicia uma preparação e libera uma onda de energia sombria.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo máximo de voo",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Tempo de preparação após aterrissar",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Raio da área de efeito",
+          "Value": "6,58m"
+        },
+        {
+          "Name": "Diâmetro da área de efeito",
+          "Value": "13,16m"
+        },
+        {
+          "Name": "Duração do aprisionamento",
+          "Value": "4,5s"
+        },
+        {
+          "Name": "Deterioração máxima",
+          "Value": "75 HP"
+        },
+        {
+          "Name": "Tempo de recuperação da vida deteriorada",
+          "Value": "5s"
+        }
+      ],
+      "Limitations": "Possui apenas 1 carga por rodada.\n\nO nó precisa atingir uma superfície horizontal para iniciar sua ativação.\n\nO aprisionamento pode ser escapado por habilidades de teletransporte.\n\nA vida deteriorada começa a ser restaurada após o término do efeito.\n\nA deterioração não elimina o inimigo: Ela não reduz a vida abaixo de 1 HP.",
+      "Tips": "Inimigos atingidos pela onda sofrem três efeitos:\n\nAprisionamento (Tether): Os inimigos ficam presos ao ponto de impacto e não conseguem se afastar além do limite do vínculo.\n\nSurdez (Deafen): O áudio dos inimigos afetados fica severamente abafado e o minimapa é obscurecido.\n\nDeterioração (Decay): A vida dos inimigos é temporariamente reduzida em até 75 HP, com recuperação gradual após o efeito.\n\nNão afeta aliados.\n\nUtilize Capturar em uma região onde Assombrar identificou inimigos, dificultando a fuga deles.\n\nLance a habilidade antes de sua equipe avançar, prendendo os defensores em posições desfavoráveis.\n\nReative a habilidade durante o voo para controlar melhor o ponto de impacto e surpreender adversários.\n\nUtilize Capturar em passagens estreitas para dificultar a movimentação dos inimigos.\n\nConsidere que alguns agentes conseguem escapar do aprisionamento utilizando habilidades de teletransporte.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Fade/Images/Clausura.png",
+      "VideoUrl": "https://www.youtube.com/embed/8TTX1QaF-NI?autoplay=1&mute=1&loop=1&playlist=8TTX1QaF-NI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Assombrar",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Fade equipa uma entidade sombria e a arremessa em direção à área desejada. Durante o voo, é possível reativar a habilidade para fazer a entidade cair antecipadamente. Ao tocar uma superfície horizontal, a entidade se transforma em um observador que examina a região ao seu redor. Inimigos encontrados em sua linha de visão são revelados e recebem Rastros de Terror.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,85s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo máximo de voo",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Tempo de preparação após aterrissar",
+          "Value": "0,825s"
+        },
+        {
+          "Name": "Raio de detecção",
+          "Value": "30m"
+        },
+        {
+          "Name": "Vida da entidade",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Duração da entidade ativa",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Duração dos Rastros de Terror",
+          "Value": "12s"
+        },
+        {
+          "Name": "Recarga após utilização",
+          "Value": "50s"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Não se aplica"
+        }
+      ],
+      "Limitations": "Possui apenas 1 carga.\n\nA entidade possui somente 1 HP, podendo ser destruída com um único disparo.\n\nA detecção depende da linha de visão da entidade. Inimigos protegidos por obstáculos não serão revelados.\n\nOs Rastros de Terror duram 12 segundos, mas podem ser interrompidos por determinadas habilidades, como o teletransporte do Yoru.\n\nNão causa dano, lentidão ou aprisionamento.\n\nApós a utilização, é necessário aguardar 50 segundos para recuperar a carga.",
+      "Tips": "Os Rastros de Terror permitem que Fade e seus aliados acompanhem o deslocamento dos inimigos atingidos, mesmo depois que a revelação visual termina.\n\nA entidade pode ser destruída pelos adversários, interrompendo a revelação.\n\nA entidade permanece ativa por apenas 1,5 segundo após sua ativação.\n\nArremesse Assombrar sobre locais onde suspeita que existam inimigos para revelar suas posições.\n\nReative a habilidade durante o voo para controlar o momento em que ela cai, dificultando que os adversários antecipem sua ativação.\n\nUtilize o Espreitador para perseguir os Rastros de Terror criados por Assombrar.\n\nProcure lançar a entidade em locais altos ou de difícil acesso para dificultar sua destruição.\n\nCompartilhe as informações obtidas com seus aliados para coordenar entradas e retakes.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Fade/Images/Assombrar.png",
+      "VideoUrl": "https://www.youtube.com/embed/S6tWsSGZjTI?autoplay=1&mute=1&loop=1&playlist=S6tWsSGZjTI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Véu da Noite",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Fade equipa o poder dos pesadelos e libera uma enorme onda de energia sombria em linha reta à sua frente.",
+      "Statistics": [
+        {
+          "Name": "Pontos de ultimate",
+          "Value": "8"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de preparação antes do disparo",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "1s"
+        },
+        {
+          "Name": "Comprimento da onda",
+          "Value": "40m"
+        },
+        {
+          "Name": "Largura da onda",
+          "Value": "20m"
+        },
+        {
+          "Name": "Quantidade de aplicações da onda",
+          "Value": "10"
+        },
+        {
+          "Name": "Intervalo entre aplicações",
+          "Value": "0,355s"
+        },
+        {
+          "Name": "Duração dos Rastros de Terror",
+          "Value": "8s"
+        },
+        {
+          "Name": "Duração da Surdez",
+          "Value": "8s"
+        },
+        {
+          "Name": "Deterioração máxima",
+          "Value": "80 HP"
+        },
+        {
+          "Name": "Tempo de recuperação da vida deteriorada",
+          "Value": "12s"
+        }
+      ],
+      "Limitations": "A onda possui alcance e largura limitados, não atingindo inimigos fora de sua trajetória.\n\nA Surdez e os Rastros de Terror duram apenas 8 segundos.\n\nTeletransportes podem interromper a continuidade dos Rastros de Terror. O rastro pode recomeçar na nova posição do inimigo enquanto a marca ainda estiver ativa.\n\nA habilidade não causa dano direto permanente.",
+      "Tips": "Os inimigos atingidos pela onda sofrem três efeitos:\n\nRastros de Terror: Os alvos são marcados, permitindo que Fade e seus aliados acompanhem seus movimentos por meio de rastros visíveis.\n\nSurdez: O áudio dos inimigos afetados fica severamente abafado e o minimapa é obscurecido.\n\nDeterioração: A vida dos inimigos é temporariamente reduzida em 80 HP, sendo recuperada gradualmente após o efeito.\n\nA onda atravessa o terreno e pode atingir vários inimigos ao longo de seu percurso.\n\nUtilize Véu da Noite antes da entrada da equipe para revelar e prejudicar os defensores.\n\nEnvie os Espreitadores pelos Rastros de Terror para perseguir inimigos marcados.\n\nAvise seus aliados antes de utilizar a habilidade, permitindo que todos aproveitem a Surdez e a Deterioração dos adversários.\n\nEm situações de retake, utilize a ultimate para descobrir posições inimigas e facilitar a retomada do controle.\n\nA Surdez dificulta a percepção sonora dos adversários, tornando mais difícil identificar aproximações e movimentações da equipe.\n\nNão afeta aliados.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Fade/Images/VeuDaNoite.png",
+      "VideoUrl": "https://www.youtube.com/embed/HOSM_3-tejc?autoplay=1&mute=1&loop=1&playlist=HOSM_3-tejc&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

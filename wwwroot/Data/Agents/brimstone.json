@@ -1,0 +1,304 @@
+{
+  "Name": "Brimstone",
+  "Role": "Controlador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Sinalizador Estimulante",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Brimstone lança instantaneamente um sinalizador estimulante em direção ao terreno. Ao atingir uma superfície válida, o dispositivo cria uma área de efeito que concede aos jogadores aliados próximos os benefícios de Estimulante de Combate e Aumento de Velocidade.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "Instantâneo"
+        },
+        {
+          "Name": "Raio da área de efeito",
+          "Value": "6 metros"
+        },
+        {
+          "Name": "Duração do sinalizador",
+          "Value": "12 segundos"
+        },
+        {
+          "Name": "Duração do benefício após sair da área",
+          "Value": "4 segundos"
+        },
+        {
+          "Name": "Aumento da velocidade de equipagem",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da cadência de tiro",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de recarga",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de recuperação",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de movimentação",
+          "Value": "10%"
+        },
+        {
+          "Name": "Tempo para desequipar após o lançamento",
+          "Value": "0,7 segundo"
+        }
+      ],
+      "Limitations": "Os benefícios são concedidos apenas aos aliados que estiverem dentro do raio de 6 metros do sinalizador.\n\nO dispositivo permanece ativo por apenas 12 segundos.\n\nO sinalizador precisa atingir uma superfície válida para ativar sua área de efeito.",
+      "Tips": "O efeito melhora a velocidade de equipagem de armas, cadência de tiro, velocidade de recarga e recuperação, além de aumentar a velocidade de movimentação.\n\nO sinalizador permanece ativo por um período determinado, permitindo que Brimstone e seus aliados aproveitem seus benefícios durante confrontos e avanços coordenados.\n\nO sinalizador não concede benefícios aos adversários, mesmo que eles entrem em sua área.\n\nUtilize o sinalizador antes de entrar em um bombsite para melhorar a velocidade de movimentação e a capacidade ofensiva da equipe.\n\nAproveite o aumento de 10% na cadência para obter vantagem em confrontos armados.\n\nUtilize a habilidade antes de iniciar confrontos prolongados, permitindo que sua equipe recarregue as armas mais rapidamente.\n\nUtilize as fumaças para bloquear a visão dos adversários e o sinalizador para facilitar o avanço da equipe.\n\nO aumento de velocidade pode ajudar a atravessar regiões perigosas e alcançar posições antes dos adversários.\n\nEvite utilizar a habilidade muito cedo, pois sua duração é limitada e pode acabar antes do confronto começar.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Brimstone/Images/SinalizadorEstimulante.png",
+      "VideoUrl": "https://www.youtube.com/embed/0DwqhzGA4Nw?autoplay=1&mute=1&loop=1&playlist=0DwqhzGA4Nw&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Incendiário",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Brimstone equipa um lançador de granadas incendiárias que dispara um projétil capaz de ricochetear em superfícies. Quando o projétil finalmente entra em contato com o chão, ele explode e cria uma área circular de fogo que causa dano contínuo aos jogadores que permanecerem sobre ela.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,1 segundo"
+        },
+        {
+          "Name": "Tempo para desequipar após o disparo",
+          "Value": "0,7 segundo"
+        },
+        {
+          "Name": "Raio máximo da área de fogo",
+          "Value": "4,5 metros"
+        },
+        {
+          "Name": "Duração total da habilidade",
+          "Value": "8 segundos"
+        },
+        {
+          "Name": "Tempo de explosão",
+          "Value": "0,25 segundo"
+        },
+        {
+          "Name": "Tempo de expansão da área",
+          "Value": "0,75 segundo"
+        },
+        {
+          "Name": "Duração da área em tamanho máximo",
+          "Value": "7 segundos"
+        },
+        {
+          "Name": "Dano por segundo",
+          "Value": "60"
+        },
+        {
+          "Name": "Intervalo entre aplicações de dano",
+          "Value": "Aproximadamente 0,0167 segundo"
+        },
+        {
+          "Name": "Dano total estimado",
+          "Value": "420 a 465"
+        },
+        {
+          "Name": "Dano a aliados",
+          "Value": "Reduzido (Porcentagem não confirmada)"
+        },
+        {
+          "Name": "Tempo para causar dano letal a um jogador com 100 HP",
+          "Value": "Aproximadamente 1,67 segundos"
+        },
+        {
+          "Name": "Tempo até o início da queda do projétil",
+          "Value": "Não informado (trajetória balística desde o lançamento)"
+        },
+        {
+          "Name": "Quantidade máxima de ricochetes",
+          "Value": "2"
+        }
+      ],
+      "Limitations": "A granada precisa entrar em contato com uma superfície horizontal para explodir. Ela não detona simplesmente ao atingir uma parede vertical.\n\nO projétil precisa percorrer sua trajetória antes de detonar, permitindo que adversários atentos tentem escapar.\n\nO fogo também causa dano a Brimstone e seus aliados, embora o dano seja reduzido.\n\nA granada pode atingir uma posição diferente da pretendida caso não sejam considerados os ricochetes e a trajetória do projétil.\n\nDevido ao ricochete, jogadores adversários podem ricochetear a granada com o próprio corpo, impedindo o seguimento desejado da granada.",
+      "Tips": "A área incendiária se espalha gradualmente a partir do ponto de detonação até alcançar seu tamanho máximo. A habilidade é muito útil para impedir avanços, retirar adversários de posições protegidas, controlar regiões do mapa e atrasar o desarme da Spike.\n\nO fogo também pode causar dano ao próprio Brimstone e aos seus aliados, embora com dano reduzido.\n\nO projétil pode ricochetear até duas vezes em superfícies horizontais antes de explodir no próximo contato com o terreno.\n\nUtilize o Incendiário sobre a Spike quando os adversários estiverem tentando desarmá-la, obrigando-os a esperar ou sofrer dano.\n\nDispare a granada em corredores e entradas para dificultar a passagem dos adversários.\n\nUtilize o fogo em locais onde os inimigos estejam escondidos, obrigando-os a abandonar suas posições.\n\nPratique os ângulos de lançamento para alcançar posições escondidas e surpreender adversários.\n\nObserve a posição dos aliados antes de disparar, principalmente durante avanços coordenados.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Brimstone/Images/Incendiario.png",
+      "VideoUrl": "https://www.youtube.com/embed/rS3eCBLsZBM?autoplay=1&mute=1&loop=1&playlist=rS3eCBLsZBM&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Fumaça Celeste",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Brimstone equipa um mapa tático que permite selecionar os locais onde suas fumaças serão posicionadas. Após escolher os pontos desejados e confirmar a seleção, as fumaças são lançadas do céu e criam grandes esferas de fumaça que bloqueiam completamente a visão dos jogadores.",
+      "Statistics": [
+        {
+          "Name": "Cargas máximas",
+          "Value": "3"
+        },
+        {
+          "Name": "Custo por carga",
+          "Value": "100 créditos"
+        },
+        {
+          "Name": "Primeira carga",
+          "Value": "Gratuita"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8 segundo"
+        },
+        {
+          "Name": "Tempo para desequipar após a utilização",
+          "Value": "0,7 segundo"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "55 metros"
+        },
+        {
+          "Name": "Tempo de lançamento das fumaças",
+          "Value": "1 segundo"
+        },
+        {
+          "Name": "Tempo de expansão da fumaça",
+          "Value": "0,75 segundo"
+        },
+        {
+          "Name": "Raio da fumaça",
+          "Value": "4,15 metros"
+        },
+        {
+          "Name": "Diâmetro da fumaça",
+          "Value": "8,3 metros"
+        },
+        {
+          "Name": "Duração da fumaça",
+          "Value": "19,25 segundos"
+        },
+        {
+          "Name": "Aviso visual e sonoro antes de desaparecer",
+          "Value": "1,5 segundo"
+        },
+        {
+          "Name": "Quantidade máxima de fumaças simultâneas",
+          "Value": "3"
+        }
+      ],
+      "Limitations": "O mapa tático possui um limite de posicionamento de 55 metros ao redor de Brimstone. Não é possível selecionar locais fora desse alcance.\n\nApós confirmar os locais, as fumaças demoram aproximadamente 1 segundo para chegar ao destino.\n\nBrimstone pode utilizar no máximo três fumaças por rodada.\n\nA primeira carga é gratuita, mas as cargas adicionais custam 100 créditos cada.\n\nAs fumaças emitem sinais visuais e sonoros 1,5 segundo antes de desaparecerem, permitindo que os jogadores antecipem o fim da cobertura.\n\nAs fumaças bloqueiam a visão dos jogadores, mas não impedem que eles atravessem fisicamente a área.",
+      "Tips": "A habilidade permite posicionar até três fumaças simultaneamente, sendo especialmente útil para bloquear entradas, controlar regiões do mapa, facilitar avanços e impedir que adversários tenham visão de áreas importantes.\n\nDiferentemente de outros controladores, Brimstone consegue selecionar os locais de suas fumaças diretamente pelo mapa tático, sem precisar lançar projéteis manualmente.\n\nPosicione fumaças nas principais entradas de um bombsite para dificultar a visão dos defensores.\n\nUtilize as três cargas para bloquear diferentes ângulos simultaneamente e permitir que sua equipe avance com mais segurança.\n\nUtilize as fumaças para impedir que adversários mantenham visão sobre corredores e áreas importantes do mapa.\n\nEvite utilizar todas as fumaças imediatamente. Guarde pelo menos uma carga para situações inesperadas durante a rodada.\n\nUtilize o Incendiário em posições próximas às fumaças para dificultar a passagem dos adversários.\n\nOs sinais visuais e sonoros indicam que a fumaça está prestes a desaparecer. Prepare-se para reposicionar ou bloquear novamente o ângulo.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Brimstone/Images/FumacaCeleste.png",
+      "VideoUrl": "https://www.youtube.com/embed/qkA-eeBW5NE?autoplay=1&mute=1&loop=1&playlist=qkA-eeBW5NE&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+
+    {
+      "Name": "Ataque Orbital",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Brimstone equipa um mapa tático que permite selecionar uma localização para lançar um poderoso laser orbital. Após confirmar o posicionamento, um sinal visual e sonoro anuncia a área que será atingida, dando aos jogadores próximos a oportunidade de tentar escapar. Depois de aproximadamente 2 segundos de preparação, um laser é disparado do céu, causando dano contínuo aos jogadores que permanecerem dentro de sua área de efeito.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,74 segundo"
+        },
+        {
+          "Name": "Tempo para desequipar após a utilização",
+          "Value": "1 segundo"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "60 metros"
+        },
+        {
+          "Name": "Tempo de preparação antes do disparo",
+          "Value": "2 segundos"
+        },
+        {
+          "Name": "Raio da área de efeito",
+          "Value": "9 metros"
+        },
+        {
+          "Name": "Diâmetro da área de efeito",
+          "Value": "18 metros"
+        },
+        {
+          "Name": "Duração do laser em tamanho máximo",
+          "Value": "3 segundos"
+        },
+        {
+          "Name": "Tempo de desaparecimento gradual",
+          "Value": "0,75 segundo"
+        },
+        {
+          "Name": "Dano por aplicação",
+          "Value": "20"
+        },
+        {
+          "Name": "Intervalo entre aplicações de dano",
+          "Value": "0,15 segundo"
+        },
+        {
+          "Name": "Aplicações de dano por segundo",
+          "Value": "Aproximadamente 6,67"
+        },
+        {
+          "Name": "Dano total estimado",
+          "Value": "400 a 500"
+        },
+        {
+          "Name": "Dano a aliados",
+          "Value": "Reduzido (Porcentagem não confirmada)"
+        },
+        {
+          "Name": "Bloqueia a visão",
+          "Value": "Sim"
+        }
+      ],
+      "Limitations": "O mapa tático possui um limite de posicionamento de 60 metros ao redor de Brimstone. Não é possível selecionar locais fora desse alcance.\n\nApós confirmar a localização, o laser demora aproximadamente 2 segundos para começar a causar dano. Durante esse período, os adversários recebem avisos visuais e sonoros.\n\nO laser possui um raio de 9 metros, permitindo que adversários escapem de sua área antes do disparo.\n\nO laser permanece em tamanho máximo por 3 segundos e depois desaparece gradualmente durante mais 0,75 segundo.\n\nA habilidade também causa dano a Brimstone e seus aliados, embora eles recebam apenas uma fração do dano normal.\n\nJogadores posicionados no centro da área podem receber mais aplicações de dano do que aqueles próximos às extremidades.\n\nO laser também bloqueia a visão de Brimstone e seus aliados, podendo prejudicar a própria equipe caso seja utilizado sem coordenação.",
+      "Tips": "Além de causar dano, o laser bloqueia completamente a visão através de sua área, impedindo que jogadores enxerguem ou utilizem habilidades que dependam de linha de visão através dele.\n\nA habilidade é extremamente útil para eliminar adversários em posições defensivas, impedir desarmes da Spike, expulsar jogadores de determinadas regiões e controlar áreas importantes do mapa.\n\nUtilize o Ataque Orbital sobre a Spike quando perceber que um adversário está tentando desarmá-la, obrigando-o a interromper a ação ou correr o risco de morrer.\n\nAproveite o alcance do mapa tático para atingir jogadores protegidos atrás de paredes e obstáculos.\n\nUtilize a habilidade em locais onde os adversários estejam concentrados, obrigando-os a abandonar suas posições.\n\nUtilize as fumaças para bloquear rotas de fuga e dificultar a movimentação dos adversários antes de ativar o laser.\n\nProcure atingir regiões onde os adversários tenham poucas possibilidades de escapar, aumentando as chances de eliminação.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Brimstone/Images/AtaqueOrbital.png",
+      "VideoUrl": "https://www.youtube.com/embed/Kmi2mklAqQc?autoplay=1&mute=1&loop=1&playlist=Kmi2mklAqQc&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

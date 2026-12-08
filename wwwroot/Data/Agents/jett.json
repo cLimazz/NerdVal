@@ -1,0 +1,309 @@
+{
+  "Name": "Jett",
+  "Role": "Duelista",
+  "Description": "Agente especializada em mobilidade e combate rápido.",
+  "Abilities": [
+    {
+      "Name": "Planar",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "Ao manter o botão de pulo pressionado durante a queda, Jett abre sua corrente de ar e começa a planar, reduzindo sua velocidade de descida.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "Não possui"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Ativação",
+          "Value": "Manter o botão de pulo pressionado durante a queda"
+        },
+        {
+          "Name": "Velocidade de queda",
+          "Value": "Reduzida"
+        },
+        {
+          "Name": "Duração",
+          "Value": "Enquanto estiver planando"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        },
+        {
+          "Name": "Utilização de armas durante o efeito",
+          "Value": "Permitida"
+        },
+        {
+          "Name": "Utilização de habilidades durante o efeito",
+          "Value": "Permitida"
+        },
+        {
+          "Name": "Dano de queda após planar",
+          "Value": "Evitado"
+        },
+        {
+          "Name": "Precisão dos disparos",
+          "Value": "Reduzida durante o planeio devido à penalidade de precisão aérea"
+        }
+      ],
+      "Limitations": "É necessário manter o botão pressionado para continuar planando.\n\nJett não consegue utilizar Planar enquanto estiver sob Supressão.\n\nO efeito também é interrompido quando Jett está Detida.\n\nA passiva reduz a velocidade de queda, mas não permite que Jett voe livremente ou ganhe altitude por conta própria.\n\nExiste uma penalidade adicional de dispersão de 7° durante 0,225 segundo após aterrissar.",
+      "Tips": "Use Planar para controlar melhor descidas de lugares elevados.\n\nAproveite o planeio para mudar o ritmo da queda e surpreender adversários.\n\nComo é possível utilizar armas durante o efeito, você pode disparar enquanto desce.\n\nCombine Planar com Corrente Ascendente para alcançar posições elevadas e controlar sua descida.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Jett/Images/Planar.png",
+      "VideoUrl": "https://www.youtube.com/embed/XKqhR_JkYlI?autoplay=1&mute=1&loop=1&playlist=XKqhR_JkYlI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Erupção das Brumas",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Jett lança uma esfera de fumaça que se expande ao atingir uma superfície ou após permanecer no ar por determinado período, criando uma pequena nuvem que bloqueia a visão dos jogadores.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos por carga"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "Instantâneo"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,25s"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "29m/s"
+        },
+        {
+          "Name": "Tempo máximo de voo",
+          "Value": "2s"
+        },
+        {
+          "Name": "Raio da fumaça",
+          "Value": "3,35m"
+        },
+        {
+          "Name": "Diâmetro da fumaça",
+          "Value": "6,7m"
+        },
+        {
+          "Name": "Tempo de expansão",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Duração total da fumaça",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        }
+      ],
+      "Limitations": "A fumaça permanece ativa por apenas 2,5 segundos, sendo uma das mais curtas do jogo.\n\nO projétil possui tempo máximo de voo de aproximadamente 2 segundos.\n\nA fumaça bloqueia a visão, mas não impede que jogadores atravessem sua área.",
+      "Tips": "A habilidade possui dois modos de utilização:\n- Disparo normal: Jett lança a esfera para a frente, seguindo sua trajetória.\n- Disparo com controle: Ao manter o botão da habilidade pressionado, Jett consegue curvar a trajetória da esfera conforme movimenta sua mira.\n\nA fumaça desaparece automaticamente após uma curta duração, sendo especialmente útil para bloquear temporariamente a visão de adversários durante avanços, fugas e reposicionamentos.\n\nSeu raio de 3,35m limita a área de visão bloqueada.\n\nO direcionamento depende da movimentação da mira enquanto o botão da habilidade permanece pressionado.\n\nUtilize a fumaça para bloquear temporariamente a visão de inimigos que estejam segurando ângulos.\n\nAproveite sua curta duração para atravessar áreas expostas ou mudar de posição.\n\nUtilize a trajetória controlada para posicionar a fumaça em locais específicos, inclusive contornando obstáculos.\n\nCombine a fumaça com Brisa de Impulso para realizar avanços rápidos enquanto reduz a visibilidade dos adversários.\n\nComo a fumaça dura pouco, procure utilizá-la imediatamente antes de executar sua movimentação.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Jett/Images/ErupcaoDasBrumas.png",
+      "VideoUrl": "https://www.youtube.com/embed/nxCJQYluwFw?autoplay=1&mute=1&loop=1&playlist=nxCJQYluwFw&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Corrente Ascendente",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Jett utiliza uma corrente de ar para se impulsionar instantaneamente para cima, alcançando posições elevadas e permitindo acessar locais que normalmente seriam difíceis de alcançar.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "150 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "Instantâneo"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "Instantâneo"
+        },
+        {
+          "Name": "Duração do impulso",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Distância vertical aproximada",
+          "Value": "5m"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        }
+      ],
+      "Limitations": "O impulso é predominantemente vertical. Os comandos de movimentação permitem influenciar o deslocamento horizontal, mas não transformam a habilidade em um voo livre.\n\nA elevação possui um limite, não permitindo alcançar qualquer altura.\n\nDurante a subida, Jett pode ficar exposta aos disparos dos adversários.\n\nO impulso coloca Jett em movimento aéreo, prejudicando a precisão dos disparos.\n\nPossui apenas uma carga, portanto não pode realizar dois impulsos consecutivos sem obter outra carga em uma nova rodada.",
+      "Tips": "Durante o impulso, Jett também pode direcionar parcialmente seu deslocamento horizontal utilizando os comandos de movimentação.\n\nA habilidade é especialmente útil para alcançar posições inesperadas, surpreender adversários e combinar com a passiva Deriva para controlar a descida.\n\nUtilize Corrente Ascendente para alcançar caixas, estruturas e posições elevadas.\n\nExplore ângulos verticais inesperados para surpreender adversários.\n\nUtilize a passiva Deriva para controlar a descida após alcançar uma posição elevada.\n\nCombine o impulso com Tormenta de Aço para atacar adversários durante movimentações aéreas.\n\nAntes de utilizar a habilidade, observe se a posição desejada oferece cobertura após a subida.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Jett/Images/CorrenteAscendente.png",
+      "VideoUrl": "https://www.youtube.com/embed/z7eEu9NfHJs?autoplay=1&mute=1&loop=1&playlist=z7eEu9NfHJs&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Brisa de Impulso",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Jett ativa uma rajada de vento que prepara seu impulso por um período limitado. Após a preparação, pode reativar a habilidade para avançar rapidamente na direção em que está se movimentando.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "1s"
+        },
+        {
+          "Name": "Janela para reativação",
+          "Value": "7,5s"
+        },
+        {
+          "Name": "Duração do impulso",
+          "Value": "0,45s"
+        },
+        {
+          "Name": "Distância do impulso",
+          "Value": "11m"
+        },
+        {
+          "Name": "Tempo para desequipar a arma",
+          "Value": "0,15s"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "2 eliminações"
+        }
+      ],
+      "Limitations": "Jett precisa aguardar 1 segundo após ativar a habilidade antes de poder avançar.\n\nSe não reativar dentro dos 7,5 segundos, perde a carga.\n\nO deslocamento possui alcance limitado, não permitindo atravessar qualquer distância.\n\nDurante o avanço, Jett não consegue disparar normalmente.\n\nA carga só é recuperada após duas eliminações, não sendo restaurada por assistência.",
+      "Tips": "Se estiver parada no momento da reativação, Jett avança para a frente, na direção em que está olhando.\n\nA habilidade permite realizar avanços rápidos para escapar de confrontos, entrar em posições estratégicas e surpreender adversários. Sua carga também é recuperada automaticamente após duas eliminações.\n\nAtive Brisa de Impulso antes de entrar em uma área perigosa, evitando perder tempo durante o confronto.\n\nUtilize os comandos de movimentação para controlar a direção do avanço.\n\nCombine o impulso com Erupção das Brumas para entrar em posições protegidas pela fumaça.\n\nGuarde a habilidade para escapar de situações desfavoráveis quando necessário.\n\nAproveite a recuperação após duas eliminações para continuar utilizando sua mobilidade durante a rodada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Jett/Images/BrisaDeImpulso.png",
+      "VideoUrl": "https://www.youtube.com/embed/xv7gbA840NU?autoplay=1&mute=1&loop=1&playlist=xv7gbA840NU&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Tormenta de Aço",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Jett equipa um conjunto de cinco facas de arremesso extremamente precisas. Cada faca pode ser lançada individualmente contra os inimigos.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Facas iniciais",
+          "Value": "5"
+        },
+        {
+          "Name": "Dano na cabeça (primário)",
+          "Value": "150 HP"
+        },
+        {
+          "Name": "Dano no corpo (primário)",
+          "Value": "50 HP"
+        },
+        {
+          "Name": "Dano nas pernas (primário)",
+          "Value": "42 HP"
+        },
+        {
+          "Name": "Multiplicador de dano na cabeça",
+          "Value": "3x"
+        },
+        {
+          "Name": "Multiplicador de dano nas pernas",
+          "Value": "0,85x"
+        },
+        {
+          "Name": "Intervalo entre disparos primários",
+          "Value": "0,167s"
+        },
+        {
+          "Name": "Cadência primária",
+          "Value": "6 facas/s"
+        },
+        {
+          "Name": "Tempo de equipagem inicial",
+          "Value": "1,02s"
+        },
+        {
+          "Name": "Tempo de reequipagem normal",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo de reequipagem rápida",
+          "Value": "0,15s"
+        },
+        {
+          "Name": "Tempo de lançamento do disparo alternativo",
+          "Value": "0,45s"
+        },
+        {
+          "Name": "Recuperação de facas",
+          "Value": "Ao conseguir uma eliminação com disparo primário"
+        },
+        {
+          "Name": "Precisão do disparo primário",
+          "Value": "100%, inclusive durante movimentação"
+        },
+        {
+          "Name": "Tipo de projétil",
+          "Value": "Hitscan"
+        },
+        {
+          "Name": "Duração",
+          "Value": "Até consumir as facas ou encerrar a rodada"
+        }
+      ],
+      "Limitations": "Jett começa com apenas cinco facas.\n\nCada lançamento consome uma faca. Se não conseguir uma eliminação, não recupera a munição utilizada.\n\nO disparo alternativo consome todas as facas restantes de uma só vez e não recupera nenhuma delas, mesmo que consiga uma eliminação.\n\nA precisão de 100% durante movimentação é exclusiva do disparo primário. O disparo alternativo não possui a mesma garantia.\n\nO disparo alternativo sofre redução de dano com a distância, começando a perder dano após 12 metros.\n\nAs facas não atravessam paredes e obstáculos sólidos.\n\nAs facas substituem a arma enquanto equipadas, mas Jett pode utilizar outras habilidades sem perder a ultimate.",
+      "Tips": "A habilidade possui dois modos de disparo:\n- Disparo primário: Lança uma faca por vez. Ao eliminar um inimigo com esse modo, todas as cinco facas são recuperadas.\n- Disparo alternativo: Lança todas as facas restantes simultaneamente em uma rajada. Esse modo não recupera as facas após uma eliminação.\n\nUm diferencial importante é que o disparo primário mantém sua precisão mesmo quando Jett está correndo ou no ar, permitindo combinar a ultimate com Deriva, Corrente Ascendente e Brisa de Impulso.\n\nPrefira o disparo primário quando precisar acertar alvos distantes ou realizar disparos precisos durante movimentações.\n\nProcure garantir eliminações com o disparo primário para recuperar todas as cinco facas.\n\nUtilize a rajada contra inimigos próximos, especialmente quando precisar causar dano rapidamente.\n\nCombine Tormenta de Aço com Corrente Ascendente e Deriva para atacar de ângulos inesperados.\n\nConsidere utilizar a ultimate em rodadas nas quais sua equipe precise economizar créditos para comprar armas.\n\nAproveite a precisão do disparo primário durante o movimento para dificultar que os adversários acertem você.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Jett/Images/TormentaDeAco.png",
+      "VideoUrl": "https://www.youtube.com/embed/WHo8WT0uLgo?autoplay=1&mute=1&loop=1&playlist=WHo8WT0uLgo&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

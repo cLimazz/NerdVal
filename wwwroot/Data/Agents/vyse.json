@@ -1,0 +1,267 @@
+{
+  "Name": "Vyse",
+  "Role": "Sentinela",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Espinheiro Cortante",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Vyse equipa um ninho de metal líquido e o lança em direção ao local desejado. Ao aterrissar, o dispositivo fica invisível para os inimigos até que eles se aproximem o suficiente para detectá-lo.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "150 créditos"
+        },
+        {
+          "Name": "Tempo de equipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo de desequipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,75 s"
+        },
+        {
+          "Name": "Vida do dispositivo",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Raio de detecção do dispositivo",
+          "Value": "3,5 m"
+        },
+        {
+          "Name": "Tempo de ativação",
+          "Value": "0,2 s"
+        },
+        {
+          "Name": "Raio da área",
+          "Value": "6,25 m"
+        },
+        {
+          "Name": "Duração da área ativada",
+          "Value": "6 s"
+        },
+        {
+          "Name": "Lentidão aplicada",
+          "Value": "15%"
+        },
+        {
+          "Name": "Dano por distância percorrida",
+          "Value": "10 HP a cada 1,25 m"
+        }
+      ],
+      "Limitations": "O dispositivo pode ser destruído antes da ativação, possuindo 20 HP.\n\nQuando Vyse morre ou sofre Supressão, o dispositivo não ativado é desativado e revelado.\n\nO dispositivo só pode ser recolhido durante a Fase de Compra para recuperar a carga. Depois que a rodada começa, não pode ser recolhido dessa maneira.\n\nA área causa dano conforme o deslocamento. Permanecer parado dentro dela evita acumular dano por movimento.\n\nO efeito também pode afetar Vyse e seus aliados, mas o dano recebido por eles é reduzido.\n\nQuando dois Espinheiros Cortantes são ativados na mesma área, o dano não se acumula.",
+      "Tips": "Quando ativado, o ninho se espalha pelo terreno, formando uma área de espinhos metálicos que aplica Lentidão e causa dano aos jogadores que se movimentam dentro dela.\n\nO dano é aplicado conforme a distância percorrida pelos jogadores na área, e não por segundo. A habilidade também produz sinais sonoros quando causa dano, permitindo que Vyse e sua equipe identifiquem a presença de inimigos.\n\nA Lentidão também prejudica movimentos especiais, como avanços rápidos e saltos.\n\nPosicione o Espinheiro Cortante em passagens estreitas, entradas de bombsites e locais onde os inimigos precisem atravessar para avançar.\n\nCombine a habilidade com a Cerca-Viva (Q). Quando a parede bloquear a passagem, o Espinheiro Cortante pode dificultar a tentativa dos inimigos de escapar ou reposicionar.\n\nAtive o dispositivo quando tiver informações sobre a presença de inimigos. Assim, você evita desperdiçar os seis segundos de duração.\n\nLembre-se de que o dano depende do movimento. A habilidade é especialmente eficiente quando os inimigos precisam atravessar a área sob pressão.\n\nUse os sinais sonoros de dano para identificar quando alguém está atravessando o espinheiro e coordenar a ação com sua equipe.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Vyse/Images/EspinheiroCortante.png",
+      "VideoUrl": "https://www.youtube.com/embed/hCBs8dzhN5g?autoplay=1&mute=1&loop=1&playlist=hCBs8dzhN5g&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Cerca-Viva",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Vyse equipa filamentos de metal líquido e os posiciona em uma superfície vertical válida. Após a implantação, a armadilha fica oculta.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipar",
+          "Value": "0,7 s"
+        },
+        {
+          "Name": "Tempo de desequipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "15 m"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "2 s"
+        },
+        {
+          "Name": "Raio de detecção",
+          "Value": "3,5 m"
+        },
+        {
+          "Name": "Tempo de ativação da parede",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Duração da parede",
+          "Value": "6 s"
+        },
+        {
+          "Name": "Comprimento da parede",
+          "Value": "1 a 12 m"
+        },
+        {
+          "Name": "Altura da parede",
+          "Value": "2,5 m"
+        },
+        {
+          "Name": "Largura da parede",
+          "Value": "1 m"
+        }
+      ],
+      "Limitations": "A armadilha precisa ser posicionada em uma superfície vertical válida.\n\nNão pode ser posicionada a mais de 15 metros de distância.\n\nInimigos próximos conseguem identificar a armadilha oculta dentro do seu raio de detecção.\n\nA parede não pode ser destruída por disparos convencionais, mas pode desaparecer em situações específicas envolvendo alterações no cenário.\n\nA armadilha pode ser recolhida durante a Fase de Compra para recuperar a carga. Após o início da rodada, não pode ser recolhida normalmente.\n\nA parede dura apenas 6 segundos, portanto não funciona como uma barreira permanente.\n\nO inimigo pode ouvir o aviso sonoro ao entrar na zona de ativação e tentar provocar o acionamento sem ficar preso.",
+      "Tips": "Quando um inimigo atravessa sua zona de detecção, a armadilha é acionada e uma parede metálica surge do chão atrás dele, isolando-o dos demais jogadores.\n\nA parede é indestrutível em condições normais, bloqueia a visão e impede a passagem de jogadores e projéteis. Ela permanece ativa por um período limitado antes de desaparecer.\n\nA partir do Patch 11.08, a armadilha também produz um aviso sonoro para o inimigo quando ele entra na zona de ativação. A parede surge quando ele entra e depois sai dessa zona, permitindo que o inimigo tente provocar a ativação sem ficar preso.\n\nPosicione a armadilha em entradas de bombsites e passagens estreitas, preferencialmente atrás de pontos onde os inimigos não esperem encontrar uma parede.\n\nCombine a Cerca-Viva com a Rosa Arcana (E). A parede pode isolar um inimigo, enquanto a Rosa Arcana dificulta sua reação ao cegá-lo.\n\nUse a armadilha para dividir o avanço adversário e criar situações de vantagem numérica para sua equipe.\n\nEvite posicionamentos muito óbvios. Uma armadilha facilmente identificada pode ser provocada antes que sua equipe consiga aproveitar a parede.\n\nLembre-se de que a parede surge atrás do inimigo que aciona a armadilha. Posicionar corretamente o dispositivo é essencial para controlar a direção do bloqueio.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Vyse/Images/CercaViva.png",
+      "VideoUrl": "https://www.youtube.com/embed/ssk1YN_ga3c?autoplay=1&mute=1&loop=1&playlist=ssk1YN_ga3c&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Rosa Arcana",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Vyse equipa uma Rosa Arcana e a posiciona em uma superfície válida. Com o disparo alternativo, pode posicioná-la do outro lado de uma superfície, desde que exista uma posição válida para implantação.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de equipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo de desequipar",
+          "Value": "0,7 s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Vida do dispositivo",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "20 m"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento através de superfícies",
+          "Value": "10 m"
+        },
+        {
+          "Name": "Altura máxima de posicionamento",
+          "Value": "4,5 m"
+        },
+        {
+          "Name": "Raio de detecção do efeito",
+          "Value": "10 m"
+        },
+        {
+          "Name": "Tempo de preparação do clarão",
+          "Value": "0,5 s"
+        },
+        {
+          "Name": "Duração máxima da cegueira",
+          "Value": "2 s"
+        },
+        {
+          "Name": "Alcance máximo para recolhimento",
+          "Value": "32,5 m"
+        },
+        {
+          "Name": "Tempo de recarga após utilização",
+          "Value": "20 s"
+        },
+        {
+          "Name": "Tempo de recarga após recolhimento",
+          "Value": "20 s"
+        },
+        {
+          "Name": "Tempo de recarga após destruição",
+          "Value": "45 s"
+        }
+      ],
+      "Limitations": "A Rosa Arcana precisa ser posicionada em uma superfície válida. O indicador de posicionamento informa quando o local pode receber o dispositivo.\n\nO alcance máximo de posicionamento é de 20 metros. O disparo alternativo permite posicioná-la através de uma superfície dentro do limite técnico de 10 metros.\n\nO dispositivo possui 20 HP e pode ser destruído pelos inimigos.\n\nDesde o Patch 11.08, a Rosa Arcana pode ser destruída mesmo durante a preparação do clarão. Antes dessa alteração, era invulnerável durante essa etapa.\n\nOs jogadores precisam estar olhando para a Rosa Arcana no momento da ativação para serem cegados.\n\nO efeito também pode atingir aliados e a própria Vyse.\n\nA Rosa Arcana fica visível para inimigos que se aproximam suficientemente dela, facilitando sua identificação e destruição.\n\nA habilidade pode ser recolhida, mas isso provoca uma recarga de 20 segundos antes de poder ser utilizada novamente.\n\nSe for destruída, a recarga será de 45 segundos na versão 13.10.\n\nA Rosa Arcana precisa estar dentro do alcance de 32,5 metros para ser recolhida.",
+      "Tips": "Após ser posicionada, a Rosa Arcana fica oculta e permanece no local até ser ativada, recolhida, destruída ou desativada por alguma condição específica.\n\nQuando Vyse utiliza novamente a habilidade, a Rosa Arcana emite um clarão que cega todos os jogadores que estiverem olhando em sua direção e dentro do alcance do efeito.\n\nA habilidade pode ser recolhida e reposicionada, permitindo que Vyse altere sua preparação durante a rodada. Entretanto, a recuperação da carga possui um tempo de recarga.\n\nUm detalhe importante: a Rosa Arcana também pode afetar Vyse e seus aliados. Portanto, é necessário considerar a posição da equipe antes de ativá-la.\n\nPosicione a Rosa Arcana em locais inesperados, como paredes laterais, superfícies próximas às entradas de bombsites e ângulos que os inimigos costumam observar durante um avanço.\n\nUtilize o disparo alternativo para posicionar a habilidade do outro lado de uma superfície. Isso permite criar ângulos de ativação menos previsíveis e dificulta que os inimigos identifiquem o dispositivo.\n\nCombine a Rosa Arcana com o Espinheiro Cortante (C). Enquanto o espinheiro dificulta a movimentação adversária, o clarão pode criar uma oportunidade para sua equipe atacar os inimigos desorientados.\n\nAguarde informações sobre a posição dos adversários antes de ativar a habilidade. Como o clarão possui uma preparação de 0,5 segundo, ativá-lo no momento adequado aumenta as chances de atingir os inimigos.\n\nSe os inimigos identificarem a posição da Rosa Arcana, considere recolhê-la e reposicioná-la. Isso permite preservar o dispositivo e preparar outro ângulo de ativação, respeitando a recarga de 20 segundos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Vyse/Images/RosaArcana.png",
+      "VideoUrl": "https://www.youtube.com/embed/dpfqIQGByxE?autoplay=1&mute=1&loop=1&playlist=dpfqIQGByxE&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Jardim de Aço",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Vyse equipa uma estrutura de metal líquido e, ao disparar, libera uma onda de espinhos metálicos em uma grande área ao seu redor.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipar",
+          "Value": "0,7 s"
+        },
+        {
+          "Name": "Tempo de desequipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Raio da área de efeito",
+          "Value": "28 m"
+        },
+        {
+          "Name": "Tempo de preparação da onda",
+          "Value": "4,4 s"
+        },
+        {
+          "Name": "Duração da desativação de armas",
+          "Value": "8 s"
+        },
+        {
+          "Name": "Dano causado",
+          "Value": "0 HP"
+        }
+      ],
+      "Limitations": "A onda possui um tempo de preparação de 4,4 segundos, permitindo que os inimigos tentem sair da área antes da aplicação do efeito.\n\nA habilidade desativa somente as armas primárias. Os inimigos ainda podem utilizar armas secundárias, como pistolas, e armas corpo a corpo.\n\nO efeito não causa dano e não elimina diretamente os adversários.\n\nA desativação dura 8 segundos, após os quais os inimigos recuperam a capacidade de utilizar suas armas primárias.\n\nA habilidade não impede os inimigos de se movimentarem ou utilizarem suas habilidades.\n\nO efeito considera a área tridimensional do jogo. Diferenças de altura podem influenciar a aplicação, mas não permitem escapar simplesmente agachando na borda em terrenos desnivelados após a correção do Patch 13.10.",
+      "Tips": "Após um período de preparação, os inimigos atingidos pela onda sofrem um efeito de desativação de armas, impedindo-os de utilizar suas armas primárias durante alguns segundos.\n\nO efeito não causa dano diretamente. Sua finalidade é retirar temporariamente dos adversários a capacidade de utilizar rifles, submetralhadoras, escopetas, metralhadoras e rifles de precisão, forçando-os a depender de armas secundárias ou outras alternativas.\n\nOs espinhos podem surgir em diferentes superfícies e alturas dentro da área de efeito, acompanhando a geometria do mapa.\n\nUtilize o Jardim de Aço durante execuções de bombsites, especialmente quando os adversários estiverem agrupados em posições defensivas. Desativar as armas primárias pode reduzir drasticamente a capacidade de resistência da equipe inimiga.\n\nCombine a ultimate com a Cerca-Viva (Q) para dividir os adversários e dificultar que eles escapem da área antes da aplicação do efeito.\n\nProcure utilizar a habilidade quando tiver informações sobre a localização dos inimigos. Como a preparação demora 4,4 segundos, ativá-la sem informações pode permitir que os adversários escapem.\n\nA habilidade também é eficiente para retomar bombsites. Quando os defensores estiverem posicionados no local, o Jardim de Aço pode obrigá-los a abandonar suas posições ou enfrentar sua equipe utilizando apenas armas secundárias.\n\nLembre-se de que o Jardim de Aço não impede a utilização de habilidades. Mesmo sem suas armas primárias, os inimigos ainda podem utilizar recursos para dificultar o avanço da sua equipe.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Vyse/Images/JardimDeAco.png",
+      "VideoUrl": "https://www.youtube.com/embed/Qq52Bn2Mk1I?autoplay=1&mute=1&loop=1&playlist=Qq52Bn2Mk1I&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

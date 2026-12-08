@@ -1,0 +1,293 @@
+{
+  "Name": "Reyna",
+  "Role": "Duelista",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Vitalidade",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "A passiva da Reyna permite que ela gere Orbes de Alma quando um agente inimigo morre após ter recebido dano dela nos últimos 3 segundos.",
+      "Statistics": [
+        {
+          "Name": "Janela de dano para geração do orbe",
+          "Value": "3s"
+        },
+        {
+          "Name": "Duração do Orbe de Alma",
+          "Value": "3s"
+        },
+        {
+          "Name": "Quantidade de orbes por eliminação",
+          "Value": "1"
+        },
+        {
+          "Name": "Condição para geração",
+          "Value": "Inimigo recebe dano de Reyna e morre"
+        },
+        {
+          "Name": "Habilidades que consomem orbes",
+          "Value": "Devorar (Q) e Dispensar (E)"
+        },
+        {
+          "Name": "Cargas necessárias",
+          "Value": "Pelo menos 1 carga disponível de Devorar/Dispensar"
+        },
+        {
+          "Name": "Cargas durante Imperatriz",
+          "Value": "Infinitas"
+        }
+      ],
+      "Limitations": "O inimigo precisa morrer até 3 segundos depois de receber dano de Reyna.\n\nO orbe desaparece após 3 segundos se não for consumido.\n\nFora da Imperatriz, Reyna precisa possuir cargas disponíveis de Devorar ou Dispensar para gerar orbes utilizáveis.\n\nUm orbe só pode ser consumido uma vez.\n\nReyna não escolhe livremente qual orbe consumir. As habilidades utilizam o orbe elegível mais antigo disponível.",
+      "Tips": "Isso significa que Reyna não precisa necessariamente conseguir o abate: se um aliado eliminar um inimigo que ela tenha danificado recentemente, o orbe também será gerado.\n\nOs Orbes de Alma são utilizados pelas habilidades Devorar (Q) e Dispensar (E). Cada orbe permanece disponível por 3 segundos antes de desaparecer.\n\nReyna não precisa realizar o último disparo. O dano causado por ela antes da eliminação já é suficiente.\n\nO consumo por Devorar exige que o vínculo entre Reyna e o orbe não seja interrompido por obstáculos. Durante a Imperatriz, Devorar é ativada automaticamente sem precisar desse vínculo. Dispensar continua dependendo de um orbe elegível.\n\nCause dano aos adversários mesmo quando não tiver certeza de conseguir a eliminação. Um aliado pode finalizar o inimigo e ainda gerar um orbe para você.\n\nAproveite os 3 segundos de duração dos orbes para decidir rapidamente entre recuperar vida com Devorar ou escapar com Dispensar.\n\nEvite gastar suas cargas desnecessariamente quando não houver uma oportunidade clara de aproveitar os orbes.\n\nAproveite as cargas ilimitadas e a ativação automática de Devorar após eliminações elegíveis para manter sua recuperação durante os confrontos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Reyna/Images/Vitalidade.png",
+      "VideoUrl": "https://www.youtube.com/embed/uoch9tW6h8I?autoplay=1&mute=1&loop=1&playlist=uoch9tW6h8I&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Olhar Voraz",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Reyna equipa um olho etéreo e pode lançá-lo para a frente. O olho atravessa obstáculos durante seu deslocamento e, ao chegar ao destino, permanece suspenso no ar por um curto período.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos por carga"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,77s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Distância de lançamento",
+          "Value": "10m"
+        },
+        {
+          "Name": "Tempo de deslocamento até a posição",
+          "Value": "Aproximadamente 0,55s"
+        },
+        {
+          "Name": "Tempo de preparação após chegar",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Vida do olho",
+          "Value": "60 HP"
+        },
+        {
+          "Name": "Duração do efeito de Visão Turva",
+          "Value": "1,6s"
+        },
+        {
+          "Name": "Limite de visão durante o efeito",
+          "Value": "6m"
+        }
+      ],
+      "Limitations": "O olho possui 60 HP e pode ser destruído pelos adversários.\n\nO efeito só atinge inimigos que estejam olhando para o olho e consigam enxergar seu centro.\n\nO lançamento normalmente percorre 10m, mas superfícies próximas podem encurtar o deslocamento.\n\nO efeito limita a visão dos inimigos a aproximadamente 6m, mas não os deixa completamente cegos.\n\nO olho permanece ativo por um período limitado e desaparece naturalmente.\n\nO olho consegue atravessar paredes e superfícies durante o deslocamento, mas precisa ficar visível para o inimigo para aplicar o efeito.",
+      "Tips": "Inimigos que olharem diretamente para o olho dentro de seu campo de visão serão afetados por Visão Turva, que limita drasticamente seu campo de visão.\n\nO olho pode ser destruído pelos adversários antes que desapareça naturalmente.\n\nA habilidade não afeta aliados nem a própria Reyna.\n\nLance o olho antes de avançar por um corredor ou entrada ocupada por adversários.\n\nAproveite a necessidade de os inimigos olharem para o olho para criar oportunidades de avanço.\n\nUtilize o Olhar Voraz para dificultar que adversários acompanhem sua movimentação.\n\nLance o olho através de paredes para atingir posições defensivas sem precisar se expor.\n\nUtilize o Olhar Voraz antes de avançar com Dispensar ou Devorar, aproveitando a desorientação dos adversários.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Reyna/Images/OlharVoraz.png",
+      "VideoUrl": "https://www.youtube.com/embed/g8mysr0yP9o?autoplay=1&mute=1&loop=1&playlist=g8mysr0yP9o&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Devorar",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Reyna consome instantaneamente um Orbe de Alma próximo, criando um vínculo entre ela e o orbe para absorver sua energia vital e recuperar vida rapidamente.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2 (Compartilhadas com Dispensar)"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos por carga"
+        },
+        {
+          "Name": "Tempo de ativação",
+          "Value": "0,1s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Cura máxima",
+          "Value": "50 HP"
+        },
+        {
+          "Name": "Duração da cura",
+          "Value": "3s"
+        },
+        {
+          "Name": "Aplicação da cura",
+          "Value": "1 HP por aplicação"
+        },
+        {
+          "Name": "Frequência de cura",
+          "Value": "Aproximadamente 16,7 aplicações/s"
+        },
+        {
+          "Name": "Vida temporária máxima",
+          "Value": "50 HP"
+        },
+        {
+          "Name": "Vida máxima com sobrecura",
+          "Value": "150 HP"
+        },
+        {
+          "Name": "Duração da vida temporária",
+          "Value": "10s"
+        },
+        {
+          "Name": "Duração da cura durante Imperatriz",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Vida temporária durante Imperatriz",
+          "Value": "Permanente"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "6m (Raio de busca do orbe)"
+        }
+      ],
+      "Limitations": "Fora da Imperatriz, Reyna precisa consumir um Orbe de Alma disponível.\n\nA cura depende de um vínculo entre Reyna e o orbe. Obstáculos podem interrompê-lo.\n\nReyna não escolhe manualmente qual orbe consumir. A habilidade utiliza automaticamente o orbe elegível mais antigo.\n\nA habilidade não recupera escudos.\n\nA vida excedente é temporária e desaparece após 10 segundos fora da Imperatriz.\n\nSe Reyna se afastar ou perder a conexão por causa de obstáculos, a cura é interrompida.\n\nDurante a ultimate, a cura é automática após eliminações elegíveis, não consome o orbe e a sobrecura não desaparece.\n\nDevorar e Dispensar utilizam o mesmo conjunto de cargas. Gastar uma carga em uma delas reduz a disponibilidade da outra.",
+      "Tips": "A habilidade recupera até 50 HP. Caso Reyna já esteja com a vida completa, a cura excedente transforma-se em vida temporária, permitindo alcançar até 150 HP no total, incluindo a vida normal, mas sem recuperar escudos.\n\nDurante a ultimate Imperatriz, Devorar é ativada automaticamente quando Reyna consegue uma eliminação elegível. Nesse estado, a cura excedente torna-se permanente e não é necessário consumir o Orbe de Alma.\n\nUtilize Devorar após uma troca de tiros para recuperar vida antes de enfrentar outro adversário.\n\nQuando estiver com 100 HP, aproveite a habilidade para alcançar até 150 HP temporariamente.\n\nProcure consumir o orbe atrás de uma cobertura para evitar que o vínculo seja interrompido por obstáculos ou que você fique exposto.\n\nAvalie se vale mais a pena utilizar Devorar para recuperar vida ou guardar a carga para Dispensar.\n\nAproveite a ativação automática para continuar recuperando vida durante confrontos consecutivos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Reyna/Images/Devorar.png",
+      "VideoUrl": "https://www.youtube.com/embed/FWffzyY3NBk?autoplay=1&mute=1&loop=1&playlist=FWffzyY3NBk&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Dispensar",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Reyna consome instantaneamente um Orbe de Alma próximo, tornando-se intangível por um curto período.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2 (Compartilhadas com Devorar)"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos por carga"
+        },
+        {
+          "Name": "Tempo de ativação",
+          "Value": "Instantâneo"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Duração da intangibilidade",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Velocidade máxima de movimentação",
+          "Value": "12m/s"
+        },
+        {
+          "Name": "Duração da invisibilidade durante Imperatriz",
+          "Value": "1,5s"
+        }
+      ],
+      "Limitations": "Fora da Imperatriz, Reyna precisa consumir um Orbe de Alma elegível.\n\nDispensar e Devorar utilizam as mesmas cargas. Gastar uma delas reduz a disponibilidade da outra.\n\nNão é possível disparar, recarregar ou utilizar armas durante a intangibilidade.\n\nReyna não pode utilizar outras habilidades enquanto Dispensar estiver ativo.\n\nA intangibilidade dura apenas 1,5 segundo, mas pode ser encerrada antecipadamente por uma nova ativação.\n\nO orbe precisa ser elegível para consumo. Obstáculos que impediriam o vínculo de Devorar também podem impedir a utilização de Dispensar.\n\nA invisibilidade adicional termina junto com a intangibilidade. Ao reaparecer, Reyna emite uma risada audível que pode revelar sua posição.\n\nA intangibilidade não deve ser confundida com imunidade a todos os efeitos do jogo; ela protege contra dano, mas não significa que qualquer efeito de controle seja ignorado.",
+      "Tips": "Enquanto está nesse estado, ela fica imune a danos e pode se movimentar livremente, mas não consegue utilizar armas ou outras habilidades.\n\nDurante a ultimate Imperatriz, Dispensar também concede invisibilidade, fazendo com que Reyna desapareça completamente da visão dos adversários enquanto estiver sob seu efeito.\n\nEnquanto estiver nesse estado, Reyna não pode receber dano de ataques convencionais e habilidades que causam dano.\n\nUtilize Dispensar após uma eliminação para escapar de uma posição perigosa.\n\nAproveite a intangibilidade para atravessar áreas expostas e alcançar coberturas.\n\nUtilize Olhar Voraz antes de avançar e Dispensar depois de conseguir uma eliminação.\n\nAproveite a invisibilidade adicional para mudar de posição sem revelar visualmente seu deslocamento.\n\nEncerre Dispensar antecipadamente quando não precisar utilizar toda a duração, permitindo retornar à utilização de armas mais cedo.\n\nAvalie se a situação exige uma fuga ou se é melhor guardar o orbe para recuperar vida com Devorar.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Reyna/Images/Dispensar.png",
+      "VideoUrl": "https://www.youtube.com/embed/y625nPEtlFo?autoplay=1&mute=1&loop=1&playlist=y625nPEtlFo&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Imperatriz",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Reyna ativa sua ultimate e entra em um estado de frenesi, recebendo um Estimulante de Combate que melhora sua velocidade de disparo, equipagem de armas, recarga e recuperação.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "7 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de ativação",
+          "Value": "Instantâneo"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "1s"
+        },
+        {
+          "Name": "Duração",
+          "Value": "Até morrer ou terminar a rodada"
+        },
+        {
+          "Name": "Aumento da velocidade de disparo",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de equipagem",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de recarga",
+          "Value": "10%"
+        },
+        {
+          "Name": "Aumento da velocidade de recuperação",
+          "Value": "10%"
+        },
+        {
+          "Name": "Cargas de Devorar durante ultimate",
+          "Value": "Ilimitadas"
+        },
+        {
+          "Name": "Cargas de Dispensar durante ultimate",
+          "Value": "Ilimitadas"
+        },
+        {
+          "Name": "Duração da intangibilidade de Dispensar",
+          "Value": "1,5s"
+        }
+      ],
+      "Limitations": "A ultimate exige 7 pontos e possui aproximadamente 1 segundo de preparação.\n\nNão possui duração fixa, mas termina quando Reyna morre ou a rodada acaba.\n\nA habilidade não exige eliminações para permanecer ativa, mas elas são importantes para aproveitar suas habilidades de recuperação e mobilidade.\n\nA cura automática depende de uma eliminação elegível, seguindo a regra de dano de Reyna nos últimos 3 segundos.\n\nMesmo com cargas ilimitadas, ainda é necessário possuir um Orbe de Alma elegível para ativá-la.\n\nDispensar continua impedindo o uso de armas e outras habilidades durante seu efeito.\n\nA invisibilidade adicional de Dispensar termina quando a habilidade acaba. Ao reaparecer, Reyna produz uma risada audível.\n\nOs bônus de combate não representam aumento de dano das armas, mas sim melhorias de velocidade.",
+      "Tips": "Enquanto Imperatriz estiver ativa:\n- Os inimigos que entram em seu campo de visão ficam destacados em vermelho.\n- Devorar e Dispensar recebem cargas ilimitadas.\n- Devorar é ativada automaticamente após eliminações elegíveis, sem consumir Orbes de Alma.\n- A sobrecura de Devorar torna-se permanente.\n- Dispensar concede invisibilidade adicional enquanto mantém a intangibilidade.\n\nA ultimate permanece ativa até Reyna morrer ou a rodada terminar.\n\nAtive Imperatriz antes de iniciar confrontos importantes para aproveitar os bônus de velocidade.\n\nAproveite a cura automática de Devorar para permanecer em combate após conseguir eliminações.\n\nUtilize Dispensar após eliminar um adversário para escapar de outros inimigos e mudar de posição.\n\nA sobrecura permanente durante Imperatriz permite acumular vida adicional sem o desaparecimento temporário que ocorre fora da ultimate.\n\nAproveite a maior velocidade de disparo e recarga para vencer confrontos consecutivos.\n\nUtilize o destaque vermelho dos inimigos para facilitar a identificação de adversários durante os confrontos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Reyna/Images/Imperatriz.png",
+      "VideoUrl": "https://www.youtube.com/embed/tkcnw60-IT8?autoplay=1&mute=1&loop=1&playlist=tkcnw60-IT8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

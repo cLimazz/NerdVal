@@ -1,0 +1,315 @@
+{
+  "Name": "Tejo",
+  "Role": "Iniciador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Drone Furtivo",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Tejo equipa um drone furtivo que pode ser lançado para a frente e controlado remotamente. Durante o controle, ele consegue movimentar o dispositivo pelo cenário para explorar posições inimigas.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "400 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,3s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Vida do drone",
+          "Value": "42 HP"
+        },
+        {
+          "Name": "Duração máxima",
+          "Value": "6s"
+        },
+        {
+          "Name": "Raio de visão",
+          "Value": "18m"
+        },
+        {
+          "Name": "Raio de detecção",
+          "Value": "18m"
+        },
+        {
+          "Name": "Tempo de preparação do pulso",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Raio do pulso",
+          "Value": "16m"
+        },
+        {
+          "Name": "Velocidade de expansão do pulso",
+          "Value": "16m em 0,7s"
+        },
+        {
+          "Name": "Duração da Supressão",
+          "Value": "8s"
+        },
+        {
+          "Name": "Duração da Revelação",
+          "Value": "Não confirmada"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Não possui"
+        }
+      ],
+      "Limitations": "Tejo permanece parado e vulnerável enquanto controla o drone.\n\nSe Tejo receber dano durante o controle, a habilidade é encerrada antecipadamente.\n\nO drone possui 42 HP e pode ser destruído pelos inimigos.\n\nA duração máxima de funcionamento é de 6 segundos.\n\nO drone se movimenta pelo chão e não atravessa obstáculos sólidos.\n\nInimigos próximos podem perceber o drone, apesar de sua característica furtiva.\n\nA detecção visual depende do campo de visão do dispositivo.\n\nO pulso exige linha de visão entre sua origem e os inimigos atingidos.\n\nA revelação e a supressão não atravessam obstáculos que bloqueiem a linha de visão.",
+      "Tips": "O drone possui um sistema de detecção que identifica adversários próximos dentro de seu campo de visão. Ao utilizar novamente o disparo, ele libera um pulso que revela e suprime os inimigos atingidos.\n\nA revelação permite identificar a posição dos adversários, enquanto a supressão impede temporariamente que eles utilizem suas habilidades.\n\nDesde o Patch 12.00, o pulso passou a aplicar revelação integral, em vez da revelação parcial anterior, mas seu raio foi reduzido de 30 para 16 metros.\n\nO jogador pode encerrar manualmente o controle antes do término da duração.\n\nUtilize o drone para verificar corredores, entradas e posições defensivas.\n\nAtingir inimigos impede temporariamente que utilizem habilidades, criando oportunidades para sua equipe avançar.\n\nUtilize o drone para identificar e suprimir adversários antes de direcionar os ataques da habilidade E.\n\nO drone pode realizar um salto para liberar o pulso, permitindo atingir adversários em posições próximas.\n\nComo Tejo fica parado durante o controle, procure cobertura antes de ativar o dispositivo.\n\nPosicione o drone de maneira que consiga identificar os adversários antes de liberar o pulso.\n\nCom apenas 6 segundos de duração, planeje o percurso antes de iniciar a exploração.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Tejo/Images/DroneFurtivo.png",
+      "VideoUrl": "https://www.youtube.com/embed/R8hdVcvE-Ic?autoplay=1&mute=1&loop=1&playlist=R8hdVcvE-Ic&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Entrega Especial",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Tejo equipa uma granada adesiva e a lança na direção desejada. Ao usar o disparo principal, ela gruda na primeira superfície atingida; com o disparo alternativo, ela realiza um ricochete antes de explodir.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,5 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,4 s"
+        },
+        {
+          "Name": "Tempo até a explosão após o impacto final",
+          "Value": "0,9 s"
+        },
+        {
+          "Name": "Duração máxima do projétil",
+          "Value": "3 s"
+        },
+        {
+          "Name": "Raio interno de dano máximo",
+          "Value": "1,25 m"
+        },
+        {
+          "Name": "Raio externo da explosão",
+          "Value": "5,25 m"
+        },
+        {
+          "Name": "Dano máximo",
+          "Value": "35"
+        },
+        {
+          "Name": "Dano mínimo",
+          "Value": "20"
+        },
+        {
+          "Name": "Duração da concussão",
+          "Value": "2,5 s"
+        },
+        {
+          "Name": "Ricochetes com disparo alternativo",
+          "Value": "1"
+        }
+      ],
+      "Limitations": "A habilidade possui apenas uma carga e precisa ser comprada por 200 créditos.\n\nO disparo principal faz a granada grudar na primeira superfície atingida.\n\nO disparo alternativo permite apenas um ricochete antes da explosão.\n\nO projétil desaparece caso não atinja a quantidade necessária de superfícies dentro do limite de 3 segundos.\n\nA granada pode afetar aliados e o próprio Tejo. O dano causado a aliados e a si mesmo é reduzido; não foi encontrado um percentual atual confirmado para essa redução.\n\nA concussão não perde duração na borda da explosão, mas o dano diminui conforme a distância do centro.",
+      "Tips": "Após atingir a superfície final, a granada gera uma área de explosão que causa dano e concussão aos jogadores dentro do raio. A concussão dura 2,5 segundos, independentemente da distância do alvo em relação ao centro da explosão. O dano, por outro lado, diminui conforme o alvo se afasta do centro.\n\nA explosão também pode afetar jogadores através de paredes e outros elementos do cenário, ou seja, não depende de linha de visão direta entre a granada e o alvo.\n\nAproveite a capacidade da explosão de afetar jogadores através de elementos do cenário para atingir inimigos escondidos.\n\nUtilize o disparo alternativo para fazer a granada alcançar posições que não podem ser atingidas diretamente.\n\nCoordene a explosão com habilidades de entrada e avanço da equipe, aproveitando os 2,5 segundos de concussão.\n\nProcure atingir o centro da explosão para causar 35 de dano. Nas extremidades, o dano cai até 20.\n\nA habilidade também pode concussar companheiros, então evite lançá-la sem considerar a posição da equipe.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Tejo/Images/EntregaEspecial.png",
+      "VideoUrl": "https://www.youtube.com/embed/76LuUFLBTLc?autoplay=1&mute=1&loop=1&playlist=76LuUFLBTLc&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Rajada Guiada",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Tejo equipa um sistema de mira tática que exibe uma representação do mapa ao seu redor. Com o disparo principal, seleciona até dois locais para receber os ataques. Após confirmar a seleção com o disparo alternativo, Tejo lança os mísseis, que viajam autonomamente até os pontos marcados.",
+      "Statistics": [
+        {
+          "Name": "Cargas máximas",
+          "Value": "2"
+        },
+        {
+          "Name": "Carga gratuita por rodada",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo da carga adicional",
+          "Value": "150 créditos"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,7 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,92 s"
+        },
+        {
+          "Name": "Alcance máximo de seleção",
+          "Value": "45 m"
+        },
+        {
+          "Name": "Tempo de preparação antes da primeira explosão",
+          "Value": "1,25 s"
+        },
+        {
+          "Name": "Quantidade de explosões por míssil",
+          "Value": "3"
+        },
+        {
+          "Name": "Intervalo entre explosões",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Duração aproximada da sequência de explosões",
+          "Value": "1,6 s"
+        },
+        {
+          "Name": "Raio interno de dano máximo",
+          "Value": "2,5 m"
+        },
+        {
+          "Name": "Raio externo da explosão",
+          "Value": "4,5 m"
+        },
+        {
+          "Name": "Dano por explosão (raio interno)",
+          "Value": "65"
+        },
+        {
+          "Name": "Dano por explosão (raio externo)",
+          "Value": "50"
+        },
+        {
+          "Name": "Dano total máximo por míssil",
+          "Value": "195"
+        },
+        {
+          "Name": "Dano total mínimo por míssil",
+          "Value": "150"
+        },
+        {
+          "Name": "Dano contra objetos não jogadores",
+          "Value": "50% do dano normal"
+        }
+      ],
+      "Limitations": "A habilidade possui no máximo duas cargas.\n\nTejo recebe uma carga gratuitamente no início de cada rodada. A carga adicional custa 150 créditos.\n\nCada míssil lançado consome uma carga, mesmo que não atinja nenhum inimigo.\n\nNão existe mais tempo de recarga entre utilizações: O jogador precisa administrar as cargas disponíveis.\n\nO alcance máximo de seleção é de 45 metros a partir da posição de Tejo.\n\nA interface de mira não exibe o mapa inteiro, apenas a região dentro do alcance disponível.\n\nOs ataques também podem atingir aliados e o próprio Tejo, portanto é necessário considerar a posição da equipe.\n\nObjetos que não sejam jogadores recebem apenas 50% do dano normal.",
+      "Tips": "Quando chegam ao destino, os mísseis iniciam uma sequência de três explosões consecutivas, causando dano aos jogadores dentro da área de efeito. Cada explosão possui uma área interna, que causa dano máximo, e uma área externa, na qual o dano diminui conforme a distância do centro.\n\nA habilidade não exige que Tejo tenha linha de visão direta dos locais selecionados. Os mísseis conseguem atingir posições atrás de paredes e obstáculos, desde que estejam dentro do alcance de seleção.\n\nUtilize a habilidade para obrigar inimigos escondidos atrás de obstáculos a abandonarem suas posições.\n\nSelecione dois pontos próximos ou separados para pressionar diferentes posições defensivas.\n\nAproveite o dano contra objetos para destruir equipamentos inimigos, como armadilhas e dispositivos posicionáveis.\n\nCoordene os ataques com habilidades de entrada para aproveitar o deslocamento dos inimigos causado pelas explosões.\n\nComo existe apenas uma carga gratuita por rodada, pense bem antes de gastar a segunda carga comprada.\n\nUtilize a sequência de explosões para impedir que inimigos permaneçam em uma região durante o ataque.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Tejo/Images/RajadaGuiada.png",
+      "VideoUrl": "https://www.youtube.com/embed/g9WrZiaim2c?autoplay=1&mute=1&loop=1&playlist=g9WrZiaim2c&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Armagedom",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Tejo equipa um mapa tático que permite definir a trajetória de um ataque aéreo. Com o disparo principal, seleciona o ponto de origem do ataque. Em seguida, seleciona o ponto final, determinando a direção da trajetória, e confirma o lançamento.",
+      "Statistics": [
+        {
+          "Name": "Pontos de ultimate necessários",
+          "Value": "9"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,6 s"
+        },
+        {
+          "Name": "Tempo de ativação inicial",
+          "Value": "0,33 s"
+        },
+        {
+          "Name": "Tempo de preparação do ataque",
+          "Value": "2,75 s"
+        },
+        {
+          "Name": "Tempo total até o início do ataque",
+          "Value": "3,08 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "1 s"
+        },
+        {
+          "Name": "Alcance máximo para selecionar a origem",
+          "Value": "52,5 m"
+        },
+        {
+          "Name": "Comprimento total da trajetória",
+          "Value": "32 m"
+        },
+        {
+          "Name": "Largura da trajetória",
+          "Value": "12 m"
+        },
+        {
+          "Name": "Quantidade de segmentos",
+          "Value": "16"
+        },
+        {
+          "Name": "Comprimento de cada segmento",
+          "Value": "2 m"
+        },
+        {
+          "Name": "Explosões por segmento",
+          "Value": "4"
+        },
+        {
+          "Name": "Intervalo entre explosões do mesmo segmento",
+          "Value": "0,25 s"
+        },
+        {
+          "Name": "Dano por explosão",
+          "Value": "60"
+        },
+        {
+          "Name": "Duração das explosões por segmento",
+          "Value": "0,75 s entre a primeira e a última explosão"
+        }
+      ],
+      "Limitations": "A habilidade exige 9 pontos de ultimate.\n\nÉ necessário selecionar dois pontos para definir a trajetória do ataque: Origem e ponto final.\n\nA habilidade não permite escolher livremente o comprimento da trajetória: O ataque possui 32 metros de comprimento e 12 metros de largura.\n\nOs segmentos explodem em sequência, portanto o ataque não atinge toda a trajetória simultaneamente.\n\nA habilidade também pode atingir aliados e o próprio Tejo, exigindo cuidado com o posicionamento da equipe.",
+      "Tips": "Após um breve período de preparação, uma sequência de explosões percorre o caminho definido, causando dano aos jogadores atingidos.\n\nA trajetória é dividida em 16 segmentos consecutivos. Cada segmento provoca quatro explosões em sequência, causando dano repetidamente aos jogadores que permanecerem dentro da área atingida.\n\nO disparo alternativo durante a seleção permite cancelar o ponto de origem e interromper o processo de mira.\n\nApenas o ponto de origem precisa estar dentro do alcance máximo de 52,5 metros.\n\nA trajetória pode ultrapassar o alcance máximo de seleção da origem, permitindo atingir regiões mais distantes.\n\nJogadores que permanecerem na área durante as explosões podem receber múltiplas instâncias de dano.\n\nUtilize a trajetória para expulsar inimigos de regiões defensivas e posições protegidas.\n\nAproveite o fato de que somente a origem precisa estar dentro dos 52,5 metros para direcionar a trajetória a regiões mais distantes.\n\nUtilize a sequência de explosões para impedir que os inimigos avancem ou permaneçam em determinada região.\n\nCoordene o ataque com habilidades de controle e avanço para dificultar a fuga dos adversários.\n\nObserve a disposição dos inimigos antes de confirmar o ponto final, procurando atingir o maior número possível de posições.\n\nComo a habilidade também causa dano aos companheiros, avise a equipe antes de utilizá-la em uma região disputada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Tejo/Images/Armagedom.png",
+      "VideoUrl": "https://www.youtube.com/embed/ZAWebq8UEc8?autoplay=1&mute=1&loop=1&playlist=ZAWebq8UEc8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

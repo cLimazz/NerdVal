@@ -1,0 +1,295 @@
+{
+  "Name": "Raze",
+  "Role": "Duelista",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Bumba",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Equipe um Bumba. Ao disparar, Raze lança um robô que avança pelo chão em linha reta, ricocheteando nas paredes.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Vida do Bumba",
+          "Value": "60 HP"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,1s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0s"
+        },
+        {
+          "Name": "Duração total",
+          "Value": "5s"
+        },
+        {
+          "Name": "Alcance máximo de detecção",
+          "Value": "15m"
+        },
+        {
+          "Name": "Distância necessária para explosão",
+          "Value": "2,5m"
+        },
+        {
+          "Name": "Tempo de preparação da explosão",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Raio interno da explosão",
+          "Value": "2m"
+        },
+        {
+          "Name": "Raio externo da explosão",
+          "Value": "6m"
+        },
+        {
+          "Name": "Dano máximo",
+          "Value": "80 HP"
+        },
+        {
+          "Name": "Dano mínimo",
+          "Value": "30 HP"
+        },
+        {
+          "Name": "Dano a objetos",
+          "Value": "Multiplicador de 2,5x"
+        }
+      ],
+      "Limitations": "O Bumba possui 60 HP e pode ser destruído por disparos inimigos antes de alcançar seu alvo.\n\nO robô percorre o chão e não atravessa paredes. Ele ricocheteia nas superfícies para continuar seu deslocamento.\n\nPrecisa identificar inimigos dentro do cone frontal e a uma distância de até 15m.\n\nAo perder o alvo e sair do alcance de detecção, pode voltar a avançar em linha reta.\n\nDesaparece após 5 segundos, mesmo que não tenha encontrado um inimigo.\n\nDesde o Patch 12.02, o Bumba pode sofrer efeitos de Concussão.\n\nNão causa dano a Raze nem aos seus aliados.",
+      "Tips": "Utilize o Bumba para verificar corredores, entradas e posições onde inimigos possam estar escondidos.\n\nO robô procura inimigos dentro de um cone frontal. Quando identifica um alvo, emite um aviso sonoro, muda sua trajetória para persegui-lo e acelera. Ao alcançar uma distância suficiente, salta e explode, causando dano aos inimigos próximos.\n\nA explosão possui duas áreas de dano: Uma interna, que causa o dano máximo, e uma externa, na qual o dano diminui conforme o alvo se afasta do centro.\n\nUtilize o Bumba para verificar corredores, entradas e posições onde inimigos possam estar escondidos.\n\nAproveite o aviso sonoro e a perseguição para obrigar adversários a abandonar posições ou desviar a atenção.\n\nAvance junto com o Bumba para aproveitar a movimentação dos inimigos que tentarem destruí-lo.\n\nUtilize as paredes para direcionar o robô por caminhos indiretos e verificar ângulos que não estejam diretamente à sua frente.\n\nProcure fazer o robô alcançar o alvo de perto para aproveitar os 80 HP de dano máximo da explosão.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Raze/Images/Bumba.png",
+      "VideoUrl": "https://www.youtube.com/embed/wRM_mYA5Lm0?autoplay=1&mute=1&loop=1&playlist=wRM_mYA5Lm0&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Carga de Explosivos",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "A Carga de Explosivos é um dispositivo que Raze lança e que adere à primeira superfície atingida. Após a implantação, ela pode ser detonada manualmente, causando uma explosão que empurra jogadores e objetos próximos.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos por carga"
+        },
+        {
+          "Name": "Vida da carga",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "Instantâneo"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo para armar",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Duração máxima",
+          "Value": "5s"
+        },
+        {
+          "Name": "Raio interno da explosão",
+          "Value": "2m"
+        },
+        {
+          "Name": "Raio externo da explosão",
+          "Value": "5m"
+        },
+        {
+          "Name": "Dano máximo após armada",
+          "Value": "50 HP"
+        },
+        {
+          "Name": "Dano mínimo após armada",
+          "Value": "10 HP"
+        },
+        {
+          "Name": "Dano antes de armar",
+          "Value": "0"
+        },
+        {
+          "Name": "Duração da força da explosão",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Multiplicador de dano a objetos",
+          "Value": "2,25x"
+        }
+      ],
+      "Limitations": "A carga possui 20 HP e pode ser destruída por disparos inimigos.\n\nA carga precisa permanecer implantada por 1,5s para ficar completamente armada e causar dano aos inimigos.\n\nSe detonada antes de estar armada, não causa dano aos agentes, mas ainda produz o impulso de deslocamento.\n\nA explosão não causa dano aos aliados nem à própria Raze, mas pode provocar um pequeno deslocamento nos companheiros.\n\nDesde o Patch 11.08, efeitos de Lentidão podem afetar Raze enquanto ela está no ar após utilizar a carga, reduzindo a força do impulso.\n\nA explosão produz um som mais perceptível a distâncias maiores, permitindo que adversários identifiquem melhor a utilização da habilidade.",
+      "Tips": "A habilidade tem duas funções importantes: Causar dano aos inimigos quando a carga está armada e impulsionar Raze para ganhar mobilidade, alcançar posições elevadas ou atravessar espaços rapidamente.\n\nUtilize a explosão abaixo de Raze para alcançar posições elevadas e surpreender adversários.\n\nPosicione a carga atrás de Raze para impulsioná-la para a frente.\n\nUtilize as duas cargas em sequência para alcançar distâncias maiores ou ganhar altura adicional.\n\nQuando possível, aguarde os 1,5s necessários para armar a carga antes de detoná-la próximo aos inimigos.\n\nUtilize a habilidade para escapar de situações desfavoráveis ou mudar rapidamente de posição.\n\nLembre-se de que os adversários podem ouvir o som da explosão a uma distância considerável e antecipar sua movimentação.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Raze/Images/CargaDeExplosivos.png",
+      "VideoUrl": "https://www.youtube.com/embed/aHDUMf9Pb7k?autoplay=1&mute=1&loop=1&playlist=aHDUMf9Pb7k&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Cartuchos de Tinta",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Raze equipa uma granada de fragmentação que pode ser lançada de duas maneiras: com o disparo principal, seguindo uma trajetória mais longa, ou com o disparo alternativo, realizando um lançamento curto por baixo.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "2 eliminações"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Quantidade de submunições",
+          "Value": "4"
+        },
+        {
+          "Name": "Tempo de detonação da granada principal",
+          "Value": "2,25s"
+        },
+        {
+          "Name": "Tempo de detonação das submunições",
+          "Value": "0,667s"
+        },
+        {
+          "Name": "Raio interno da explosão principal",
+          "Value": "2,5m"
+        },
+        {
+          "Name": "Raio externo da explosão principal",
+          "Value": "5,5m"
+        },
+        {
+          "Name": "Raio externo das explosões secundárias",
+          "Value": "5,25m"
+        },
+        {
+          "Name": "Dano máximo por explosão",
+          "Value": "55 HP"
+        },
+        {
+          "Name": "Dano mínimo por explosão",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Dano a aliados",
+          "Value": "1/3 do dano normal"
+        }
+      ],
+      "Limitations": "Raze possui apenas uma carga disponível inicialmente. Ela é recuperada após conseguir duas eliminações.\n\nA granada é um projétil sujeito à gravidade e pode sofrer ricochetes em superfícies.\n\nA granada principal possui um intervalo antes de explodir. As submunições também precisam completar sua própria sequência de detonação.\n\nAs quatro submunições são espalhadas ao redor do ponto da explosão principal, portanto não atingem necessariamente o mesmo local.\n\nO dano diminui conforme o alvo se distancia do centro de cada explosão, podendo chegar a apenas 1 HP na extremidade.\n\nA habilidade também pode causar dano aos companheiros, mas o dano recebido por eles é reduzido para um terço do valor normal.",
+      "Tips": "Após um intervalo, a granada principal explode e libera quatro submunições. Cada uma delas cai no chão e explode separadamente, causando dano aos jogadores próximos.\n\nTanto a explosão principal quanto as explosões secundárias possuem uma área interna de dano máximo e uma área externa na qual o dano diminui conforme a distância do centro.\n\nUtilize a granada em locais fechados ou posições ocupadas por inimigos para dificultar a permanência deles.\n\nAproveite a explosão principal para espalhar as quatro submunições e atingir diferentes áreas.\n\nUtilize o lançamento por baixo quando precisar jogar a granada em uma distância curta.\n\nLance a granada em entradas e corredores para obrigar os adversários a abandonar suas posições.\n\nCombine os Cartuchos de Tinta com a Carga de Explosivos para pressionar inimigos enquanto ganha mobilidade.\n\nEvite lançar a granada em posições ocupadas por companheiros, pois eles também recebem dano.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Raze/Images/CartuchosDeTinta.png",
+      "VideoUrl": "https://www.youtube.com/embed/6g0pS9A_mIU?autoplay=1&mute=1&loop=1&playlist=6g0pS9A_mIU&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Estraga-prazeres",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Raze equipa um lança-foguetes com um único disparo. Ao utilizar o disparo principal, ela lança um foguete que percorre uma trajetória em linha reta até atingir uma superfície ou jogador, provocando uma explosão de grande alcance.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,4s"
+        },
+        {
+          "Name": "Duração máxima da habilidade",
+          "Value": "10s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Munição",
+          "Value": "1 foguete"
+        },
+        {
+          "Name": "Raio interno da explosão",
+          "Value": "4m"
+        },
+        {
+          "Name": "Raio externo da explosão",
+          "Value": "7m"
+        },
+        {
+          "Name": "Dano máximo",
+          "Value": "150 HP"
+        },
+        {
+          "Name": "Dano mínimo",
+          "Value": "30 HP"
+        },
+        {
+          "Name": "Dano a aliados",
+          "Value": "Reduzido (Percentual não confirmado)"
+        },
+        {
+          "Name": "Dano a Raze",
+          "Value": "Sim"
+        }
+      ],
+      "Limitations": "Raze possui apenas 10 segundos para disparar o foguete. Caso não o faça, perde a habilidade e o lança-foguetes é desequipado.\n\nA habilidade disponibiliza apenas um foguete por ativação.\n\nO foguete pode ser interceptado e destruído por habilidades que destroem projéteis.\n\nO foguete explode ao entrar em contato com uma superfície ou jogador, não sendo necessário atingir diretamente o corpo de um adversário.\n\nA explosão também pode atingir companheiros de equipe, embora o dano seja reduzido.\n\nRaze também pode receber dano da própria explosão se estiver dentro da área afetada.\n\nA ativação possui um aviso sonoro bastante característico, permitindo que os adversários antecipem o lançamento e procurem abrigo.\n\nO dano diminui conforme a distância do centro da explosão, podendo chegar a 30 HP na extremidade da área externa.",
+      "Tips": "A explosão causa dano aos inimigos e também pode atingir Raze e seus aliados. O dano varia conforme a distância do centro da explosão: Dentro da área interna, causa dano máximo; na área externa, o dano diminui progressivamente.\n\nO disparo também provoca um impulso para trás em Raze, na direção oposta à trajetória do foguete.\n\nProcure disparar em locais ocupados por vários inimigos para aproveitar a grande área de explosão.\n\nUtilize o foguete para expulsar adversários de posições defensivas e ângulos fechados.\n\nAproveite o impulso contrário ao disparo para realizar deslocamentos e surpreender os adversários.\n\nPrepare o posicionamento antes de ativar a ultimate, evitando desperdiçar os 10 segundos disponíveis.\n\nUtilize a Carga de Explosivos para alcançar posições inesperadas antes de disparar o foguete.\n\nProcure atingir superfícies próximas aos inimigos, em vez de depender exclusivamente de acertar diretamente seus corpos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Raze/Images/EstragaPrazeres.png",
+      "VideoUrl": "https://www.youtube.com/embed/qf_tYt6MP6s?autoplay=1&mute=1&loop=1&playlist=qf_tYt6MP6s&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

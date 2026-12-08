@@ -1,0 +1,313 @@
+{
+  "Name": "Neon",
+  "Role": "Duelista",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Bateria",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "A Bateria é o recurso energético que alimenta as habilidades de mobilidade da Neon.",
+      "Statistics": [
+        {
+          "Name": "Energia máxima",
+          "Value": "100 unidades"
+        },
+        {
+          "Name": "Consumo de energia",
+          "Value": "6,25 unidades/s"
+        },
+        {
+          "Name": "Recuperação de energia",
+          "Value": "1,67 unidades/s"
+        },
+        {
+          "Name": "Tempo para recuperação completa",
+          "Value": "60s"
+        },
+        {
+          "Name": "Energia necessária para reativar a Corrida de Alta Velocidade",
+          "Value": "2 unidades"
+        },
+        {
+          "Name": "Recuperação instantânea durante a ultimate",
+          "Value": "100% da energia"
+        },
+        {
+          "Name": "Tempo de consumo contínuo até esgotar",
+          "Value": "16s"
+        }
+      ],
+      "Limitations": "Neon possui apenas 100 unidades de energia, que são consumidas durante a utilização de habilidades que dependem da Bateria.\n\nQuando a energia chega a zero, as habilidades que dependem dela são desativadas automaticamente.\n\nA energia precisa ser recuperada naturalmente antes de ser utilizada novamente.\n\nA Corrida de Alta Velocidade e a ultimate utilizam a mesma reserva energética.\n\nA recuperação instantânea de energia por eliminações acontece enquanto a ultimate está ativa. Fora dela, a recuperação continua sendo gradual.",
+      "Tips": "Ela possui uma reserva de 100 unidades de energia, utilizada principalmente pela Corrida de Alta Velocidade e pela habilidade suprema.\n\nQuando não está sendo consumida, a energia é recuperada automaticamente ao longo do tempo. Durante a habilidade suprema, eliminações também restauram instantaneamente toda a energia da Bateria.\n\nEvite consumir toda a Bateria sem necessidade, principalmente antes de confrontos importantes.\n\nAproveite momentos de segurança para permitir que a energia seja restaurada.\n\nProcure iniciar confrontos com uma quantidade suficiente de energia para utilizar a Corrida de Alta Velocidade.\n\nAproveite as eliminações durante a ultimate para recuperar a Bateria e prolongar sua capacidade de utilização.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Neon/Images/Bateria.png",
+      "VideoUrl": "https://www.youtube.com/embed/2GLBZse2Beo?autoplay=1&mute=1&loop=1&playlist=2GLBZse2Beo&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Via Expressa",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Neon dispara duas linhas de energia pelo chão à sua frente. Elas se estendem até uma curta distância ou até atingirem uma superfície, formando duas paredes paralelas de eletricidade estática que bloqueiam a visão.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Tempo para guardar a arma",
+          "Value": "1s"
+        },
+        {
+          "Name": "Comprimento máximo total",
+          "Value": "46,5m"
+        },
+        {
+          "Name": "Comprimento à frente de Neon",
+          "Value": "45m"
+        },
+        {
+          "Name": "Comprimento atrás de Neon",
+          "Value": "1,5m"
+        },
+        {
+          "Name": "Distância entre as paredes",
+          "Value": "3,5m"
+        },
+        {
+          "Name": "Duração das paredes",
+          "Value": "4s"
+        },
+        {
+          "Name": "Dissipação das paredes",
+          "Value": "2s"
+        }
+      ],
+      "Limitations": "As duas paredes seguem uma linha reta e não podem ser curvadas durante a utilização.\n\nO disparo para ao atingir uma superfície. As paredes podem atravessar determinados terrenos somente quando o projétil consegue passar por cima ou por baixo deles.\n\nAs paredes permanecem ativas por 4 segundos e depois começam a desaparecer.\n\nAs paredes bloqueiam a visão, mas não impedem que jogadores atravessem fisicamente o espaço.",
+      "Tips": "As paredes surgem dos dois lados da trajetória do disparo, criando um corredor que permite avançar com mais segurança.\n\nUtilize as paredes para bloquear ângulos de visão enquanto sua equipe avança em direção a um bomb.\n\nPosicione as paredes de maneira a dificultar que inimigos acompanhem seus movimentos durante uma entrada.\n\nAproveite o espaço entre as duas paredes para avançar com maior proteção contra disparos vindos das laterais.\n\nEvite utilizar sempre a mesma trajetória, pois jogadores experientes podem antecipar sua entrada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Neon/Images/ViaExpressa.png",
+      "VideoUrl": "https://www.youtube.com/embed/e215hNqvs54?autoplay=1&mute=1&loop=1&playlist=e215hNqvs54&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Ricochete Elétrico",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Neon arremessa instantaneamente um raio de energia que ricocheteia uma vez nas superfícies. Ao atingir cada superfície, o raio eletrifica o chão diretamente abaixo do impacto, criando uma explosão que causa Concussão nos agentes atingidos.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo para guardar a arma",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de preparação da explosão",
+          "Value": "1s"
+        },
+        {
+          "Name": "Raio da explosão",
+          "Value": "5m"
+        },
+        {
+          "Name": "Diâmetro da explosão",
+          "Value": "10m"
+        },
+        {
+          "Name": "Duração da Concussão",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Quantidade de impactos",
+          "Value": "2"
+        },
+        {
+          "Name": "Quantidade de ricochetes",
+          "Value": "1"
+        },
+        {
+          "Name": "Duração máxima do projétil",
+          "Value": "5s"
+        },
+        {
+          "Name": "Dano",
+          "Value": "0"
+        }
+      ],
+      "Limitations": "O projétil ricocheteia apenas uma vez.\n\nA explosão afeta todos os agentes dentro de seu raio, incluindo aliados e a própria Neon.\n\nO projétil desaparece caso não complete sua trajetória dentro de 5 segundos.\n\nNão causa dano aos agentes atingidos.",
+      "Tips": "A habilidade produz duas explosões: uma no primeiro impacto e outra no segundo, após o ricochete.\n\nA explosão ocorre no primeiro terreno horizontal diretamente abaixo de cada ponto de impacto, podendo atingir jogadores mesmo quando há obstáculos entre eles e o ponto de impacto.\n\nA Concussão prejudica a movimentação e a capacidade de combate dos agentes afetados.\n\nUtilize paredes para direcionar o projétil e atingir inimigos em posições protegidas.\n\nAproveite os dois impactos para atingir áreas diferentes e dificultar a movimentação dos adversários.\n\nAntecipe o momento da explosão, pois existe um intervalo de 1 segundo após o impacto.\n\nUtilize a Concussão para facilitar uma entrada agressiva com a Corrida de Alta Velocidade.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Neon/Images/RicocheteEletrico.png",
+      "VideoUrl": "https://www.youtube.com/embed/QX5LU5pQ_G4?autoplay=1&mute=1&loop=1&playlist=QX5LU5pQ_G4&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Equipamento Voltaico",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Neon consome combustível para receber Aceleração, aumentando sua velocidade de movimento. Enquanto estiver com a habilidade ativa, pode utilizar o disparo alternativo para executar um deslize elétrico para a frente ou na direção em que estiver se movimentando.",
+      "Statistics": [
+        {
+          "Name": "Cargas da habilidade",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Duração máxima da corrida",
+          "Value": "10s"
+        },
+        {
+          "Name": "Aumento de velocidade",
+          "Value": "35%"
+        },
+        {
+          "Name": "Cargas de deslize",
+          "Value": "1"
+        },
+        {
+          "Name": "Recuperação da carga de deslize",
+          "Value": "2 abates"
+        },
+        {
+          "Name": "Consumo de combustível",
+          "Value": "6,25 unidades/s"
+        }
+      ],
+      "Limitations": "A corrida consome o combustível da passiva Bateria. Quando ele acaba, a habilidade é desativada.\n\nDesde o Patch 12.09, pular durante o Equipamento Voltaico não concede mais o bônus de velocidade enquanto Neon está no ar.\n\nNão causa dano aos agentes.",
+      "Tips": "A carga do deslize é recuperada a cada dois abates.\n\nO deslize depende de uma carga disponível e pode ser executado para a frente ou na direção do movimento.\n\nA habilidade pode ser cancelada reativando-a.\n\nUtilize a velocidade adicional para mudar rapidamente de posição e surpreender os adversários.\n\nCombine o deslize com uma entrada agressiva para dificultar a mira dos inimigos.\n\nEvite consumir todo o combustível antes de uma situação importante.\n\nAproveite os abates para recuperar a carga do deslize e manter a pressão durante a rodada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Neon/Images/EquipamentoVoltaico.png",
+      "VideoUrl": "https://www.youtube.com/embed/XDhGiN8hFRM?autoplay=1&mute=1&loop=1&playlist=XDhGiN8hFRM&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Sobrecarga",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Neon libera todo o seu poder e velocidade, ativando um feixe elétrico que pode ser disparado com alta precisão enquanto ela se movimenta.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Combustível inicial",
+          "Value": "100 unidades"
+        },
+        {
+          "Name": "Consumo de combustível",
+          "Value": "6,25 unidades/s"
+        },
+        {
+          "Name": "Duração máxima sem abates",
+          "Value": "16s"
+        },
+        {
+          "Name": "Recuperação de combustível por abate",
+          "Value": "100%"
+        },
+        {
+          "Name": "Tempo de preparação inicial",
+          "Value": "1s"
+        },
+        {
+          "Name": "Cadência de disparo",
+          "Value": "20 disparos/s"
+        },
+        {
+          "Name": "Munição por carregador",
+          "Value": "40 disparos"
+        },
+        {
+          "Name": "Reserva de munição",
+          "Value": "Infinita"
+        },
+        {
+          "Name": "Dano na cabeça (0–20m)",
+          "Value": "54"
+        },
+        {
+          "Name": "Dano no corpo (0–20m)",
+          "Value": "18"
+        },
+        {
+          "Name": "Dano nas pernas (0–20m)",
+          "Value": "15"
+        },
+        {
+          "Name": "Dano na cabeça (20–43m)",
+          "Value": "54–30"
+        },
+        {
+          "Name": "Dano no corpo (20–43m)",
+          "Value": "18–10"
+        },
+        {
+          "Name": "Dano nas pernas (20–43m)",
+          "Value": "15–8"
+        },
+        {
+          "Name": "Dano na cabeça (acima de 43m)",
+          "Value": "30"
+        },
+        {
+          "Name": "Dano no corpo (acima de 43m)",
+          "Value": "10"
+        },
+        {
+          "Name": "Dano nas pernas (acima de 43m)",
+          "Value": "8"
+        }
+      ],
+      "Limitations": "A Sobrecarga utiliza a Bateria. Sem conseguir abates, o combustível acaba após aproximadamente 16 segundos.\n\nO raio elétrico atravessa agentes inimigos, mas não atravessa paredes e superfícies sólidas.\n\nO dano diminui conforme a distância aumenta, especialmente depois dos 20 metros.\n\nApesar da boa precisão durante a movimentação, o feixe exige que Neon acompanhe corretamente o movimento dos adversários.\n\nEnquanto o feixe estiver equipado, Neon não utiliza sua arma convencional.",
+      "Tips": "Ao ativar a Sobrecarga, Neon também recupera instantaneamente o combustível da Bateria e recebe uma carga de deslize do Equipamento Voltaico. Cada abate realizado durante a ultimate restaura completamente o combustível, permitindo continuar utilizando sua mobilidade.\n\nCada abate durante a ultimate restaura completamente o combustível, prolongando seu uso.\n\nPriorize mirar na cabeça para aproveitar o multiplicador de dano de 3x.\n\nProcure lutar a até 20 metros dos adversários para causar o dano máximo.\n\nCada abate recupera o combustível, permitindo manter a ultimate ativa por mais tempo.\n\nCombine a Sobrecarga com a velocidade do Equipamento Voltaico para dificultar a mira dos adversários.\n\nAproveite a carga de deslize recuperada ao ativar a ultimate para realizar entradas agressivas.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Neon/Images/Sobrecarga.png",
+      "VideoUrl": "https://www.youtube.com/embed/Ty6rbHejtH8?autoplay=1&mute=1&loop=1&playlist=Ty6rbHejtH8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

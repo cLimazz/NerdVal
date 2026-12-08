@@ -1,0 +1,309 @@
+{
+  "Name": "Iso",
+  "Role": "Duelista",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Foco",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "A passiva de Iso é ativada quando ele entra no estado de foco por meio da habilidade Double Tap (E) ou automaticamente ao iniciar seu duelo com a ultimate Kill Contract (X).",
+      "Statistics": [
+        {
+          "Name": "Duração do estado de foco",
+          "Value": "12 segundos"
+        },
+        {
+          "Name": "Velocidade de recarga adicional",
+          "Value": "25%"
+        },
+        {
+          "Name": "Tempo de permanência do orbe",
+          "Value": "3 segundos"
+        },
+        {
+          "Name": "Vida do orbe",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Duração do escudo",
+          "Value": "Até bloquear uma instância de dano ou o foco terminar"
+        },
+        {
+          "Name": "Dano bloqueado pelo escudo",
+          "Value": "Uma instância de dano"
+        },
+        {
+          "Name": "Recarga da passiva",
+          "Value": "Não possui"
+        },
+        {
+          "Name": "Cargas",
+          "Value": "Não se aplica"
+        }
+      ],
+      "Limitations": "A passiva depende do estado de foco concedido por Double Tap ou Kill Contract.\n\nSomente inimigos que Iso eliminar ou que morrerem após receber dano dele durante o estado de foco geram orbes.\n\nO orbe permanece disponível por apenas 3 segundos.\n\nInimigos podem destruir o orbe antes que Iso consiga disparar contra ele.\n\nBloqueia somente uma instância de dano; não é uma proteção permanente.\n\nO estado de foco dura 12 segundos, mesmo que Iso não consiga coletar nenhum orbe.",
+      "Tips": "Enquanto estiver nesse estado:\n- Iso recebe 25% de velocidade adicional de recarga.\n- Inimigos que ele eliminar ou que morrerem após receberem dano dele geram um orbe de energia destrutível.\n- Ao disparar contra esse orbe, Iso recebe um escudo que bloqueia uma instância de dano e renova a duração do estado de foco.\n\nA passiva, portanto, depende da ativação do estado de foco; não fica ativa permanentemente.\n\nAtive o estado de foco antes de iniciar confrontos para aproveitar o aumento de velocidade de recarga.\n\nTente disparar contra os orbes rapidamente, pois eles desaparecem após 3 segundos.\n\nProcure coletar o orbe em momentos nos quais o escudo possa ajudar a vencer o próximo confronto.\n\nEvite coletar orbes em locais muito expostos, pois os inimigos também podem destruí-los.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Iso/Images/Foco.png",
+      "VideoUrl": "https://www.youtube.com/embed/u6uBagS--D8?autoplay=1&mute=1&loop=1&playlist=u6uBagS--D8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Contingência",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Iso equipa uma energia prismática e a dispara para a frente, criando uma parede de energia que bloqueia projéteis e disparos de armas.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Distância percorrida (disparo primário)",
+          "Value": "27,5m"
+        },
+        {
+          "Name": "Distância percorrida (disparo alternativo)",
+          "Value": "13,75m"
+        },
+        {
+          "Name": "Distância inicial entre Iso e a parede",
+          "Value": "5m"
+        },
+        {
+          "Name": "Tempo de formação completa",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Duração total",
+          "Value": "5,4s"
+        },
+        {
+          "Name": "Duração em tamanho máximo",
+          "Value": "4,6s"
+        },
+        {
+          "Name": "Tempo de desativação",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Velocidade do disparo alternativo",
+          "Value": "50% da velocidade normal"
+        }
+      ],
+      "Limitations": "A parede bloqueia disparos de armas, mas não impede que habilidades atravessem.\n\nTambém bloqueia os disparos dos aliados, podendo atrapalhar a própria equipe.\n\nPercorre uma distância limitada, dependendo do modo de disparo.\n\nA parede acompanha mudanças de elevação, mas possui limites para subir e descer.\n\nDesaparece após seu tempo de funcionamento; não é uma cobertura permanente.\n\nO disparo alternativo percorre uma distância menor porque a parede se move com metade da velocidade normal durante o mesmo período.",
+      "Tips": "Existem dois modos de disparo:\n- O disparo primário envia a parede para a frente em velocidade normal.\n- O disparo alternativo envia a parede com metade da velocidade.\n\nA parede é uma cobertura móvel e indestrutível; habilidades podem atravessá-la.\n\nEla não pode ser destruída por disparos de armas.\n\nUse-a para atravessar corredores e áreas abertas com menos exposição.\n\nUtilize o disparo mais lento para acompanhar a equipe e controlar o avanço.\n\nAproveite a parede indestrutível para bloquear linhas de tiro importantes.\n\nAlinhe a parede com a direção dos inimigos para aproveitar melhor a cobertura.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Iso/Images/Contingencia.png",
+      "VideoUrl": "https://www.youtube.com/embed/RmareHJk24I?autoplay=1&mute=1&loop=1&playlist=RmareHJk24I&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Centelha Debilitante",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Iso equipa um projétil molecular e o lança para a frente.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "22,5m/s"
+        },
+        {
+          "Name": "Duração do projétil",
+          "Value": "1,55s"
+        },
+        {
+          "Name": "Distância máxima percorrida",
+          "Value": "34,875m"
+        },
+        {
+          "Name": "Raio de detecção do projétil",
+          "Value": "3m"
+        },
+        {
+          "Name": "Duração de Vulnerável",
+          "Value": "4s"
+        },
+        {
+          "Name": "Duração de Supressão",
+          "Value": "4s"
+        },
+        {
+          "Name": "Dano causado diretamente",
+          "Value": "0"
+        }
+      ],
+      "Limitations": "Afeta todos os jogadores que tocarem no projétil, incluindo aliados.\n\nVulnerável e Supressão duram 4 segundos.\n\nNão causa dano diretamente; aumenta o dano recebido pelo alvo.\n\nImpede o uso de habilidades, mas não o uso de armas ou a movimentação.\n\nAtravessa paredes e objetos sólidos, mas possui uma distância máxima de percurso.\n\nOs efeitos negativos também são aplicados integralmente aos aliados.",
+      "Tips": "Aplica Vulnerável (dano dobrado de todas as fontes) e Supressão (impede o uso de habilidades).\n\nO projétil atravessa objetos sólidos, incluindo paredes, e pode atingir vários jogadores.\n\nUse a Supressão para impedir habilidades defensivas ou de fuga.\n\nArremesse o projétil através de paredes para atingir inimigos atrás de coberturas.\n\nTenha cuidado com aliados que estejam no caminho.\n\nCombine os quatro segundos de Vulnerável com armas de alto dano.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Iso/Images/CentelhaDebilitante.png",
+      "VideoUrl": "https://www.youtube.com/embed/KqDGmxSjZ4Q?autoplay=1&mute=1&loop=1&playlist=KqDGmxSjZ4Q&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Fluxo Protetor",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Iso canaliza seu foco durante um breve período. Ao concluir a canalização, recebe um escudo que bloqueia uma instância de dano de qualquer fonte e ativa o estado de foco.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de canalização",
+          "Value": "1s"
+        },
+        {
+          "Name": "Tempo de preparação adicional",
+          "Value": "0,25s"
+        },
+        {
+          "Name": "Tempo para reequipar a arma",
+          "Value": "Instantâneo"
+        },
+        {
+          "Name": "Duração do estado de foco",
+          "Value": "12s"
+        },
+        {
+          "Name": "Velocidade de recarga adicional",
+          "Value": "25%"
+        },
+        {
+          "Name": "Instâncias de dano bloqueadas",
+          "Value": "1"
+        },
+        {
+          "Name": "Vida do orbe",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Tempo de permanência do orbe",
+          "Value": "3s"
+        }
+      ],
+      "Limitations": "Iso precisa concluir 1 segundo de canalização antes de receber o escudo; não pode usar a arma durante esse período.\n\nO escudo bloqueia uma única instância de dano, não concede imunidade permanente.\n\nA explosão da Spike ignora o escudo.\n\nO estado de foco dura 12 segundos, a menos que seja renovado por um orbe.\n\nCada orbe fica disponível por apenas 3 segundos e pode ser destruído pelos inimigos.\n\nQuando o escudo é quebrado, Iso recebe uma penalidade de penetração pesada, reduzindo sua velocidade de movimento.\n\nNão possui custo em créditos, mas oferece apenas uma carga por rodada.",
+      "Tips": "Enquanto o escudo estiver ativo, Iso fica protegido até receber um impacto ou o estado de foco terminar. Se conseguir uma eliminação — ou eliminar um inimigo que tenha causado dano a ele durante o efeito — um orbe aparece. Ao disparar contra o orbe, renova o foco e recebe outro escudo.\n\nÉ possível reativar o escudo coletando orbes, prolongando sua capacidade de continuar vencendo duelos.\n\nAtive o Fluxo Protetor antes de entrar em combate, pois a canalização impede o uso da arma.\n\nUse o escudo para iniciar duelos contra inimigos segurando ângulos.\n\nApós uma eliminação, dispare rapidamente contra o orbe para renovar o escudo e o foco.\n\nAproveite o bônus de 25% na velocidade de recarga.\n\nNão dependa exclusivamente do escudo; quando ele é quebrado, Iso sofre uma penalidade de movimento.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Iso/Images/FluxoProtetor.png",
+      "VideoUrl": "https://www.youtube.com/embed/494OVJFqeUQ?autoplay=1&mute=1&loop=1&playlist=494OVJFqeUQ&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Contrato de Abate",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Iso equipa um dispositivo dimensional e dispara uma coluna de energia à sua frente. Ao atingir um inimigo, ele e o primeiro adversário atingido são transportados para uma arena dimensional, onde precisam lutar até que um deles seja eliminado.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "7 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,1s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de preparação da captura",
+          "Value": "0,9s"
+        },
+        {
+          "Name": "Comprimento da coluna de captura",
+          "Value": "36m"
+        },
+        {
+          "Name": "Largura da coluna de captura",
+          "Value": "15m"
+        },
+        {
+          "Name": "Tempo de transporte",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo de construção da arena",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Distância inicial entre os jogadores",
+          "Value": "21m"
+        },
+        {
+          "Name": "Duração das paredes de energia",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Duração máxima do duelo",
+          "Value": "13s"
+        },
+        {
+          "Name": "Tempo para retornar após uma eliminação",
+          "Value": "2s"
+        }
+      ],
+      "Limitations": "A coluna captura somente o primeiro inimigo atingido; não transporta vários adversários.\n\nSe nenhum inimigo for atingido, a arena não será criada.\n\nA coluna possui dimensões de 36m x 15m; os inimigos podem evitar sua trajetória.\n\nAmbos os jogadores ficam sob Supressão na arena e não podem usar habilidades.\n\nSe nenhum dos dois for eliminado em 13 segundos, ambos morrem.\n\nSe qualquer um dos jogadores estiver carregando a Spike, ela será deixada no local original antes do transporte.\n\nO sobrevivente retorna à posição original e pode encontrar inimigos esperando por ele.\n\nOs aliados de Iso não são transportados para a arena.",
+      "Tips": "Na arena:\n- Ambos os jogadores têm a vida e os escudos restaurados, as armas recarregadas e ficam sob Supressão.\n- Iso ativa ou renova o estado de foco automaticamente.\n- As paredes de energia fornecem cobertura.\n\nAo ocorrer uma eliminação, o sobrevivente retorna ao local em que estava antes da ativação da ultimate, mantendo a vida e os escudos que possuía originalmente.\n\nA restauração ao máximo acontece somente dentro da arena; após retornar, o sobrevivente recupera os valores que tinha antes da ativação.\n\nO jogador capturado pode lutar e eliminar Iso.\n\nUse a ultimate contra inimigos perigosos para removê-los temporariamente do confronto em equipe.\n\nPriorize inimigos que carreguem armas ou recursos importantes.\n\nConsidere a posição dos inimigos que permanecerão no mapa antes de ativar a habilidade.\n\nAproveite a restauração de vida, escudos e munição durante o duelo.\n\nPeça aos aliados que protejam o local de retorno.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Iso/Images/ContratoDeAbate.png",
+      "VideoUrl": "https://www.youtube.com/embed/FpXEz0JkT74?autoplay=1&mute=1&loop=1&playlist=FpXEz0JkT74&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

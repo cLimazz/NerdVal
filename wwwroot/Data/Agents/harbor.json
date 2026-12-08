@@ -1,0 +1,255 @@
+{
+  "Name": "Harbor",
+  "Role": "Controlador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Temporal",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Harbor equipa seu artefato e lança um projétil que, ao atingir uma superfície horizontal, cria um vórtice explosivo de água.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Raio de efeito",
+          "Value": "6m"
+        },
+        {
+          "Name": "Duração da Visão Turva",
+          "Value": "2s"
+        },
+        {
+          "Name": "Duração da Lentidão",
+          "Value": "2s"
+        },
+        {
+          "Name": "Dano",
+          "Value": "0"
+        }
+      ],
+      "Limitations": "O vórtice afeta apenas agentes dentro do raio de 6 metros.\n\nO projétil precisa atingir uma superfície horizontal para criar o vórtice.\n\nExiste um intervalo de 0,6 segundo entre a formação da área e a aplicação dos efeitos.\n\nA habilidade não causa dano direto.\n\nA habilidade afeta aliados.",
+      "Tips": "Após um curto período de preparação, o vórtice aplica Visão Turva (Nearsight) e Lentidão aos agentes inimigos dentro de sua área de efeito.\n\nUtilize Temporal antes de avançar para dificultar a reação dos inimigos.\n\nCombine a habilidade com investidas de seus aliados para aproveitar os dois segundos de Visão Turva e Lentidão.\n\nAproveite a possibilidade de atingir inimigos sem linha de visão para afetar adversários escondidos atrás de obstáculos.\n\nProcure atingir áreas estreitas e pontos de passagem para dificultar a movimentação dos inimigos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Harbor/Images/Temporal.png",
+      "VideoUrl": "https://www.youtube.com/embed/xLn-YsW05UY?autoplay=1&mute=1&loop=1&playlist=xLn-YsW05UY&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Maré Alta",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Harbor equipa seu artefato e lança uma corrente de água que percorre o terreno, formando uma parede de água que bloqueia a visão.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Velocidade da corrente",
+          "Value": "25 m/s"
+        },
+        {
+          "Name": "Alcance máximo de percurso",
+          "Value": "60m"
+        },
+        {
+          "Name": "Altura da parede",
+          "Value": "8m"
+        },
+        {
+          "Name": "Duração da parede",
+          "Value": "15s"
+        },
+        {
+          "Name": "Intensidade da Lentidão",
+          "Value": "30%"
+        },
+        {
+          "Name": "Duração da Lentidão",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo de desativação",
+          "Value": "1,5s"
+        }
+      ],
+      "Limitations": "A corrente percorre no máximo 60 metros.\n\nA parede permanece ativa por 15 segundos.\n\nO efeito dura apenas 0,6 segundo quando um jogador atravessa a parede.\n\nA parede não diferencia equipes. Aliados também recebem 30% de Lentidão.\n\nNão causa dano direto.\n\nA parede bloqueia a visão, mas não impede a passagem de jogadores ou projéteis.\n\nA direção só pode ser curvada enquanto o botão de disparo estiver sendo mantido pressionado.",
+      "Tips": "Enquanto mantém o botão de disparo pressionado, pode controlar a direção da corrente usando a mira, permitindo curvar a parede ao redor de obstáculos. Com o disparo alternativo, pode interromper seu avanço antecipadamente.\n\nTodos os jogadores que atravessarem a parede recebem Lentidão, incluindo aliados.\n\nUtilize a parede para bloquear linhas de visão importantes e facilitar a entrada da equipe.\n\nAproveite o controle de direção para contornar obstáculos e bloquear ângulos inesperados.\n\nLembre-se de que seus companheiros também recebem Lentidão ao atravessá-la.\n\nUtilize o disparo alternativo para encerrar o percurso antes de atingir o alcance máximo.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Harbor/Images/MareAlta.png",
+      "VideoUrl": "https://www.youtube.com/embed/znnkoFbGCYc?autoplay=1&mute=1&loop=1&playlist=znnkoFbGCYc&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Enseada",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Harbor equipa seu artefato e acessa um sistema de posicionamento que permite escolher o local onde deseja lançar uma esfera de água.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "30s"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "80m"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "64 m/s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "1s"
+        },
+        {
+          "Name": "Raio da fumaça",
+          "Value": "4,6m"
+        },
+        {
+          "Name": "Duração da fumaça",
+          "Value": "19,25s"
+        },
+        {
+          "Name": "Vida do escudo",
+          "Value": "680 HP"
+        },
+        {
+          "Name": "Tempo de preparação do escudo",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desativação do escudo",
+          "Value": "1s"
+        }
+      ],
+      "Limitations": "A habilidade possui alcance máximo de 80 metros para escolher o destino.\n\nO escudo possui 680 HP e pode ser destruído por disparos e habilidades que causam dano.\n\nO escudo não é automático. Harbor precisa reativar a habilidade depois de posicionar a fumaça.\n\nO escudo impede a passagem de disparos de armas, mas não bloqueia habilidades da mesma maneira. Habilidades podem atravessá-lo e causar dano ao escudo.\n\nO escudo também bloqueia disparos dos próprios aliados, podendo atrapalhar tiros que atravessariam aquela posição.",
+      "Tips": "Ao ativar a habilidade, a esfera é lançada e, ao chegar ao destino, cria uma fumaça de água que bloqueia a visão dos jogadores.\n\nHarbor pode reativar a habilidade para transformar a fumaça em um escudo de água que bloqueia projéteis de armas. Esse escudo pode ser destruído pelos inimigos.\n\nA fumaça permanece por até 19,25 segundos. O escudo acompanha o tempo restante da fumaça.\n\nPosicione a fumaça sobre a Spike e ative o escudo para dificultar disparos durante o plant ou desarme.\n\nUtilize o escudo para proteger companheiros que estejam expostos durante uma movimentação.\n\nNão transforme a fumaça em escudo imediatamente se ainda precisar aproveitar o bloqueio de visão sem bloquear os disparos dos aliados.\n\nAproveite o alcance de 80 metros para criar cobertura em regiões afastadas de sua posição.\n\nLembre-se de que 680 HP não tornam o escudo indestrutível. Inimigos podem concentrar disparos e destruí-lo.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Harbor/Images/Enseada.png",
+      "VideoUrl": "https://www.youtube.com/embed/OcsaSVA9ysE?autoplay=1&mute=1&loop=1&playlist=OcsaSVA9ysE&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Acerto de Contas",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Harbor equipa seu artefato e libera uma enorme onda de água que avança pelo campo de batalha.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "7 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "0,2s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,9s"
+        },
+        {
+          "Name": "Quantidade de segmentos",
+          "Value": "5"
+        },
+        {
+          "Name": "Comprimento por segmento",
+          "Value": "5,6m"
+        },
+        {
+          "Name": "Velocidade da onda",
+          "Value": "10 m/s"
+        },
+        {
+          "Name": "Distância de percurso",
+          "Value": "Aproximadamente 34m"
+        },
+        {
+          "Name": "Duração após interrupção",
+          "Value": "7s"
+        },
+        {
+          "Name": "Duração da Visão Turva",
+          "Value": "3s"
+        },
+        {
+          "Name": "Duração da Lentidão",
+          "Value": "2s"
+        }
+      ],
+      "Limitations": "A onda percorre aproximadamente 34 metros, não alcançando o mapa inteiro.\n\nA onda possui cinco segmentos que acompanham as variações de altura do terreno.\n\nHarbor pode interromper o avanço, mas a onda permanece parada por apenas 7 segundos.\n\nA habilidade também pode afetar companheiros de equipe e o próprio Harbor.\n\nOs sinais visuais e sonoros revelam a posição dos jogadores atingidos, mas não representam uma revelação contínua da localização deles.",
+      "Tips": "Os inimigos atingidos pela onda recebem Visão Turva (Nearsight) e Lentidão. A habilidade também fornece informações sobre os adversários atingidos por meio de sinais visuais e sonoros.\n\nA onda é formada por cinco segmentos e pode atravessar o terreno. Harbor pode reativar a habilidade para interromper seu avanço e mantê-la parada temporariamente.\n\nVisão Turva e Lentidão são aplicadas aos jogadores atingidos pela onda.\n\nUtilize a onda para avançar junto com sua equipe, dificultando a reação dos defensores.\n\nAproveite os sinais visuais e sonoros para identificar adversários posicionados na região.\n\nReative a habilidade para interromper a onda em uma posição que dificulte a movimentação dos inimigos.\n\nEvite atingir seus companheiros com a onda, pois eles também podem receber os efeitos negativos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Harbor/Images/AcertoDeContas.png",
+      "VideoUrl": "https://www.youtube.com/embed/1OHe_sA2zlo?autoplay=1&mute=1&loop=1&playlist=1OHe_sA2zlo&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

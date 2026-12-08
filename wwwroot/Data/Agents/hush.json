@@ -1,0 +1,329 @@
+{
+  "Name": "Hush",
+  "Role": "Duelista",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Telecinese",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "Hush utiliza seus poderes telecinéticos para interagir com objetos a uma distância maior que a dos demais agentes.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "Passiva"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "30s*"
+        },
+        {
+          "Name": "Alcance máximo de interação",
+          "Value": "37 metros"
+        }
+      ],
+      "Limitations": "Só permite recolher armas que estejam no chão.\n\nA interação com a Spike é permitida somente quando Hush está no lado atacante.\n\nAmplia a distância de interação, mas não permite interagir com qualquer objeto do cenário.\n\nNão causa dano nem aplica efeitos negativos ou positivos aos jogadores.",
+      "Tips": "Aproveite a distância adicional para recolher armas sem precisar se expor tanto.\n\nUtilize a passiva para recuperar a Spike em posições perigosas.\n\nAtive portas e outros mecanismos de mapas sem precisar se aproximar tanto deles.\n\nSua passiva permite:\n- Armas: Recolher armas caídas no chão à distância.\n- Spike: Recolher a Spike quando estiver no lado atacante.\n- Interruptores: Interagir com interruptores de mapas, como portas, a uma distância maior.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Hush/Images/Telecinese.png",
+      "VideoUrl": "https://www.youtube.com/embed/NU5UtohhXPc?autoplay=1&mute=1&loop=1&playlist=NU5UtohhXPc&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Fluxo",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Hush cria instantaneamente uma âncora telecinética no local indicado pela sua mira. Após um breve intervalo, ela é impulsionada em direção à âncora, realizando um deslocamento rápido.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Sem recarga"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento da âncora",
+          "Value": "15m"
+        },
+        {
+          "Name": "Tempo da animação de equipagem",
+          "Value": "0,35s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Velocidade de impulsão",
+          "Value": "22,5 m/s"
+        },
+        {
+          "Name": "Duração da impulsão",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Velocidade vertical máxima",
+          "Value": "5 m/s"
+        },
+        {
+          "Name": "Atraso até a impulsão",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "15m"
+        }
+      ],
+      "Limitations": "Existe um intervalo antes de Hush ser impulsionada, permitindo que os adversários reajam.\n\nA habilidade direciona Hush para a âncora criada; não funciona como um teletransporte instantâneo.\n\nQuando utilizada no ar, Hush fica brevemente suspensa antes de iniciar a impulsão.",
+      "Tips": "Se utilizada enquanto estiver no ar, Hush fica brevemente suspensa no mesmo local antes de ser impulsionada.\n\nA habilidade funciona como uma ferramenta de mobilidade para alcançar posições, atravessar espaços e entrar em confrontos.\n\nA âncora pode ser criada a até 15 metros de distância.\n\nUtilize Fluxo para alcançar posições de confronto rapidamente.\n\nAproveite a âncora para alcançar posições elevadas ou mudar de ângulo.\n\nUtilize a habilidade durante saltos para interromper brevemente sua queda e preparar o deslocamento.\n\nCombine Flow com Flashbulb ou Displacement para dificultar a reação dos adversários.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Hush/Images/Fluxo.png",
+      "VideoUrl": "https://www.youtube.com/embed/NY30UqHzIRo?autoplay=1&mute=1&loop=1&playlist=NY30UqHzIRo&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Lampejo",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Hush equipa um dispositivo telecinético que pode ser lançado em direção ao campo de batalha.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de preparação (disparo alternativo)",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "Não confirmado"
+        },
+        {
+          "Name": "Tempo máximo de lançamento convencional",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Tempo máximo de permanência preparado",
+          "Value": "3s"
+        },
+        {
+          "Name": "Tempo de explosão",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Duração máxima da Cegueira",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Distância mínima de deslocamento (lançamento convencional)",
+          "Value": "0,75m"
+        },
+        {
+          "Name": "Distância mínima de deslocamento (preparação lateral)",
+          "Value": "0,15m"
+        },
+        {
+          "Name": "Alcance máximo de direcionamento",
+          "Value": "65m"
+        },
+        {
+          "Name": "Distância mínima de direcionamento",
+          "Value": "32,5m"
+        }
+      ],
+      "Limitations": "A trajetória pode ser direcionada em relação à mira, mas há uma distância mínima de deslocamento registrada nos arquivos técnicos.\n\nSomente jogadores que estiverem olhando para o dispositivo no momento da explosão são cegados.\n\nA habilidade também pode cegar companheiros de equipe e a própria Hush.",
+      "Tips": "Modo 1 — Lançamento convencional (Disparo principal):\n\nHush lança o dispositivo para frente. Enquanto ele estiver no ar, pode reativar a habilidade para redirecionar sua trajetória em direção à mira, permitindo contornar obstáculos e alcançar ângulos inesperados.\n\nModo 2 — Preparação lateral (Disparo alternativo):\n\nEm vez de lançar imediatamente o dispositivo, Hush o prepara próximo ao corpo, deixando-o pronto para ser utilizado. Ao reativar a habilidade, direciona o dispositivo para a mira, realizando o lançamento a partir dessa posição preparada.\n\nNos dois modos, o dispositivo explode ao atingir uma superfície ou depois de determinado tempo, aplicando Cegueira (Blind) a todos os jogadores que estiverem olhando para ele no momento da explosão.\n\nNo lançamento convencional: O dispositivo percorre uma trajetória antes de poder atingir a posição desejada.\n\nNa preparação lateral: O dispositivo fica preparado junto à Hush, permitindo escolher o momento de lançá-lo.\n\nO dispositivo explode ao atingir qualquer superfície ou quando termina seu tempo máximo de voo.\n\nNa preparação lateral, deixe o dispositivo preparado antes de avançar e lance-o no momento em que for iniciar o confronto.\n\nAproveite o lançamento convencional para contornar paredes e surpreender adversários.\n\nDirecione o dispositivo para explodir em locais diferentes daqueles de onde os inimigos esperam o lampejo.\n\nCombine a explosão com sua entrada para aproveitar o período de Cegueira.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Hush/Images/Lampejo.png",
+      "VideoUrl": "https://www.youtube.com/embed/KnavK259Jf8?autoplay=1&mute=1&loop=1&playlist=KnavK259Jf8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Deslocamento",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Hush equipa um dispositivo telecinético que explode ao atingir uma superfície ou após determinado tempo.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "Recuperada após 2 eliminações"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de preparação da habilidade",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo máximo do lançamento convencional",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Tempo de permanência do projétil",
+          "Value": "Até 3s"
+        },
+        {
+          "Name": "Distância mínima de deslocamento (convencional)",
+          "Value": "7,5m"
+        },
+        {
+          "Name": "Distância mínima de deslocamento (preparação lateral)",
+          "Value": "1,5m"
+        },
+        {
+          "Name": "Alcance máximo de direcionamento",
+          "Value": "65m"
+        },
+        {
+          "Name": "Distância mínima de direcionamento",
+          "Value": "50m"
+        },
+        {
+          "Name": "Raio da explosão",
+          "Value": "5,75m"
+        },
+        {
+          "Name": "Duração da atração",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Força de atração",
+          "Value": "1.750 unidades internas"
+        },
+        {
+          "Name": "Duração da Concussão",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Dano",
+          "Value": "0"
+        }
+      ],
+      "Limitations": "No lançamento convencional o projétil precisa percorrer uma distância mínima antes de permitir o redirecionamento.\n\nO direcionamento possui limites de distância; não é possível selecionar qualquer posição do mapa.\n\nA Concussão só é aplicada quando o jogador colide com uma superfície ou outro jogador durante a atração.\n\nA descrição oficial diz que a atração afeta todos os jogadores, portanto aliados também podem ser atingidos.\n\nA habilidade retorna após duas eliminações, não por uma recarga convencional.",
+      "Tips": "Hush equipa um dispositivo telecinético que pode ser lançado de duas maneiras:\n\nModo 1 — Lançamento convencional (Disparo principal):\n\nHush lança o dispositivo em direção ao campo de batalha. Durante o voo, pode reativar a habilidade para redirecioná-lo em direção à mira, permitindo alterar sua trajetória e alcançar posições inesperadas.\n\nModo 2 — Preparação lateral (Disparo alternativo):\n\nHush prepara o dispositivo próximo ao corpo, deixando-o pronto para ser lançado. Ao reativar a habilidade, ele segue diretamente para frente, sem a etapa de redirecionamento em voo do modo convencional.\n\nNos dois modos, o dispositivo explode ao atingir uma superfície ou após determinado tempo. A explosão puxa os jogadores próximos em direção ao centro. Jogadores que colidirem com uma superfície ou outro jogador durante o deslocamento recebem Concussão (Concuss).\n\nA habilidade é recuperada após Hush conseguir duas eliminações.\n\nO dispositivo detona ao atingir uma superfície ou quando termina seu tempo de permanência.\n\nOs jogadores próximos são puxados em direção ao centro da explosão.\n\nUtilize preparação lateral quando quiser lançar o dispositivo rapidamente, sem precisar redirecioná-lo durante o voo.\n\nAproveite a possibilidade de redirecionamento com o lançamento convencional para alcançar inimigos atrás de obstáculos.\n\nUtilize a atração para retirar adversários de posições protegidas e facilitar as eliminações.\n\nProcure detonar perto de paredes e obstáculos para aumentar as oportunidades de aplicar Concussão.\n\nEvite atingir companheiros que estejam próximos, pois eles também podem ser puxados.\n\nAproveite as duas eliminações necessárias para recuperar a habilidade e utilizá-la novamente.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Hush/Images/Deslocamento.png",
+      "VideoUrl": "https://www.youtube.com/embed/fqoClq2X6Ck?autoplay=1&mute=1&loop=1&playlist=fqoClq2X6Ck&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Suspensão",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Hush prepara instantaneamente um projétil telecinético que pode ser lançado para frente. Durante seu deslocamento, ela consegue controlar a trajetória utilizando a mira.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "Instantâneo"
+        },
+        {
+          "Name": "Tempo de confirmação do lançamento",
+          "Value": "0,15s"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Tempo de desequipagem forçada",
+          "Value": "0,25s"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "25 m/s"
+        },
+        {
+          "Name": "Duração máxima de voo",
+          "Value": "2s"
+        },
+        {
+          "Name": "Tempo máximo de direcionamento",
+          "Value": "6s"
+        },
+        {
+          "Name": "Tempo de permanência do projétil",
+          "Value": "7s"
+        },
+        {
+          "Name": "Raio de detecção de jogadores",
+          "Value": "7m"
+        },
+        {
+          "Name": "Raio de detecção de objetos",
+          "Value": "9m"
+        },
+        {
+          "Name": "Duração da levitação",
+          "Value": "4s"
+        },
+        {
+          "Name": "Duração da restrição de ações",
+          "Value": "1s*"
+        },
+        {
+          "Name": "Dano",
+          "Value": "0"
+        }
+      ],
+      "Limitations": "O projétil precisa percorrer o campo de batalha antes de ser detonado, permitindo que os adversários tentem escapar.\n\nHush precisa controlar a trajetória durante o deslocamento para posicionar a explosão corretamente.\n\nA habilidade pode ser detonada manualmente, mas também possui um limite de permanência.\n\nA habilidade também atinge aliados.\n\nA habilidade não atravessa paredes.",
+      "Tips": "Depois de lançado, Hush pode reativar a habilidade ou pressionar o disparo novamente para detoná-lo no local desejado.\n\nAo explodir, o projétil cria uma área de efeito que faz todos os jogadores atingidos levitarem, deixando-os temporariamente vulneráveis e incapazes de utilizar suas armas e habilidades normalmente.\n\nA habilidade permite controlar o momento e o local da detonação, possibilitando atingir adversários atrás de obstáculos ou em posições difíceis de alcançar.\n\nUtilize a mira para conduzir o projétil até posições protegidas ou ângulos difíceis.\n\nNão espere o projétil atingir seu tempo máximo. Detone quando houver adversários dentro da área de efeito.\n\nUtilize a habilidade em locais estreitos para dificultar a fuga dos inimigos.\n\nEvite atingir companheiros que estejam próximos da área de explosão.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Hush/Images/Suspensao.png",
+      "VideoUrl": "https://www.youtube.com/embed/sCW-hvT1_zo?autoplay=1&mute=1&loop=1&playlist=sCW-hvT1_zo&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

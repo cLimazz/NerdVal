@@ -1,0 +1,231 @@
+{
+  "Name": "Omen",
+  "Role": "Controlador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Passos Tenebrosos",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Omen equipa uma habilidade de teletransporte e visualiza um indicador de alcance para selecionar o local de destino.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "100 créditos por carga"
+        },
+        {
+          "Name": "Alcance máximo de teletransporte",
+          "Value": "15m"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de chegada",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo total de teletransporte",
+          "Value": "1,2s"
+        }
+      ],
+      "Limitations": "Omen só pode selecionar destinos dentro do alcance indicado pela habilidade.\n\nO local precisa permitir que Omen se materialize sem ficar preso em uma superfície.\n\nO teletransporte não é instantâneo; existe um breve intervalo antes da conclusão.\n\nO início do teletransporte produz um sinal sonoro que pode ser percebido pelos jogadores próximos.\n\nEfeitos de supressão podem impedir a execução do teletransporte durante a preparação.",
+      "Tips": "Ao disparar, inicia uma breve preparação e então se teletransporta para o local marcado.\n\nUtilize a habilidade para alcançar posições elevadas e ângulos inesperados.\n\nTeletransporte-se para locais que não estejam sendo observados pelos adversários.\n\nAproveite o sinal sonoro para criar oportunidades de reposicionamento enquanto os inimigos procuram sua localização.\n\nEvite teletransportar-se diretamente para locais onde adversários possam estar esperando.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Omen/Images/PassosTenebrosos.png",
+      "VideoUrl": "https://www.youtube.com/embed/VBKpaPzjUGQ?autoplay=1&mute=1&loop=1&playlist=VBKpaPzjUGQ&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Paranoia",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Omen equipa um orbe de sombras e o lança em linha reta na direção escolhida. O projétil atravessa paredes e obstáculos, afetando todos os agentes que entram em contato com sua trajetória.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,1s"
+        },
+        {
+          "Name": "Tempo para guardar a habilidade",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "20m/s"
+        },
+        {
+          "Name": "Distância máxima de deslocamento",
+          "Value": "25m"
+        },
+        {
+          "Name": "Raio de alcance do projétil",
+          "Value": "4,3m"
+        },
+        {
+          "Name": "Diâmetro de alcance do projétil",
+          "Value": "8,6m"
+        },
+        {
+          "Name": "Duração da Visão Turva",
+          "Value": "2s"
+        },
+        {
+          "Name": "Raio de visão após ser atingido",
+          "Value": "7,5m"
+        }
+      ],
+      "Limitations": "O projétil percorre uma linha reta e não pode ser curvado ou direcionado depois de lançado.\n\nO projétil percorre no máximo 25m antes de desaparecer.\n\nA habilidade também afeta aliados e o próprio Omen. É necessário cuidado ao lançá-la próximo da equipe.",
+      "Tips": "Os agentes atingidos recebem dois efeitos simultâneos:\n- Visão Turva: Reduz drasticamente o campo de visão, permitindo enxergar apenas uma pequena área ao redor do personagem.\n- Surdez: Impede que o agente escute normalmente os sons do jogo durante o efeito.\n\nA habilidade afeta inimigos, aliados e o próprio Omen, caso sejam atingidos.\n\nA habilidade atravessa paredes e superfícies sólidas, não sendo necessário ter linha de visão direta do alvo.\n\nA Visão Turva limita o campo de visão dos atingidos a aproximadamente 7,5m.\n\nLance Paranoia antes de seus companheiros avançarem, dificultando a reação dos defensores.\n\nAproveite a capacidade de atravessar paredes para atingir inimigos escondidos em posições protegidas.\n\nUtilize a habilidade em passagens estreitas para aumentar a possibilidade de atingir vários adversários.\n\nCombine Paranoia com Passos Tenebrosos para se reposicionar enquanto os inimigos estão com a visão prejudicada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Omen/Images/Paranoia.png",
+      "VideoUrl": "https://www.youtube.com/embed/N3G9BdDLaJM?autoplay=1&mute=1&loop=1&playlist=N3G9BdDLaJM&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Manto Sombrio",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Omen equipa um orbe de sombras e entra em uma dimensão paralela que permite visualizar o mapa e selecionar locais para posicionar suas fumaças.",
+      "Statistics": [
+        {
+          "Name": "Cargas máximas",
+          "Value": "2"
+        },
+        {
+          "Name": "Cargas gratuitas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo da carga adicional",
+          "Value": "150 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo para guardar a habilidade",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "80m"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "64m/s"
+        },
+        {
+          "Name": "Tempo de implantação após chegar ao destino",
+          "Value": "1s"
+        },
+        {
+          "Name": "Raio da fumaça",
+          "Value": "4,1m"
+        },
+        {
+          "Name": "Diâmetro da fumaça",
+          "Value": "8,2m"
+        },
+        {
+          "Name": "Duração da fumaça",
+          "Value": "15s"
+        },
+        {
+          "Name": "Aviso antes de desaparecer",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Recarga de carga",
+          "Value": "40s"
+        }
+      ],
+      "Limitations": "Omen não consegue posicionar a fumaça além dos 80 metros de alcance.\n\nA fumaça precisa encontrar uma superfície horizontal ou uma posição válida para se estabelecer. Caso o ponto central não seja adequado, ela pode descer verticalmente até encontrar um local válido.\n\nDurante a seleção, Omen não enxerga normalmente o ambiente ao redor quando utiliza a visão paralela. Entretanto, continua ouvindo os sons do jogo.\n\nA habilidade possui uma recarga de 40 segundos para recuperar uma carga.",
+      "Tips": "Enquanto está nessa dimensão, Omen consegue movimentar o indicador de destino utilizando os disparos primário e secundário:\n- Disparo primário: Afasta o indicador, aumentando a distância do destino.\n- Disparo secundário: Aproxima o indicador, diminuindo a distância do destino.\n- Tecla de recarga: Alterna entre a visão da dimensão paralela e a visão normal do mapa.\n\nApós confirmar o destino, Omen lança um orbe de sombras que viaja até o local selecionado. Quando chega, transforma-se em uma esfera de fumaça que bloqueia a visão dos jogadores.\n\nOmen pode movimentar seu personagem enquanto seleciona o destino, mas precisa ter cuidado para não ficar vulnerável.\n\nA fumaça permanece ativa por 15 segundos. Um aviso visual e sonoro acontece pouco antes de desaparecer.\n\nA fumaça bloqueia a visão de jogadores que estão fora dela, mas a visão dentro da esfera permanece clara.\n\nUtilize as fumaças para bloquear ângulos importantes e dificultar a defesa dos adversários.\n\nAproveite a dimensão paralela para posicionar fumaças em locais que não seriam facilmente alcançáveis por outros controladores.\n\nUtilize a fumaça para auxiliar a entrada da equipe em um bomb ou proteger companheiros durante uma retomada.\n\nAlterne entre as duas perspectivas para verificar o ambiente real antes de confirmar o posicionamento.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Omen/Images/MantoSombrio.png",
+      "VideoUrl": "https://www.youtube.com/embed/EJvvk5AmxfQ?autoplay=1&mute=1&loop=1&playlist=EJvvk5AmxfQ&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Salto das Sombras",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Omen equipa um mapa tático que permite selecionar qualquer localização válida do mapa para realizar um teletransporte de longa distância.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "7 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo de preparação antes do teletransporte",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Duração da manifestação de sombras",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Tempo total da execução",
+          "Value": "4s"
+        },
+        {
+          "Name": "Tempo para guardar a habilidade",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Alcance de posicionamento",
+          "Value": "Qualquer localização válida do mapa"
+        },
+        {
+          "Name": "Raio de percepção sonora da chegada",
+          "Value": "22,5m"
+        },
+        {
+          "Name": "Duração da restrição do minimapa inimigo",
+          "Value": "6s"
+        }
+      ],
+      "Limitations": "Ao chegar ao destino, Omen permanece na forma de sombra por 2,5 segundos antes de se materializar completamente.\n\nA manifestação pode ser destruída por disparos inimigos, cancelando o teletransporte e devolvendo Omen à posição original.\n\nOmen pode cancelar voluntariamente a habilidade durante a manifestação, mas perde os pontos de ultimate investidos.\n\nDurante a manifestação, a visão de Omen fica em escala de cinza e seu campo de visão começa extremamente reduzido, recuperando-se progressivamente.\n\nOmen não consegue caminhar, pular ou agachar enquanto está na forma de sombra. Pode girar a câmera.\n\nSe Omen sofrer supressão durante a manifestação, o teletransporte é interrompido.\n\nA chegada produz um sinal sonoro que pode ser percebido por inimigos próximos.",
+      "Tips": "Ao confirmar o destino, Omen começa a desaparecer de sua posição original e surge no local escolhido como uma manifestação de sombras, chamada Sombra (Shade).\n\nDurante essa manifestação, Omen ainda não está completamente materializado. Os inimigos podem destruir sua manifestação com disparos para cancelar o teletransporte, fazendo com que ele retorne à posição original. O próprio Omen também pode cancelar a habilidade pressionando novamente a tecla de ativação.\n\nSe a manifestação não for destruída nem cancelada, Omen termina o teletransporte e se materializa no destino selecionado.\n\nMesmo como sombra, pode recolher a Spike e interagir com determinados objetos do mapa, como portas giratórias da Lotus.\n\nO minimapa dos adversários fica temporariamente bloqueado durante a ativação da habilidade.\n\nUtilize a ultimate para alcançar posições inesperadas e surpreender adversários que estejam concentrados em outra região do mapa.\n\nA manifestação pode servir para verificar a presença de inimigos no destino antes de decidir se vale a pena concluir o teletransporte.\n\nCaso perceba que o local escolhido está protegido por vários inimigos, cancele a habilidade antes de ser eliminado.\n\nÉ possível recolher a Spike enquanto está na forma de sombra, permitindo recuperar o objetivo sem concluir imediatamente o teletransporte.\n\nA ativação também interfere temporariamente no minimapa inimigo, podendo dificultar a leitura da movimentação da equipe inimiga.\n\nUtilize Manto Sombrio para bloquear a visão de possíveis adversários que estejam vigiando o local de chegada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Omen/Images/SaltoDasSombras.png",
+      "VideoUrl": "https://www.youtube.com/embed/8cDOA9dRhxU?autoplay=1&mute=1&loop=1&playlist=8cDOA9dRhxU&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

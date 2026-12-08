@@ -1,0 +1,289 @@
+{
+  "Name": "Cypher",
+  "Role": "Sentinela",
+  "Description": "",
+  "Abilities": [
+
+    {
+      "Name": "Fio-armadilha",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Cypher equipa e posiciona um fio-armadilha entre duas superfícies opostas, que podem ser paredes ou outras estruturas válidas do cenário.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo por carga",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Vida da armadilha",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de instalação",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "20m"
+        },
+        {
+          "Name": "Comprimento máximo do fio",
+          "Value": "15m"
+        },
+        {
+          "Name": "Distância de detecção da armadilha",
+          "Value": "3m"
+        },
+        {
+          "Name": "Tempo de preparação da revelação",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Lentidão aplicada",
+          "Value": "50%"
+        },
+        {
+          "Name": "Duração da lentidão inicial",
+          "Value": "1,25s"
+        },
+        {
+          "Name": "Dano adicional",
+          "Value": "5 HP"
+        },
+        {
+          "Name": "Distância máxima de deslocamento do alvo preso",
+          "Value": "4m"
+        },
+        {
+          "Name": "Tempo de recolhimento",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo para rearmar",
+          "Value": "2s"
+        }
+      ],
+      "Limitations": "O fio precisa ser instalado entre duas superfícies opostas e válidas.\n\nA distância entre os pontos de instalação não pode ultrapassar 15 metros.\n\nCypher precisa estar a no máximo 20 metros do local de posicionamento.\n\nA armadilha possui apenas 20 HP e pode ser destruída pelos inimigos.\n\nOs adversários próximos podem perceber a presença do fio por meio de sinais visuais e sonoros.\n\nSe o inimigo destruir a armadilha antes da conclusão da preparação, a revelação não acontece.\n\nA armadilha é desativada quando Cypher morre ou sofre Supressão.\n\nO efeito de lentidão não impede completamente a movimentação do adversário.",
+      "Tips": "Cypher instala um fio invisível entre duas superfícies. Quando um inimigo atravessa o fio, é desacelerado e revelado caso não consiga destruir a armadilha a tempo.\n\nApós a instalação, o fio fica camuflado. Quando um inimigo se aproxima, ele pode perceber a armadilha por meio de um sinal visual e sonoro.\n\nSe o adversário atravessar o fio, a armadilha é ativada, aplicando lentidão e iniciando um processo de revelação. Caso não seja destruída a tempo, revela a localização do inimigo em tempo real.\n\nA armadilha pode ser recolhida por Cypher e reposicionada, recuperando sua carga.\n\nO fio não possui limite de distância em relação a Cypher para permanecer instalado enquanto ele estiver vivo e não estiver sob Supressão.\n\nPosicione fios em passagens utilizadas pelos adversários para identificar aproximações inesperadas.\n\nInstale os fios em locais onde sejam difíceis de perceber antes de atravessá-los.\n\nAtive a jaula quando um inimigo for preso para dificultar sua fuga e bloquear a visão dos aliados.\n\nAlterne a altura e a localização dos fios para dificultar que os adversários antecipem suas armadilhas.\n\nReposicione suas armadilhas quando a equipe mudar de posição.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Cypher/Images/FioArmadilha.png",
+      "VideoUrl": "https://www.youtube.com/embed/fgxmP1XSxOo?autoplay=1&mute=1&loop=1&playlist=fgxmP1XSxOo&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Jaula Cibernética",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Cypher lança uma Jaula Cibernética que permanece posicionada no local onde aterrissa. O dispositivo fica camuflado e pode ser ativado remotamente quando Cypher desejar.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo por carga",
+          "Value": "100 créditos"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Raio da jaula",
+          "Value": "3,72m"
+        },
+        {
+          "Name": "Diâmetro da jaula",
+          "Value": "7,44m"
+        },
+        {
+          "Name": "Tempo de formação",
+          "Value": "0,75s"
+        },
+        {
+          "Name": "Duração em tamanho máximo",
+          "Value": "6s"
+        },
+        {
+          "Name": "Tempo de desativação",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Duração total",
+          "Value": "7,25s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "Não confirmado"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Sem limite de distância"
+        }
+      ],
+      "Limitations": "A jaula precisa ser lançada e aterrissar em uma superfície válida.\n\nO dispositivo não é ativado automaticamente: Cypher precisa acioná-lo manualmente.\n\nDepois do início da rodada, não é possível recolher uma jaula já posicionada.\n\nA habilidade não causa dano nem aplica lentidão aos adversários.\n\nO sinal sonoro é reproduzido quando inimigos atravessam a borda da jaula, mas não funciona como uma revelação de localização.\n\nA jaula não acompanha os jogadores: Ela permanece fixa no local em que foi ativada.",
+      "Tips": "Cypher lança um dispositivo que pode ser ativado remotamente para criar uma área cilíndrica que bloqueia a visão e emite um sinal sonoro quando inimigos atravessam sua borda.\n\nAo ativá-la, uma estrutura cilíndrica se forma, bloqueando a visão dos jogadores que estão fora dela. Quando um inimigo atravessa sua borda, um sinal sonoro é reproduzido, permitindo que Cypher e seus aliados percebam a movimentação adversária.\n\nDiferentemente de uma fumaça convencional, a Jaula Cibernética não é ativada automaticamente: Cypher precisa acioná-la manualmente.\n\nDurante a fase de compra, Cypher pode recolher dispositivos posicionados e recuperar suas cargas.\n\nCypher pode ativá-la remotamente, mesmo estando distante do dispositivo.\n\nUtilize a jaula para impedir que adversários mantenham visão sobre corredores e entradas.\n\nAtive a jaula quando um inimigo for preso para dificultar sua reação.\n\nA jaula pode esconder sua movimentação e permitir que você surpreenda adversários.\n\nComo a duração é limitada, evite desperdiçar a habilidade antes de precisar dela.\n\nUse para proteger a Spike, a jaula pode dificultar que adversários enxerguem e reajam durante uma tentativa de desarme.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Cypher/Images/JaulaCibernetica.png",
+      "VideoUrl": "https://www.youtube.com/embed/8yAjrZfJRMU?autoplay=1&mute=1&loop=1&playlist=8yAjrZfJRMU&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Câmera de Vigilância",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Cypher equipa a câmera e a instala em uma superfície vertical válida. Após a instalação, ela fica camuflada enquanto não está sendo utilizada.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de instalação",
+          "Value": "1,15s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "20m"
+        },
+        {
+          "Name": "Altura máxima de posicionamento",
+          "Value": "4,5m"
+        },
+        {
+          "Name": "Vida da câmera",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Raio de detecção inimiga (câmera inativa)",
+          "Value": "8m"
+        },
+        {
+          "Name": "Raio de detecção inimiga (câmera ativa)",
+          "Value": "12m"
+        },
+        {
+          "Name": "Intervalo entre revelações do dardo",
+          "Value": "2s"
+        },
+        {
+          "Name": "Duração da revelação",
+          "Value": "Até o dardo ser removido"
+        },
+        {
+          "Name": "Tempo para remover o dardo",
+          "Value": "1,85s"
+        },
+        {
+          "Name": "Recarga do dardo",
+          "Value": "6s"
+        },
+        {
+          "Name": "Recarga após recolhimento",
+          "Value": "20s"
+        },
+        {
+          "Name": "Recarga após destruição",
+          "Value": "45s"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Sem limite de distância"
+        }
+      ],
+      "Limitations": "A câmera só pode ser instalada em superfícies verticais válidas.\n\nCypher precisa estar a no máximo 20 metros do local de instalação.\n\nExiste uma restrição de altura de 4,5 metros em relação à posição de Cypher durante a instalação.\n\nA câmera possui apenas 1 HP e pode ser destruída pelos adversários.\n\nEnquanto Cypher controla a câmera, seu corpo permanece parado e vulnerável a ataques.\n\nA câmera fica visível para inimigos próximos em um raio de 8 metros quando está inativa.\n\nQuando está ativa, a câmera pode ser detectada a até 12 metros e produz um sinal sonoro mais perceptível.\n\nO dardo não revela o inimigo continuamente: Ele fornece imagens da localização do alvo em intervalos de 2 segundos.\n\nO inimigo atingido pode remover o dardo, interrompendo a revelação.\n\nQuando Cypher morre ou sofre Supressão, a câmera é desativada e sua posição é revelada.\n\nA câmera possui recarga de 20 segundos quando recolhida e 45 segundos quando destruída.",
+      "Tips": "Ao reativar a habilidade, Cypher assume o controle da câmera e passa a observar o ambiente por meio dela. Enquanto estiver controlando o dispositivo, pode disparar um dardo rastreador contra um inimigo.\n\nQuando o dardo acerta um agente adversário, ele fica preso ao alvo e revela sua localização periodicamente até ser removido.\n\nA câmera pode ser recolhida por Cypher para ser reposicionada posteriormente.\n\nSe Cypher sofrer dano enquanto controla a câmera, ele sai automaticamente da visão do dispositivo.\n\nInstale a câmera em locais estratégicos para observar passagens utilizadas pelos adversários.\n\nPosicionamentos elevados ou discretos podem dificultar que os inimigos encontrem o dispositivo.\n\nAcerte inimigos que estejam tentando escapar ou se esconder.\n\nSe perceber que a câmera foi descoberta, considere recolhê-la para evitar a recarga mais longa.\n\nEnquanto controla a câmera, seu personagem fica parado. Escolha locais seguros para operá-la.\n\nOs inimigos podem perceber a câmera quando estão próximos, então evite posicionamentos muito previsíveis.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Cypher/Images/CameraDeVigilancia.png",
+      "VideoUrl": "https://www.youtube.com/embed/tg5VL5L3nko?autoplay=1&mute=1&loop=1&playlist=tg5VL5L3nko&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+
+    {
+      "Name": "Assalto Neural",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Cypher equipa sua habilidade suprema e a utiliza sobre o corpo de um agente inimigo eliminado que esteja dentro do alcance permitido.",
+      "Statistics": [
+        {
+          "Name": "Pontos de ultimate",
+          "Value": "7"
+        },
+        {
+          "Name": "Alcance máximo de ativação",
+          "Value": "18m"
+        },
+        {
+          "Name": "Alvo necessário",
+          "Value": "Corpo de inimigo eliminado"
+        },
+        {
+          "Name": "Quantidade de revelações",
+          "Value": "2"
+        },
+        {
+          "Name": "Tempo até a primeira revelação",
+          "Value": "2s"
+        },
+        {
+          "Name": "Tempo até a segunda revelação",
+          "Value": "4s"
+        },
+        {
+          "Name": "Tipo de revelação",
+          "Value": "Instantânea (imagem da localização)"
+        },
+        {
+          "Name": "Tempo limite para utilizar no corpo",
+          "Value": "Sem limite de tempo enquanto o corpo permanecer disponível"
+        }
+      ],
+      "Limitations": "A habilidade precisa ser utilizada sobre o corpo de um agente inimigo eliminado.\n\nO corpo precisa estar dentro do alcance máximo de 18 metros.\n\nA habilidade não pode ser utilizada sobre corpos de aliados.\n\nA revelação mostra apenas os inimigos que ainda estão vivos no momento de cada pulso.\n\nA habilidade não revela continuamente a movimentação dos adversários: Cada pulso apresenta uma imagem da localização naquele instante.\n\nA habilidade precisa de um breve intervalo para realizar a primeira revelação.",
+      "Tips": "Após ativar o dispositivo, Cypher realiza uma análise das informações da equipe adversária.\n\nA habilidade revela a localização de todos os inimigos que ainda estão vivos em dois pulsos distintos. Cada revelação apresenta uma imagem da posição dos adversários naquele instante, permitindo que Cypher e seus aliados identifiquem onde eles estavam.\n\nA segunda revelação acontece alguns segundos depois da primeira, oferecendo uma nova atualização sobre a movimentação dos inimigos.\n\nDepois que a habilidade é ativada, ela continua sua execução mesmo que Cypher seja eliminado.\n\nObserve a primeira revelação e então identifique possíveis posições de defesa e rotas de movimentação.\n\nA diferença entre os pulsos ajuda a entender para onde os adversários estão se deslocando.\n\nUtilize em momentos estratégicos pois a habilidade pode ajudar a localizar adversários durante situações de retake ou defesa de bombsite.\n\nNão é necessário utilizar a habilidade imediatamente após uma eliminação; você pode esperar enquanto o corpo permanecer disponível.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Cypher/Images/AssaltoNeural.png",
+      "VideoUrl": "https://www.youtube.com/embed/8GwSx699qC8?autoplay=1&mute=1&loop=1&playlist=8GwSx699qC8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

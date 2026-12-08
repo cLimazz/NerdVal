@@ -1,0 +1,353 @@
+{
+  "Name": "Phoenix",
+  "Role": "Duelista",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Fogo Interior",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "Phoenix possui a capacidade de se curar ao entrar em contato com as chamas produzidas por suas próprias habilidades Labareda (C) e Mãos Quentes (Q).",
+      "Statistics": [
+        {
+          "Name": "Cura máxima por habilidade",
+          "Value": "50 HP"
+        },
+        {
+          "Name": "Habilidades que ativam a passiva",
+          "Value": "Labareda e Mãos Quentes"
+        },
+        {
+          "Name": "Cura por aplicação (Labareda)",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Intervalo de cura (Labareda)",
+          "Value": "0,16s"
+        },
+        {
+          "Name": "Duração da cura (Labareda)",
+          "Value": "8s"
+        },
+        {
+          "Name": "Taxa de cura (Labareda)",
+          "Value": "6,25 HP/s"
+        },
+        {
+          "Name": "Cura por aplicação (Mãos Quentes)",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Intervalo de cura (Mãos Quentes)",
+          "Value": "0,08s"
+        },
+        {
+          "Name": "Duração da cura (Mãos Quentes)",
+          "Value": "4s"
+        },
+        {
+          "Name": "Taxa de cura (Mãos Quentes)",
+          "Value": "12,5 HP/s"
+        },
+        {
+          "Name": "Cura após sair das chamas",
+          "Value": "Sim"
+        }
+      ],
+      "Limitations": "A passiva só funciona com as chamas produzidas pelas habilidades Labareda e Mãos Quentes.\n\nCada habilidade proporciona apenas 50 HP de cura.\n\nA cura restaura pontos de vida, não pontos de escudo.\n\nAs chamas não concedem cura aos companheiros de equipe.\n\nA cura continua após Phoenix sair da área de fogo, mas não significa que ele seja imune a outros danos.",
+      "Tips": "Em vez de receber dano do próprio fogo, Phoenix recebe um efeito de cura gradual. Desde o Patch 9.10, essa cura continua mesmo depois que ele sai das chamas, permitindo que retorne ao combate sem precisar permanecer dentro da área.\n\nCada habilidade de fogo pode proporcionar até 50 pontos de vida de cura.\n\nUtilize as próprias chamas para recuperar vida após um confronto.\n\nAproveite Labareda e Mãos Quentes para obter duas fontes diferentes de cura.\n\nNão é necessário permanecer dentro das chamas durante toda a recuperação.\n\nAproveite a cura gradual para recuperar vida antes de iniciar outro confronto.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Phoenix/Images/FogoInterior.png",
+      "VideoUrl": "https://www.youtube.com/embed/u_ZbkYJ0iuQ?autoplay=1&mute=1&loop=1&playlist=u_ZbkYJ0iuQ&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Labareda",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Phoenix equipa uma parede de fogo e dispara um projétil que avança pelo cenário, deixando um rastro de chamas que se transforma em uma barreira vertical.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "150 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo para guardar a habilidade",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "0,125–0,75s"
+        },
+        {
+          "Name": "Comprimento da parede",
+          "Value": "1–21m"
+        },
+        {
+          "Name": "Altura da parede",
+          "Value": "6,75m"
+        },
+        {
+          "Name": "Duração da parede",
+          "Value": "8s"
+        },
+        {
+          "Name": "Dano por aplicação",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Aplicações de dano por segundo",
+          "Value": "30"
+        },
+        {
+          "Name": "Intervalo entre aplicações",
+          "Value": "0,033s"
+        },
+        {
+          "Name": "Dano por segundo",
+          "Value": "30 HP"
+        },
+        {
+          "Name": "Dano máximo estimado",
+          "Value": "225–240 HP"
+        },
+        {
+          "Name": "Multiplicador de dano contra objetos",
+          "Value": "50%"
+        }
+      ],
+      "Limitations": "A parede acompanha o caminho percorrido pelo projétil. É possível curvá-la durante o disparo, mas não alterar sua trajetória depois que a parede começa a ser formada.\n\nBloqueia a visão dos jogadores que estão do outro lado, mas não impede a passagem física de agentes.\n\nA parede também pode causar dano aos companheiros de equipe, embora o dano recebido por aliados seja reduzido.\n\nApós 8 segundos, a parede desaparece.",
+      "Tips": "A parede bloqueia a visão e causa dano aos agentes que entram em contato com ela. Phoenix, entretanto, recebe cura em vez de dano graças à sua passiva Fogo Interior.\n\nÉ possível curvar a trajetória da parede segurando o disparo e movimentando a mira na direção desejada. O projétil inicial também atravessa paredes e obstáculos do cenário.\n\nA parede pode alcançar aproximadamente 21 metros de comprimento.\n\nPhoenix recebe cura em vez de dano ao entrar em contato com suas próprias chamas. A cura total pode chegar a 50 HP.\n\nA parede também pode danificar objetos e dispositivos inimigos, com dano reduzido em determinados alvos.\n\nUtilize a parede para bloquear ângulos defensivos e facilitar a entrada da equipe.\n\nAproveite a possibilidade de curvar a trajetória para bloquear mais de um ângulo simultaneamente.\n\nUtilize a parede para criar espaço durante uma retomada ou proteger companheiros que estejam plantando a Spike.\n\nEvite atravessar a parede com pouca vida, especialmente quando estiver enfrentando adversários que também possam utilizar suas chamas contra você.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Phoenix/Images/Labareda.png",
+      "VideoUrl": "https://www.youtube.com/embed/QdRkGGUbVz4?autoplay=1&mute=1&loop=1&playlist=QdRkGGUbVz4&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Mãos Quentes",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Phoenix equipa uma bola de fogo que pode ser lançada em direção ao cenário. Ao atingir uma superfície horizontal ou terminar seu tempo de voo, ela explode e cria uma área circular de chamas persistentes no chão.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo para guardar a habilidade",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo máximo de voo",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Raio máximo da área",
+          "Value": "4,5m"
+        },
+        {
+          "Name": "Diâmetro máximo da área",
+          "Value": "9m"
+        },
+        {
+          "Name": "Tempo de expansão da área",
+          "Value": "0,75s"
+        },
+        {
+          "Name": "Duração total das chamas",
+          "Value": "4s"
+        },
+        {
+          "Name": "Duração após atingir tamanho máximo",
+          "Value": "3,25s"
+        },
+        {
+          "Name": "Dano por aplicação",
+          "Value": "1 HP"
+        },
+        {
+          "Name": "Aplicações de dano por segundo",
+          "Value": "60"
+        },
+        {
+          "Name": "Intervalo entre aplicações",
+          "Value": "0,0167s"
+        },
+        {
+          "Name": "Dano por segundo",
+          "Value": "60 HP"
+        },
+        {
+          "Name": "Dano total estimado",
+          "Value": "195–240 HP"
+        },
+        {
+          "Name": "Dano a aliados",
+          "Value": "20 HP/s"
+        },
+        {
+          "Name": "Multiplicador de dano contra objetos",
+          "Value": "50%"
+        },
+        {
+          "Name": "Cura máxima para Phoenix",
+          "Value": "50 HP"
+        }
+      ],
+      "Limitations": "A bola de fogo detona ao atingir uma superfície horizontal. Se continuar no ar, cai verticalmente após o limite de voo.\n\nA área permanece ativa por 4 segundos, desaparecendo completamente depois desse período.\n\nA habilidade também causa dano aos companheiros de equipe, mas com redução de 66,67%.\n\nA habilidade causa dano a determinados dispositivos e objetos, com multiplicador reduzido para 50%.\n\nPular não garante escapar do dano. Desde o Patch 0.50, a altura necessária para evitar habilidades incendiárias foi aumentada.",
+      "Tips": "A habilidade possui dois modos de lançamento:\n- Disparo primário: Lança a bola de fogo em uma trajetória mais alta e longa.\n- Disparo alternativo: Lança a bola de fogo por baixo, em uma trajetória mais curta.\n\nA área de chamas causa dano aos agentes que permanecerem sobre ela. Phoenix, entretanto, recebe cura em vez de dano graças à passiva Fogo Interior.\n\nAs chamas se espalham até atingir um raio máximo de 4,5 metros.\n\nLance a bola de fogo em passagens estreitas para impedir temporariamente a movimentação dos adversários.\n\nUtilize a habilidade sobre a Spike para dificultar ou impedir que os adversários realizem o desarme.\n\nAproveite o disparo alternativo para lançar a bola de fogo em locais próximos sem precisar de uma trajetória tão longa.\n\nUtilize Labareda e Mãos Quentes em momentos diferentes para obter duas oportunidades de recuperação de vida durante a rodada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Phoenix/Images/MaosQuentes.png",
+      "VideoUrl": "https://www.youtube.com/embed/Om-3EG_dQxg?autoplay=1&mute=1&loop=1&playlist=Om-3EG_dQxg&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Bola Curva",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Phoenix equipa um orbe de chamas que percorre uma trajetória curva e detona pouco depois de ser lançado.",
+      "Statistics": [
+        {
+          "Name": "Cargas iniciais",
+          "Value": "1"
+        },
+        {
+          "Name": "Cargas máximas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Recuperação de carga",
+          "Value": "2 abates"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo para guardar a habilidade",
+          "Value": "0,48s"
+        },
+        {
+          "Name": "Tempo de preparação do clarão",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Duração máxima da Cegueira",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Tempo de detonação após lançamento",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "20m/s"
+        }
+      ],
+      "Limitations": "O projétil pode ser interrompido ao atingir superfícies do cenário antes de completar sua trajetória.\n\nA cegueira depende de o jogador conseguir enxergar o ponto de detonação. Paredes e obstáculos podem proteger jogadores do efeito.\n\nCompanheiros de equipe também podem ser cegados.\n\nPhoenix também pode ser atingido pelo próprio clarão se estiver olhando para a explosão.\n\nA cegueira máxima é de 1,5 segundo. O tempo efetivo varia conforme a direção para a qual o alvo está olhando e sua distância da explosão.\n\nNão causa dano aos agentes.",
+      "Tips": "Existem dois modos de lançamento:\n- Disparo primário: Curva o orbe para a esquerda.\n- Disparo alternativo: Curva o orbe para a direita.\n\nQuando detona, o orbe cega todos os jogadores que estiverem olhando em sua direção e possuírem linha de visão até a explosão.\n\nA habilidade afeta tanto adversários quanto aliados, incluindo o próprio Phoenix.\n\nO orbe segue uma curva predeterminada para a esquerda ou direita, dependendo do disparo utilizado.\n\nUma carga adicional é recuperada a cada dois abates, respeitando o limite de duas cargas.\n\nLance a Bola Curva ao redor de uma esquina e avance imediatamente após sua detonação.\n\nAlterne entre os disparos primário e alternativo para adaptar a curva aos diferentes ângulos.\n\nAproveite o intervalo curto entre o lançamento e a detonação para surpreender adversários.\n\nProcure garantir abates para recuperar cargas e manter a disponibilidade de clarões.\n\nAvise sua equipe antes de lançar a habilidade para evitar cegar companheiros que estejam preparados para avançar.\n\nEvite olhar diretamente para o ponto de detonação, pois Phoenix também pode ser cegado.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Phoenix/Images/BolaCurva.png",
+      "VideoUrl": "https://www.youtube.com/embed/77jOAaaZDXs?autoplay=1&mute=1&loop=1&playlist=77jOAaaZDXs&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Renascimento",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Phoenix marca instantaneamente sua posição atual e envolve seu corpo em chamas, criando um ponto de retorno.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "7 pontos de ultimate"
+        },
+        {
+          "Name": "Duração total da habilidade",
+          "Value": "10s"
+        },
+        {
+          "Name": "Animação inicial de ativação",
+          "Value": "1s"
+        },
+        {
+          "Name": "Tempo disponível para utilizar a habilidade",
+          "Value": "Aproximadamente 9s"
+        },
+        {
+          "Name": "Tempo para desaparecer após eliminação ou expiração",
+          "Value": "1s"
+        },
+        {
+          "Name": "Tempo de reaparecimento",
+          "Value": "1,4s"
+        },
+        {
+          "Name": "Tempo total de retorno",
+          "Value": "2,4s"
+        },
+        {
+          "Name": "Vida recuperada no retorno",
+          "Value": "100 HP"
+        },
+        {
+          "Name": "Escudo recuperado",
+          "Value": "Quantidade possuída na ativação"
+        },
+        {
+          "Name": "Recarga automática das armas",
+          "Value": "Sim"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Sem limite de distância"
+        }
+      ],
+      "Limitations": "A habilidade possui duração total de 10 segundos, incluindo a animação inicial. Após esse período, Phoenix retorna automaticamente ao ponto marcado.\n\nPhoenix sempre retorna à posição em que ativou a ultimate, independentemente da distância percorrida.\n\nO retorno restaura 100 HP, mas não concede escudos adicionais.\n\nDurante os 2,4 segundos de desaparecimento e reaparecimento, Phoenix não consegue combater ou movimentar-se normalmente.\n\nSe Phoenix estiver carregando a Spike e for eliminado durante a ultimate, ela será derrubada no local de sua eliminação, não sendo transportada automaticamente para o ponto de retorno.",
+      "Tips": "Durante o efeito, ele pode avançar e enfrentar os adversários sem precisar preservar sua vida: se for eliminado ou se o tempo da habilidade terminar, seu corpo desaparece e ele retorna ao ponto marcado.\n\nAo retornar, Phoenix recupera 100 HP e a quantidade de escudo que possuía no momento da ativação. Suas armas também são recarregadas automaticamente.\n\nSe Phoenix receber dano letal durante a habilidade, não será eliminado definitivamente. Retornará ao ponto marcado.\n\nPhoenix reaparece olhando na mesma direção em que estava olhando quando ativou a ultimate.\n\nTodas as armas são recarregadas automaticamente quando Phoenix retorna.\n\nA supressão não cancela uma ultimate já ativada.\n\nUtilize a ultimate antes de avançar sobre posições defendidas, permitindo enfrentar adversários sem arriscar sua vida definitiva.\n\nAproveite os segundos disponíveis para verificar posições inimigas e identificar possíveis ameaças.\n\nProcure conquistar abates durante a habilidade, aproveitando a possibilidade de retornar mesmo após receber dano letal.\n\nEscolha cuidadosamente o ponto de ativação, pois ele será seu local de retorno.\n\nAproveite o retorno com as armas recarregadas para continuar combatendo imediatamente após a materialização.\n\nEvite carregar a Spike durante uma entrada muito arriscada, pois sua eliminação pode deixar o objetivo em uma posição desfavorável.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Phoenix/Images/Renascimento.png",
+      "VideoUrl": "https://www.youtube.com/embed/2bZ9zeOF9qY?autoplay=1&mute=1&loop=1&playlist=2bZ9zeOF9qY&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

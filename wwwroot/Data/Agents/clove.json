@@ -1,0 +1,258 @@
+{
+  "Name": "Clove",
+  "Role": "Controlador",
+  "Description": "",
+  "Abilities": [
+
+    {
+      "Name": "Revitalizar",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Após um abate elegível, Clove pode ativar a habilidade para receber um aumento de velocidade de movimento e recuperar vida temporária. Essa vida adicional é concedida gradualmente e desaparece após o término do efeito.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de ativação",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Janela para ativação após abate elegível",
+          "Value": "4,5s"
+        },
+        {
+          "Name": "Tempo máximo entre dano e morte do inimigo",
+          "Value": "6s"
+        },
+        {
+          "Name": "Bônus de velocidade de movimento",
+          "Value": "10%"
+        },
+        {
+          "Name": "Duração da velocidade adicional",
+          "Value": "3s"
+        },
+        {
+          "Name": "Vida temporária máxima",
+          "Value": "50 HP"
+        },
+        {
+          "Name": "Velocidade de recuperação temporária",
+          "Value": "50 HP/s"
+        },
+        {
+          "Name": "Duração da vida temporária",
+          "Value": "10s"
+        },
+        {
+          "Name": "Velocidade de decaimento",
+          "Value": "25 HP/s"
+        },
+        {
+          "Name": "Vida total máxima (vida + escudo + temporária)",
+          "Value": "150 HP"
+        }
+      ],
+      "Limitations": "A habilidade só pode ser ativada após Clove eliminar um inimigo ou participar do abate causando dano nos 6 segundos anteriores à morte do adversário.\n\nApós um abate elegível, existe uma janela de apenas 4,5 segundos para ativar a habilidade.\n\nA vida temporária não recupera a vida normal nem os escudos.\n\nO bônus de velocidade dura apenas 3 segundos.\n\nA vida temporária desaparece após 10 segundos, independentemente de quanto ainda resta.",
+      "Tips": "Clove absorve a força vital de um inimigo abatido que tenha eliminado ou causado dano recentemente, recebendo Aceleração e vida temporária adicional.\n\nO bônus de velocidade permite pressionar inimigos antes que consigam se reposicionar.\n\nA vida temporária pode oferecer uma vantagem importante em duelos consecutivos.\n\nA aceleração facilita trocar de posição rapidamente após eliminar um adversário.\n\nA vida temporária desaparece com o tempo, então evite esperar demais.\n\nSe já estiver com 150 HP somando vida e escudos, não conseguirá receber vida temporária adicional.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Clove/Images/Revitalizar.png",
+      "VideoUrl": "https://www.youtube.com/embed/jDtPa2YyFKc?autoplay=1&mute=1&loop=1&playlist=jDtPa2YyFKc&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Desvitalizar",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Desvitalizar permite que Clove arremesse um fragmento que, após tocar uma superfície horizontal, explode depois de um breve intervalo.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de preparação após tocar o chão",
+          "Value": "0,75s"
+        },
+        {
+          "Name": "Raio da explosão",
+          "Value": "4m"
+        },
+        {
+          "Name": "Deterioração máxima",
+          "Value": "90 HP"
+        },
+        {
+          "Name": "Duração da Deterioração",
+          "Value": "5s"
+        },
+        {
+          "Name": "Velocidade de aplicação estimada",
+          "Value": "120 HP/s"
+        },
+        {
+          "Name": "Tempo estimado de aplicação",
+          "Value": "0,75s"
+        },
+        {
+          "Name": "Tempo estimado de restauração",
+          "Value": "1,75s"
+        }
+      ],
+      "Limitations": "O fragmento precisa atingir uma superfície horizontal para iniciar sua preparação de explosão.\n\nA habilidade precisa respeitar a linha de visão entre o ponto da explosão e os alvos.\n\nA Deterioração não causa dano direto: Ela reduz temporariamente a vida máxima dos agentes atingidos.\n\nO efeito também pode atingir aliados, que recebem a Deterioração normalmente.\n\nA duração total do efeito é de 5 segundos, incluindo a aplicação e a restauração da vida máxima.",
+      "Tips": "Os inimigos atingidos sofrem Deterioração (Decay), que reduz temporariamente sua vida máxima. Esse efeito dificulta confrontos e facilita eliminações para Clove e seus aliados.\n\nA Deterioração facilita eliminações ao reduzir temporariamente a vida máxima dos adversários.\n\nArremessar o fragmento antes de entrar em um confronto pode proporcionar uma vantagem para você e seus aliados.\n\nCorredores e ambientes estreitos dificultam que os adversários escapem da explosão.\n\nAntecipe o arremesso para que a explosão aconteça no momento em que os adversários estiverem posicionados.\n\nCuidado com seus aliados, eles também podem sofrer os efeitos da Deterioração se forem atingidos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Clove/Images/Desvitalizar.png",
+      "VideoUrl": "https://www.youtube.com/embed/CchRpNNXfsg?autoplay=1&mute=1&loop=1&playlist=CchRpNNXfsg&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+
+    {
+      "Name": "Artimanha",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Ao equipar Artimanha, Clove visualiza uma representação aérea do mapa, permitindo selecionar os locais onde deseja posicionar suas fumaças.",
+      "Statistics": [
+        {
+          "Name": "Cargas máximas",
+          "Value": "2"
+        },
+        {
+          "Name": "Cargas gratuitas por rodada",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo por carga adicional",
+          "Value": "150 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,6s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "1s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento (viva)",
+          "Value": "60m"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento (morta)",
+          "Value": "42,5m"
+        },
+        {
+          "Name": "Raio da fumaça",
+          "Value": "4m"
+        },
+        {
+          "Name": "Diâmetro da fumaça",
+          "Value": "8m"
+        },
+        {
+          "Name": "Duração da fumaça (viva)",
+          "Value": "14s"
+        },
+        {
+          "Name": "Duração da fumaça (morta)",
+          "Value": "6s"
+        },
+        {
+          "Name": "Recarga entre cargas",
+          "Value": "40s"
+        },
+        {
+          "Name": "Cargas disponíveis após a morte",
+          "Value": "1"
+        }
+      ],
+      "Limitations": "A habilidade possui um alcance máximo para posicionamento das fumaças, que depende de Clove estar viva ou morta.\n\nApós a morte, o alcance de posicionamento é reduzido para 42,5 metros, considerando a localização do corpo.\n\nQuando morta, Clove só pode utilizar uma carga de Artimanha.\n\nAs fumaças utilizadas depois da morte duram apenas 6 segundos.\n\nOs adversários recebem indicadores visuais e sonoros que antecipam a chegada das fumaças.\n\nA habilidade possui uma recarga de 40 segundos entre cargas.",
+      "Tips": "Clove acessa uma visão tática do campo de batalha e escolhe os locais onde suas nuvens de fumaça serão lançadas. Após confirmar os pontos escolhidos, as nuvens são lançadas e se expandem a partir do solo, bloqueando a visão de todos os jogadores que estão do lado de fora.\n\nUma característica exclusiva é que Clove pode continuar utilizando Artimanha mesmo depois de morrer. Nesse caso, as fumaças são mais curtas e o alcance de posicionamento é reduzido.\n\nUtilize as fumaças para impedir que adversários mantenham ângulos importantes.\n\nAjude sua equipe mesmo depois da morte, continue posicionando fumaças para auxiliar seus aliados durante o restante da rodada.\n\nBloqueie a visão de posições perigosas antes de entrar em um bombsite.\n\nProcure colocar fumaças que favoreçam a movimentação dos seus aliados.\n\nComo existe uma recarga de 40 segundos, escolha cuidadosamente os locais de posicionamento.\n\nMesmo eliminada, Clove ainda pode contribuir para a execução de uma estratégia.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Clove/Images/Artimanha.png",
+      "VideoUrl": "https://www.youtube.com/embed/-YsWNjY8SQM?autoplay=1&mute=1&loop=1&playlist=-YsWNjY8SQM&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+
+    {
+      "Name": "Ainda Não Morri",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Após morrer, Clove pode ativar Ainda Não Morri para iniciar sua ressurreição.",
+      "Statistics": [
+        {
+          "Name": "Pontos de ultimate",
+          "Value": "8"
+        },
+        {
+          "Name": "Tempo de animação da ressurreição",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Intangibilidade máxima",
+          "Value": "2s"
+        },
+        {
+          "Name": "Tempo de desativação da intangibilidade",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Prazo para conseguir eliminação ou assistência",
+          "Value": "10s"
+        },
+        {
+          "Name": "Vida após ressuscitar",
+          "Value": "100 HP"
+        },
+        {
+          "Name": "Escudos após ressuscitar",
+          "Value": "Mantidos conforme o estado anterior"
+        }
+      ],
+      "Limitations": "A habilidade só pode ser ativada após Clove morrer.\n\nA ressurreição precisa ser iniciada dentro da janela disponível após a morte.\n\nDurante a intangibilidade, Clove não pode utilizar armas ou outras habilidades.\n\nApós recuperar o controle, Clove precisa conseguir uma eliminação ou assistência com dano em até 10 segundos.\n\nAssistências sem participação de dano não satisfazem a condição.\n\nA intangibilidade não permite causar dano aos adversários.\n\nA habilidade não pode ser utilizada para ressuscitar depois que a rodada já terminou.",
+      "Tips": "Durante o processo, Clove fica intangível, tornando-se imune a danos e efeitos negativos. Ao concluir a ressurreição, recebe aproximadamente 2 segundos de intangibilidade máxima, período em que pode escolher quando retornar ao combate.\n\nDepois de recuperar o controle da personagem, Clove precisa conseguir uma eliminação ou uma assistência que envolva dano dentro de 10 segundos. Caso não consiga, morrerá novamente.\n\nEvite retornar quando os adversários estiverem preparados para eliminá-la imediatamente.\n\nUtilize o período de proteção para procurar uma posição segura.\n\nTenha um adversário próximo como possível alvo antes de iniciar a ressurreição.\n\nO prazo de 10 segundos começa após recuperar o controle, então procure rapidamente uma oportunidade de eliminação ou assistência.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Clove/Images/AindaNaoMorri.png",
+      "VideoUrl": "https://www.youtube.com/embed/Qv0Stx9n108?autoplay=1&mute=1&loop=1&playlist=Qv0Stx9n108&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

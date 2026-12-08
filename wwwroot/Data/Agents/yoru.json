@@ -1,0 +1,219 @@
+{
+  "Name": "Yoru",
+  "Role": "Duelista",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Distração",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Yoru equipa um eco que pode ser enviado imediatamente à frente ou posicionado para ser ativado posteriormente. Ao ser ativado, o eco se transforma em uma cópia de Yoru, que corre em linha reta e reproduz seus passos, simulando a presença de um jogador.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Vida da cópia",
+          "Value": "150 HP"
+        },
+        {
+          "Name": "Duração máxima da cópia",
+          "Value": "10 segundos"
+        },
+        {
+          "Name": "Duração máxima do Clarão",
+          "Value": "2 segundos"
+        },
+        {
+          "Name": "Tempo de preparação do Clarão",
+          "Value": "0,6 segundo"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 segundo"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,7 segundo"
+        }
+      ],
+      "Limitations": "A cópia se movimenta em linha reta e não pode ser controlada depois de ativada.\n\nQuando atingida por disparos inimigos, a cópia se vira para o atacante antes de explodir. Isso cria um intervalo no qual o inimigo pode tentar sair da área do Clarão.\n\nA explosão aplica Clarão apenas aos jogadores que estiverem olhando para a cópia dentro de sua área de efeito. Não é um Clarão global.\n\nO Clarão pode afetar aliados e o próprio Yoru caso estejam dentro da área de efeito e olhando para a explosão.\n\nA cópia não reproduz todas as ações de um jogador real: ela segue um trajeto predeterminado.\n\nAo encontrar determinadas superfícies, a cópia pode parar de se movimentar e permanecer sem produzir passos até desaparecer.",
+      "Tips": "A cópia utiliza a última arma que Yoru tinha equipada no momento da ativação. Quando atingida por disparos inimigos, ela se vira na direção do atacante e, após um breve intervalo, explode, aplicando um Clarão aos jogadores que estiverem olhando para ela dentro de sua área de efeito.\n\nA habilidade possui dois modos de utilização:\n\nDisparo primário: Envia imediatamente a cópia à frente.\n\nDisparo alternativo: Posiciona um eco inativo no local. Yoru pode ativá-lo posteriormente para transformá-lo na cópia em movimento.\n\nO eco posicionado permanece no local até ser ativado ou removido. Já a cópia em movimento segue em linha reta e desaparece ao atingir seu limite de duração.\n\nUtilize a Distração para simular uma entrada em um bombsite, fazendo os adversários acreditarem que um jogador está avançando por determinado caminho.\n\nO disparo alternativo permite preparar jogadas com antecedência. Posicione o eco em um local estratégico e ative-o quando precisar criar uma distração em outro momento.\n\nA cópia pode induzir adversários a revelar suas posições ao dispararem contra ela. Aproveite esse comportamento para identificar ângulos defendidos e possíveis posições inimigas.\n\nEvite ativar a cópia diretamente em ângulos muito expostos sem planejamento, pois jogadores experientes podem reconhecer a habilidade e destruí-la rapidamente.\n\nCombine a Distração com o Ponto Cego para dificultar a reação dos adversários durante uma entrada. O Clarão provocado pela cópia pode criar uma oportunidade para avançar.\n\nLembre-se de que o Clarão também pode atingir seus aliados. Coordene o momento da ativação para não prejudicar a entrada da equipe.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Yoru/Images/Distracao.png",
+      "VideoUrl": "https://www.youtube.com/embed/9LsOitFQW7E?autoplay=1&mute=1&loop=1&playlist=9LsOitFQW7E&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Ponto Cego",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Yoru equipa um fragmento dimensional instável que pode ser lançado contra superfícies. Ao colidir com uma superfície sólida, o fragmento ricocheteia e inicia uma breve preparação antes de explodir, aplicando um Clarão aos jogadores que estiverem olhando em sua direção e tiverem linha de visão com a explosão.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "250 créditos"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 segundo"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,5 segundo"
+        },
+        {
+          "Name": "Tempo de preparação do Clarão",
+          "Value": "0,6 segundo"
+        },
+        {
+          "Name": "Duração máxima do Clarão",
+          "Value": "1,5 segundo"
+        },
+        {
+          "Name": "Tempo máximo de deslocamento do fragmento",
+          "Value": "2 segundos"
+        }
+      ],
+      "Limitations": "O fragmento precisa colidir com uma superfície sólida para iniciar a preparação do Clarão.\n\nCaso não colida com uma superfície dentro do tempo máximo de deslocamento, desaparece sem produzir o Clarão.\n\nExiste um intervalo de 0,6 segundo entre a colisão e a explosão, permitindo que os adversários reajam.\n\nO Clarão depende da linha de visão em relação ao ponto de explosão.\n\nJogadores que não estiverem olhando para a explosão não recebem o efeito completo.\n\nPode afetar aliados e o próprio Yoru.",
+      "Tips": "O fragmento permanece invisível durante seu deslocamento e se torna visível aos adversários após colidir com uma superfície, permitindo que eles tentem reagir antes da detonação.\n\nCaso não colida com uma superfície dentro do tempo máximo de deslocamento, o fragmento desaparece sem explodir.\n\nO Clarão também pode afetar aliados e o próprio Yoru, caso estejam dentro das condições de exposição à explosão.\n\nO fragmento pode ricochetear em superfícies, permitindo atingir ângulos que não estão diretamente visíveis para Yoru.\n\nUtilize o ricochete do fragmento para lançar o Clarão em ângulos inesperados, especialmente em entradas de bombsites e corredores estreitos.\n\nProcure lançar o fragmento contra paredes próximas ao local onde os adversários estão posicionados. Isso reduz o tempo de reação deles entre a colisão e a explosão.\n\nCombine o Ponto Cego com a Passagem Dimensional para criar entradas inesperadas. O Clarão pode dificultar a reação dos adversários enquanto Yoru se aproxima de uma posição vantajosa.\n\nEvite lançar o fragmento diretamente em uma superfície muito distante sem considerar seu tempo de deslocamento. Se não houver colisão dentro do limite, a habilidade desaparecerá sem produzir efeito.\n\nLembre-se de que o Clarão pode atingir seus aliados. Avise a equipe antes de utilizá-lo em espaços fechados ou durante uma entrada coordenada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Yoru/Images/PontoCego.png",
+      "VideoUrl": "https://www.youtube.com/embed/h-D-ajpaJm8?autoplay=1&mute=1&loop=1&playlist=h-D-ajpaJm8&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Passagem Dimensional",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Yoru equipa um elo dimensional que pode ser enviado à frente ou posicionado em um local específico. Com o disparo primário, o elo se desloca pelo chão, seguindo sua trajetória e podendo contornar determinadas superfícies. Com o disparo alternativo, Yoru posiciona o elo no local desejado, mantendo-o imóvel.",
+      "Statistics": [
+        {
+          "Name": "Cargas máximas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo",
+          "Value": "150 créditos"
+        },
+        {
+          "Name": "Recuperação de carga",
+          "Value": "1 a cada 2 abates"
+        },
+        {
+          "Name": "Vida do elo",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Duração do elo",
+          "Value": "20 segundos"
+        },
+        {
+          "Name": "Distância máxima de deslocamento do elo",
+          "Value": "70 metros"
+        },
+        {
+          "Name": "Raio de detecção visual do elo",
+          "Value": "4 metros"
+        },
+        {
+          "Name": "Raio de alcance sonoro do elo",
+          "Value": "12,5 metros"
+        },
+        {
+          "Name": "Raio de alcance sonoro do teletransporte",
+          "Value": "42,5 metros"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 segundo"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,5 segundo"
+        },
+        {
+          "Name": "Tempo de preparação do teletransporte",
+          "Value": "0,5 segundo"
+        },
+        {
+          "Name": "Tempo de saída após o teletransporte",
+          "Value": "0,7 segundo"
+        },
+        {
+          "Name": "Duração da marca da falsa chegada",
+          "Value": "30 segundos"
+        }
+      ],
+      "Limitations": "O elo possui 20 HP e pode ser destruído por disparos e habilidades inimigas.\n\nO elo móvel precisa percorrer o caminho pelo chão. Obstáculos, superfícies e colisões podem alterar sua trajetória ou impedir seu avanço.\n\nA distância máxima de deslocamento do elo móvel é de aproximadamente 70 metros.\n\nO elo permanece ativo por apenas 20 segundos após sua utilização.\n\nInimigos podem perceber visualmente o elo quando estiverem próximos o suficiente, dentro de aproximadamente 4 metros.\n\nO elo também produz sinais sonoros que podem revelar sua presença.\n\nO teletransporte produz sinais sonoros perceptíveis em uma área maior, permitindo que adversários próximos identifiquem a chegada de Yoru.\n\nExiste um intervalo de preparação antes da conclusão do teletransporte, deixando Yoru vulnerável durante essa etapa.\n\nA marca deixada pela falsa chegada pode ser vista por todos os jogadores durante sua duração.",
+      "Tips": "Enquanto o elo estiver ativo, Yoru pode reativar a habilidade para se teleportar até sua localização. Durante a ativação, ocorre um breve intervalo antes do teletransporte, seguido pela chegada de Yoru ao destino.\n\nA habilidade também permite simular um teletransporte. Ao utilizar a interação alternativa com o elo, Yoru reproduz os efeitos visuais e sonoros de um teletransporte sem realmente sair de sua posição. Essa ação deixa uma marca no chão indicando o local da falsa chegada.\n\nO elo permanece ativo por até 20 segundos. Caso seja destruído por inimigos ou expire, Yoru perde a possibilidade de utilizá-lo. A habilidade recupera uma carga a cada dois abates.\n\nA falsa chegada não transporta Yoru. Ela apenas reproduz os sinais visuais e sonoros de um teletransporte.\n\nEnvie o elo móvel por caminhos alternativos enquanto sua equipe prepara uma entrada. Isso permite que Yoru tenha uma rota de teletransporte preparada para surpreender os adversários.\n\nUtilize o disparo alternativo para posicionar o elo em locais seguros antes de avançar. Dessa forma, você pode explorar uma área e retornar rapidamente caso a situação fique desfavorável.\n\nAproveite a possibilidade de simular um teletransporte para confundir os adversários. A falsa chegada pode fazê-los acreditar que Yoru está em outra posição, criando oportunidades para surpreendê-los.\n\nCombine a Passagem Dimensional com o Ponto Cego. O Clarão pode dificultar a reação dos adversários enquanto Yoru conclui o teletransporte e se posiciona para atacar.\n\nEvite deixar o elo em locais muito expostos. Como ele pode ser destruído pelos inimigos, procure posicioná-lo em áreas protegidas ou fora dos ângulos mais comuns de combate.\n\nLembre-se de que o teletransporte produz sinais sonoros. Mesmo que Yoru consiga chegar a uma posição inesperada, os adversários próximos podem identificar sua chegada.\n\nAproveite a recuperação de cargas por abates para utilizar a habilidade de maneira mais agressiva quando houver oportunidades de eliminar adversários.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Yoru/Images/PassagemDimensional.png",
+      "VideoUrl": "https://www.youtube.com/embed/zM6hd445h_k?autoplay=1&mute=1&loop=1&playlist=zM6hd445h_k&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Espionagem Dimensional",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Yoru equipa uma máscara capaz de enxergar entre dimensões. Ao ativar a habilidade, ele entra em sua própria dimensão, tornando-se invisível e intangível para os adversários no mundo físico.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Duração máxima",
+          "Value": "10 segundos"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 segundo"
+        },
+        {
+          "Name": "Tempo de preparação da ativação",
+          "Value": "0,4 segundo"
+        },
+        {
+          "Name": "Tempo para sair da dimensão",
+          "Value": "0,8 segundo"
+        },
+        {
+          "Name": "Alcance de detecção sonora dos passos",
+          "Value": "15 metros"
+        }
+      ],
+      "Limitations": "Yoru não pode utilizar armas enquanto estiver na dimensão.\n\nNão pode causar dano diretamente aos adversários durante a habilidade.\n\nNão pode plantar ou desarmar a Spike enquanto estiver na dimensão.\n\nEmbora esteja invisível e intangível, seus passos podem ser ouvidos por adversários em um raio de 15 metros.\n\nOs adversários recebem um indicador visual quando Yoru está em sua linha de visão, permitindo perceber sua presença e direção aproximada.\n\nAo sair da dimensão, Yoru produz um sinal sonoro que pode revelar sua localização.\n\nExiste um intervalo entre a reativação e o retorno ao mundo físico, durante o qual Yoru ainda não pode utilizar sua arma.\n\nNão é possível lançar um novo Ponto Cego durante a ultimate.\n\nNão é possível posicionar uma nova Distração durante a ultimate, mas é permitido reativar uma cópia que já tenha sido preparada.",
+      "Tips": "Enquanto estiver nessa dimensão, Yoru pode explorar o mapa, observar os adversários e identificar posições inimigas sem ser atingido por disparos ou habilidades. Entretanto, ele não pode utilizar armas nem atacar diretamente os oponentes.\n\nDurante a Espionagem Dimensional, Yoru ainda pode utilizar a Passagem Dimensional, incluindo sua ativação e reativação, e reativar uma Distração que já tenha sido posicionada anteriormente. Não é possível lançar um novo Ponto Cego nem posicionar uma nova Distração durante a ultimate.\n\nOs adversários não conseguem enxergar diretamente Yoru, mas recebem um indicador visual quando ele está em sua linha de visão. Além disso, seus passos podem ser ouvidos por inimigos que estejam a até 15 metros de sua localização.\n\nA habilidade dura até 10 segundos, mas Yoru pode reativá-la para sair da dimensão antes do término. Ao retornar ao mundo físico, ele produz um sinal sonoro que pode denunciar sua localização.\n\nA Passagem Dimensional pode ser utilizada e reativada durante a habilidade.\n\nUtilize a Espionagem Dimensional para explorar áreas perigosas antes de sua equipe avançar. A habilidade permite identificar posições inimigas e compartilhar essas informações com seus aliados sem precisar se expor diretamente.\n\nProcure observar quantos adversários estão defendendo determinado bombsite. Essas informações podem ajudar sua equipe a decidir se deve realizar uma entrada, uma rotação ou uma mudança de estratégia.\n\nCombine a Espionagem Dimensional com a Passagem Dimensional para preparar um teletransporte em uma posição inesperada. Isso permite que Yoru explore o território inimigo e prepare uma possível entrada.\n\nLembre-se de que seus passos podem ser ouvidos a até 15 metros. Evite permanecer próximo de adversários por muito tempo, pois eles podem perceber sua aproximação mesmo sem conseguir enxergá-lo diretamente.\n\nPlaneje o momento de sair da dimensão. Como o retorno produz um sinal sonoro e existe um intervalo antes de poder utilizar sua arma, procure escolher uma posição protegida ou utilizar o elemento surpresa para dificultar a reação dos adversários.\n\nNão espere até o último instante para sair da dimensão. Aproveite o tempo restante para encontrar uma posição vantajosa e preparar sua próxima ação.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Yoru/Images/EspionagemDimensional.png",
+      "VideoUrl": "https://www.youtube.com/embed/R0sZZTOOJq0?autoplay=1&mute=1&loop=1&playlist=R0sZZTOOJq0&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

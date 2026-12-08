@@ -1,0 +1,267 @@
+{
+  "Name": "Breach",
+  "Role": "Iniciador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Pós-Choque",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Breach equipa uma carga de fusão que pode ser disparada contra uma superfície, atravessando paredes e terrenos para atingir o outro lado. Ao alcançar seu destino, a carga inicia uma preparação antes de liberar duas explosões consecutivas em uma área cilíndrica.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,9 segundo"
+        },
+        {
+          "Name": "Alcance máximo de disparo",
+          "Value": "35 metros"
+        },
+        {
+          "Name": "Tempo de preparação da explosão",
+          "Value": "2,2 segundos"
+        },
+        {
+          "Name": "Quantidade de explosões",
+          "Value": "2"
+        },
+        {
+          "Name": "Intervalo entre explosões",
+          "Value": "0,6 segundo"
+        },
+        {
+          "Name": "Dano por explosão",
+          "Value": "80"
+        },
+        {
+          "Name": "Dano máximo total",
+          "Value": "160"
+        },
+        {
+          "Name": "Redução de dano em aliados",
+          "Value": "50%"
+        },
+        {
+          "Name": "Dano com redução por distância",
+          "Value": "Não possui"
+        },
+        {
+          "Name": "Comprimento da área",
+          "Value": "10 metros"
+        },
+        {
+          "Name": "Raio da área",
+          "Value": "3 metros"
+        }
+      ],
+      "Limitations": "A carga precisa atravessar uma superfície compatível. Nem todas as paredes e estruturas permitem sua utilização.\n\nOs 2,2 segundos de preparação permitem que adversários atentos tentem abandonar a área antes das explosões.\n\nA habilidade também pode atingir aliados e o próprio Breach, embora o dano recebido por eles seja reduzido.\n\nA habilidade possui somente duas explosões. Se o adversário escapar da área antes da segunda, poderá evitar parte do dano.\n\nDiferentemente de outras habilidades do Breach, o Pós-Choque não aplica Concussão nem impede diretamente a movimentação dos adversários.\n\nBreach precisa equipar a carga antes de dispará-la, o que impede uma ativação instantânea.",
+      "Tips": "Cada explosão causa dano aos jogadores atingidos, tornando a habilidade especialmente eficaz para eliminar adversários escondidos atrás de coberturas, expulsá-los de posições defensivas e impedir que permaneçam em determinados locais.\n\nO Pós-Choque também pode causar dano aos aliados e ao próprio Breach caso estejam dentro de sua área de efeito.\n\nOs 160 pontos representam o dano máximo acumulado quando um jogador recebe as duas explosões. O tempo de preparação de 2,2 segundos começa quando a carga alcança o outro lado da superfície, não necessariamente quando Breach aperta o botão de disparo.\n\nUtilize o Pós-Choque em posições onde os inimigos costumam permanecer protegidos, obrigando-os a abandonar seus esconderijos ou arriscar receber dano.\n\nDispare a carga na posição da Spike quando um adversário estiver tentando desarmá-la, ou plantando a Spike, dificultando a conclusão da ação.\n\nUtilize em corredores estreitos, pois locais com poucas rotas de fuga dificultam que os adversários escapem das duas explosões.\n\nUtilize a Falha Tectônica ou a Onda Trovejante antes do Pós-Choque para dificultar a fuga dos adversários.\n\nProcure eliminar adversários sem precisar expor seu próprio corpo, utilizando superfícies como proteção.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Breach/Images/PosChoque.png",
+      "VideoUrl": "https://www.youtube.com/embed/vLhDEhDaO10?autoplay=1&mute=1&loop=1&playlist=vLhDEhDaO10&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Estopim",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Breach equipa uma carga ofuscante que pode ser disparada contra uma superfície para atravessá-la e explodir do outro lado. Quando detonada, a explosão aplica Cegueira a todos os jogadores que estiverem olhando em sua direção e dentro da linha de visão.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo por carga",
+          "Value": "250 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,1 segundo"
+        },
+        {
+          "Name": "Alcance máximo de disparo",
+          "Value": "35 metros"
+        },
+        {
+          "Name": "Profundidade máxima de penetração na parede",
+          "Value": "10 metros"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "2.400 unidades por segundo"
+        },
+        {
+          "Name": "Tempo de preparação (animação) após atravessar a parede",
+          "Value": "0,5 segundo"
+        },
+        {
+          "Name": "Duração máxima da Cegueira",
+          "Value": "2,25 segundos"
+        },
+        {
+          "Name": "Tempo para desequipar após o disparo",
+          "Value": "0,7 segundo"
+        },
+        {
+          "Name": "Dano",
+          "Value": "Não causa"
+        }
+      ],
+      "Limitations": "A carga precisa encontrar uma superfície que permita sua passagem. Nem toda posição ou obstáculo possibilita o disparo.\n\nA carga possui um limite de 10 metros para atravessar paredes.\n\nApós alcançar o outro lado, a carga demora aproximadamente 0,5 segundo para explodir, dando aos adversários uma pequena oportunidade de reagir.\n\nJogadores que não estiverem olhando para a explosão podem evitar a Cegueira.\n\nA duração da Cegueira diminui conforme o jogador está mais distante da explosão.\n\nA habilidade também pode afetar Breach e seus aliados.",
+      "Tips": "É uma habilidade de iniciação que permite surpreender adversários protegidos por paredes, dificultar a defesa de posições e criar oportunidades para que Breach e seus aliados avancem.\n\nDispare através de paredes para atingir jogadores que estejam protegendo ângulos ou posições defensivas.\n\nUtilize a habilidade antes de avançar com sua equipe para dificultar a reação dos defensores.\n\nUtilize a Cegueira para dificultar a reação dos adversários e, em seguida, pressione suas posições com o dano do Pós-Choque.\n\nEm espaços estreitos, a explosão pode dificultar bastante a movimentação e a reação dos adversários.\n\nNão tenha receio de utilizar as duas cargas para facilitar a entrada da equipe ou recuperar o controle de uma região.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Breach/Images/Estopim.png",
+      "VideoUrl": "https://www.youtube.com/embed/xaTmR4IBRWE?autoplay=1&mute=1&loop=1&playlist=xaTmR4IBRWE&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Falha Tectônica",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Breach equipa uma carga sísmica que pode ser carregada para aumentar a distância de alcance. Ao liberar a habilidade, ele provoca um terremoto que percorre o terreno em uma faixa reta, atravessando paredes e obstáculos.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8 segundo"
+        },
+        {
+          "Name": "Distância mínima da área",
+          "Value": "8 metros"
+        },
+        {
+          "Name": "Alcance máximo da área",
+          "Value": "56 metros"
+        },
+        {
+          "Name": "Largura da área",
+          "Value": "8 metros"
+        },
+        {
+          "Name": "Tempo para carregamento completo",
+          "Value": "1 segundo"
+        },
+        {
+          "Name": "Tempo de preparação antes da explosão",
+          "Value": "1,1 segundo"
+        },
+        {
+          "Name": "Duração da Concussão",
+          "Value": "2,5 segundos"
+        },
+        {
+          "Name": "Tempo para desequipar após o disparo",
+          "Value": "0,7 segundo"
+        },
+        {
+          "Name": "Recarga",
+          "Value": "50 segundos"
+        },
+        {
+          "Name": "Dano",
+          "Value": "Não causa"
+        }
+      ],
+      "Limitations": "Segurar o botão de disparo aumenta a distância percorrida pela habilidade. Sem carregamento, ela alcança uma distância menor.\n\nApós liberar a carga, existe um intervalo de aproximadamente 1,1 segundo antes de o terremoto atingir os jogadores, permitindo que adversários atentos tentem escapar.\n\nA habilidade percorre uma faixa reta, permitindo que adversários se posicionem fora de sua trajetória.\n\nA Concussão também pode atingir Breach e seus aliados.\n\nApós a utilização, é necessário aguardar 50 segundos para recuperar a carga.\n\nMesmo sob o efeito de Concussão, os jogadores adversários podem efetuar disparos.",
+      "Tips": "Todos os jogadores atingidos pela área recebem Concussão, ficando com a movimentação e a capacidade de reação prejudicadas temporariamente.\n\nA habilidade é ideal para iniciar confrontos, retirar adversários de posições defensivas e preparar avanços coordenados com a equipe.\n\nUtilize a habilidade antes de avançar com sua equipe para dificultar a reação dos defensores.\n\nAproveite a capacidade de atravessar terrenos e obstáculos para atingir jogadores protegidos.\n\nUtilize primeiro a Concussão para prejudicar os adversários e, em seguida, aproveite a Cegueira do Estopim para facilitar o avanço.\n\nUtilize carregamentos menores quando os adversários estiverem próximos e carregamentos completos para alcançar posições mais distantes.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Breach/Images/FalhaTectonica.png",
+      "VideoUrl": "https://www.youtube.com/embed/K2afnBpmY84?autoplay=1&mute=1&loop=1&playlist=K2afnBpmY84&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Onda Trovejante",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Breach equipa uma carga sísmica que, ao ser disparada, libera uma sequência de ondas de choque que percorrem o terreno em uma grande área à sua frente, atravessando paredes e obstáculos.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "8 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,1 segundo"
+        },
+        {
+          "Name": "Tempo de preparação do disparo",
+          "Value": "0,6 segundo"
+        },
+        {
+          "Name": "Comprimento da área",
+          "Value": "32 metros"
+        },
+        {
+          "Name": "Largura da área",
+          "Value": "18 metros"
+        },
+        {
+          "Name": "Distância inicial à frente de Breach",
+          "Value": "8 metros"
+        },
+        {
+          "Name": "Quantidade de ondas",
+          "Value": "8"
+        },
+        {
+          "Name": "Intervalo entre as ondas",
+          "Value": "0,255 segundo"
+        },
+        {
+          "Name": "Duração da Concussão",
+          "Value": "4 segundos"
+        },
+        {
+          "Name": "Distância de deslocamento vertical",
+          "Value": "Aproximadamente 7 metros"
+        },
+        {
+          "Name": "Tempo para desequipar após o disparo",
+          "Value": "0,4 segundo"
+        },
+        {
+          "Name": "Dano",
+          "Value": "Não causa"
+        }
+      ],
+      "Limitations": "A habilidade percorre uma faixa à frente de Breach. Jogadores posicionados fora dessa área não serão atingidos.\n\nA primeira parte da área começa aproximadamente 8 metros à frente de Breach, deixando uma pequena região próxima a ele sem cobertura da habilidade.\n\nExiste um intervalo entre a ativação e o início da propagação das ondas, permitindo que adversários atentos tentem escapar.\n\nA habilidade também pode atingir Breach e seus aliados, aplicando os mesmos efeitos.\n\nPor exigir 8 pontos de ultimate, é necessário escolher cuidadosamente o momento de utilização.\n\nOs jogadores atingidos são lançados para o alto, mas isso não garante uma eliminação. Os adversários ainda podem sobreviver e recuperar o controle após o efeito.\n\nMesmo sob o efeito de Concussão, os jogadores adversários podem efetuar disparos.",
+      "Tips": "Os jogadores atingidos são afetados por Concussão e lançados para o alto, perdendo temporariamente o controle da movimentação e ficando vulneráveis a ataques inimigos.\n\nA habilidade é especialmente útil para iniciar avanços, invadir bombsites, retirar adversários de posições defensivas e facilitar a retomada de regiões do mapa.\n\nUtilize a habilidade antes de entrar em um bombsite para dificultar a reação dos defensores.\n\nUtilize a Onda Trovejante para deslocar e atordoar adversários e, em seguida, aproveite o Estopim para dificultar ainda mais a reação deles.\n\nÉ uma excelente ferramenta para expulsar adversários de posições defensivas durante uma retomada.\n\nUtilize a habilidade mesmo quando os adversários estiverem protegidos atrás de paredes e obstáculos.\n\nAntes de ativar, considere a posição dos aliados e a direção da onda para evitar prejudicar sua própria equipe.\n\nOs adversários lançados para o alto ficam mais expostos, criando oportunidades para que sua equipe consiga eliminá-los.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Breach/Images/OndaTrovejante.png",
+      "VideoUrl": "https://www.youtube.com/embed/QOkDz-5e0C4?autoplay=1&mute=1&loop=1&playlist=QOkDz-5e0C4&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

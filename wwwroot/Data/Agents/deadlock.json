@@ -1,0 +1,303 @@
+{
+  "Name": "Deadlock",
+  "Role": "Sentinela",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Barreira de Rede",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "Deadlock lança um disco que cria barreiras de nanofios capazes de impedir a passagem de jogadores.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de implantação",
+          "Value": "1s"
+        },
+        {
+          "Name": "Tempo para fortalecimento",
+          "Value": "3s"
+        },
+        {
+          "Name": "Quantidade de orbes",
+          "Value": "1 central + até 4 laterais"
+        },
+        {
+          "Name": "Comprimento máximo das barreiras",
+          "Value": "10m"
+        },
+        {
+          "Name": "Vida inicial do orbe central",
+          "Value": "680 HP"
+        },
+        {
+          "Name": "Vida inicial dos orbes laterais",
+          "Value": "320 HP"
+        },
+        {
+          "Name": "Vida do orbe central fortalecido",
+          "Value": "1.200 HP"
+        },
+        {
+          "Name": "Vida dos orbes laterais fortalecidos",
+          "Value": "480 HP"
+        },
+        {
+          "Name": "Duração total",
+          "Value": "30s"
+        },
+        {
+          "Name": "Início da deterioração da estrutura",
+          "Value": "25s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "Não confirmado"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Sem limite de distância da Deadlock"
+        }
+      ],
+      "Limitations": "O disco precisa aterrissar em uma superfície horizontal válida para gerar as estruturas.\n\nA quantidade de orbes laterais depende do terreno. Caso não exista uma superfície horizontal adequada, determinado orbe não será criado.\n\nOs agentes não conseguem atravessar as paredes de nanofios, independentemente de serem aliados ou adversários.\n\nAs barreiras são transparentes e não bloqueiam a visão, os disparos de armas ou a passagem de habilidades.\n\nCada orbe possui sua própria resistência e pode ser destruído individualmente.\n\nDestruir um orbe lateral elimina somente o segmento de parede conectado a ele.\n\nAs estruturas começam com resistência reduzida e precisam de 3 segundos para atingir sua resistência máxima.\n\nA habilidade possui duração limitada de 30 segundos. Após 25 segundos, os orbes começam a perder vida até desaparecerem.\n\nA Barreira de Rede não causa dano nem aplica efeitos negativos aos agentes.",
+      "Tips": "Ao lançar o disco, ele gera um orbe central e até quatro orbes menores nas laterais, dependendo das características do terreno.\n\nApós a formação, os orbes se conectam por paredes transparentes de nanofios que impedem a passagem dos agentes. Cada orbe possui sua própria quantidade de vida e pode ser destruído individualmente.\n\nDepois de alguns segundos, as estruturas se fortalecem, aumentando sua resistência contra danos.\n\nA Barreira de Rede não funciona como uma parede convencional. Ela impede a movimentação dos agentes, mas permite que eles enxerguem e atirem através dela.\n\nDestruir o orbe central elimina todas as paredes e os orbes restantes.\n\nUtilize a barreira para impedir que adversários avancem por corredores e entradas importantes.\n\nObserve quais segmentos estão mais vulneráveis e utilize isso para dificultar a destruição completa da estrutura.\n\nUtilize o sensor Sônico para identificar adversários que tentem atravessar áreas próximas à barreira.\n\nComo os disparos atravessam as paredes, não fique exposto acreditando que estará protegido contra tiros.\n\nObserve as superfícies disponíveis para maximizar a quantidade de orbes e a extensão das barreiras.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/DeadLock/Images/BarreiraDeRede.png",
+      "VideoUrl": "https://www.youtube.com/embed/k4h9yXQLWwY?autoplay=1&mute=1&loop=1&playlist=k4h9yXQLWwY&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Sensor Sônico",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "Monitora uma área e dispara uma onda de Concussão quando detecta ruídos produzidos por adversários.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "2"
+        },
+        {
+          "Name": "Custo por carga",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Vida do sensor",
+          "Value": "20 HP"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de instalação",
+          "Value": "1,75s"
+        },
+        {
+          "Name": "Alcance máximo de posicionamento",
+          "Value": "14m"
+        },
+        {
+          "Name": "Altura máxima de posicionamento",
+          "Value": "4,5m"
+        },
+        {
+          "Name": "Área de detecção (comprimento)",
+          "Value": "9m"
+        },
+        {
+          "Name": "Área de detecção (largura)",
+          "Value": "8m"
+        },
+        {
+          "Name": "Área de detecção (profundidade)",
+          "Value": "2m"
+        },
+        {
+          "Name": "Tempo de preparação após detecção",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Duração da Concussão",
+          "Value": "2,5s"
+        },
+        {
+          "Name": "Distância máxima de recolhimento",
+          "Value": "27m"
+        },
+        {
+          "Name": "Tempo de recolhimento",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Alcance máximo de funcionamento",
+          "Value": "Sem limite de distância de Deadlock"
+        }
+      ],
+      "Limitations": "O sensor precisa ser instalado em uma superfície vertical válida.\n\nExiste uma restrição de altura de 4,5m para posicionamento.\n\nInimigos que caminham ou permanecem agachados podem atravessar sua área sem ativá-lo, desde que não produzam ruídos detectáveis.\n\nO dispositivo possui 20 HP e pode ser destruído.\n\nQuando um inimigo entra na área que será atingida pela Concussão, o sensor fica visível com contorno vermelho, permitindo que tentem destruí-lo.\n\nA Concussão pode atingir aliados também.\n\nO sensor é desativado quando Deadlock morre ou sofre Supressão.\n\nPode ser recolhido a até 27m, recuperando a carga sem esperar recarga.",
+      "Tips": "Deadlock equipa e instala o sensor em uma superfície vertical válida. Ele permanece camuflado e ativo até ser destruído, recolhido ou desativado.\n\nDetecta ruídos significativos de inimigos na área, inicia uma breve preparação e libera uma onda de Concussão.\n\nO efeito atinge qualquer agente na área, inclusive aliados.\n\nDetecta passos de corrida, saltos, disparos, recargas e interações com a Spike.\n\nInstale sensores em passagens utilizadas por adversários.\n\nUtilize a barreira para dificultar a movimentação dos inimigos enquanto o sensor monitora a área.\n\nPosicione os sensores próximos de locais onde adversários provavelmente precisarão correr ou disparar.\n\nQuando o sensor detectar um inimigo, aproveite a Concussão para surpreendê-lo.\n\nAlterne os locais de instalação para evitar que sua posição se torne previsível.\n\nSe a equipe mudar de posição, recupere os sensores para utilizá-los em outra região.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/DeadLock/Images/SensorSonico.png",
+      "VideoUrl": "https://www.youtube.com/embed/VWw9EecglHA?autoplay=1&mute=1&loop=1&playlist=VWw9EecglHA&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "GravNet",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "Deadlock equipa uma granada GravNet e pode lançá-la utilizando o disparo principal ou o disparo alternativo, que realiza um arremesso mais curto.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "0,8s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de preparação após aterrissar",
+          "Value": "0,4s"
+        },
+        {
+          "Name": "Raio da área de efeito",
+          "Value": "6,5m"
+        },
+        {
+          "Name": "Diâmetro da área de efeito",
+          "Value": "13m"
+        },
+        {
+          "Name": "Redução da velocidade de movimento",
+          "Value": "70%"
+        },
+        {
+          "Name": "Velocidade de movimento restante",
+          "Value": "30%"
+        },
+        {
+          "Name": "Duração da rede",
+          "Value": "Até ser removida"
+        },
+        {
+          "Name": "Tempo para remover a rede",
+          "Value": "1,5s"
+        },
+        {
+          "Name": "Recarga após utilização",
+          "Value": "50s"
+        }
+      ],
+      "Limitations": "A granada precisa atingir uma superfície horizontal para detonar.\n\nA rede pode atingir adversários e aliados.\n\nA habilidade possui recarga de 50 segundos após o uso.",
+      "Tips": "Ao tocar uma superfície horizontal, a granada detona e libera uma rede gravitacional em uma área circular.\n\nTodos os agentes atingidos são obrigados a agachar e sofrem uma redução significativa de velocidade. Para escapar, precisam executar uma ação manual de remoção da rede, que demora 1,5s e emite um sinal sonoro.\n\nA área possui raio de 6,5m.\n\nO movimento dos agentes atingidos é limitado a 30% da velocidade normal.\n\nOs agentes presos não conseguem pular normalmente enquanto estiverem sob o efeito da rede.\n\nA rede não possui uma duração máxima fixa: Ela permanece até que o jogador a remova.\n\nA remoção exige executar uma ação durante 1,5s.\n\nA remoção produz um sinal sonoro.\n\nUtilize o sensor para identificar adversários e a GravNet para dificultar sua movimentação.\n\nA redução de velocidade e a obrigação de agachar tornam os adversários mais vulneráveis.\n\nO disparo secundário permite lançar a granada por baixo para alcançar espaços menores.\n\nOs agentes presos têm menos possibilidades de escapar de granadas e habilidades ofensivas.\n\nO sinal sonoro permite identificar tentativas de escapar.\n\nA habilidade também afeta aliados, portanto tenha cuidado.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/DeadLock/Images/GravNet.png",
+      "VideoUrl": "https://www.youtube.com/embed/nsWCeS_9YJI?autoplay=1&mute=1&loop=1&playlist=nsWCeS_9YJI&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Aniquilação",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "Deadlock equipa um Acelerador de Nanofios que dispara uma onda de nanofios em linha reta. O primeiro inimigo atingido é aprisionado em um casulo e arrastado por um caminho de nanofios.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "7 pontos de Ultimate"
+        },
+        {
+          "Name": "Tempo de equipagem",
+          "Value": "1,1s"
+        },
+        {
+          "Name": "Tempo de re-equipagem",
+          "Value": "0,7s"
+        },
+        {
+          "Name": "Tempo de preparação do disparo",
+          "Value": "0,5s"
+        },
+        {
+          "Name": "Tempo máximo para disparar",
+          "Value": "10s"
+        },
+        {
+          "Name": "Alcance máximo do projétil",
+          "Value": "40m"
+        },
+        {
+          "Name": "Velocidade do projétil",
+          "Value": "82,5m/s"
+        },
+        {
+          "Name": "Raio de captura",
+          "Value": "3m"
+        },
+        {
+          "Name": "Quantidade máxima de ricochetes",
+          "Value": "1"
+        },
+        {
+          "Name": "Vida do casulo",
+          "Value": "600 HP"
+        },
+        {
+          "Name": "Duração do aprisionamento",
+          "Value": "7s"
+        },
+        {
+          "Name": "Tempo de desequipagem",
+          "Value": "0,25s"
+        }
+      ],
+      "Limitations": "Adversários podem libertar um companheiro causando 600 de dano ao casulo.\n\nO projétil percorre no máximo 40m.\n\nO projétil pode ricochetear uma única vez.",
+      "Tips": "O inimigo não pode se mover, utilizar armas ou habilidades enquanto estiver preso. O casulo pode ser destruído pelos aliados do alvo, libertando-o antes do término do efeito.\n\nSe o casulo não for destruído, o inimigo será eliminado ao fim do aprisionamento. Desde o Patch 9.10, a eliminação acontece mesmo que o alvo não chegue ao final do trajeto.\n\nA habilidade captura o primeiro inimigo que entrar em contato com a onda.\n\nApós equipar o acelerador, Deadlock tem 10s para disparar.\n\nO alvo permanece preso por até 7s, caso o casulo não seja destruído.\n\nO caminho percorrido pelo casulo não precisa estar livre de obstáculos para que o efeito continue.\n\nUtilize a habilidade quando os adversários estiverem isolados ou longe de seus companheiros, dificultando a destruição do casulo.\n\nUtilize paredes para alterar a trajetória e alcançar inimigos escondidos atrás de obstáculos.\n\nSe um inimigo for capturado, impeça que seus companheiros tenham uma linha de tiro livre para destruir o casulo.\n\nA habilidade pode retirar um adversário importante de uma região, mesmo que ele seja libertado posteriormente.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/DeadLock/Images/Aniquilacao.png",
+      "VideoUrl": "https://www.youtube.com/embed/mFQyyWwW-cQ?autoplay=1&mute=1&loop=1&playlist=mFQyyWwW-cQ&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

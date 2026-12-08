@@ -1,0 +1,357 @@
+{
+  "Name": "Viper",
+  "Role": "Controlador",
+  "Description": "",
+  "Abilities": [
+    {
+      "Name": "Toxina",
+      "Key": "Passiva",
+      "IsPassive": true,
+      "Description": "A toxina da Viper inflige Deterioração contínua quando inimigos entram em contato. Recarrega combustível passivamente ao longo do tempo.",
+      "Statistics": [
+        {
+          "Name": "Combustível máximo",
+          "Value": "100"
+        },
+        {
+          "Name": "Combustível inicial por rodada",
+          "Value": "100"
+        },
+        {
+          "Name": "Combustível mínimo para ativação",
+          "Value": "30"
+        },
+        {
+          "Name": "Consumo com uma fumaça ativa",
+          "Value": "8,33 por segundo"
+        },
+        {
+          "Name": "Consumo com duas fumaças ativas",
+          "Value": "12,5 por segundo"
+        },
+        {
+          "Name": "Regeneração de combustível",
+          "Value": "3,33 por segundo"
+        },
+        {
+          "Name": "Tempo para regenerar de 0 a 100",
+          "Value": "30 s"
+        },
+        {
+          "Name": "Deterioração inicial",
+          "Value": "10 HP"
+        },
+        {
+          "Name": "Deterioração adicional",
+          "Value": "10 HP por segundo"
+        },
+        {
+          "Name": "Atraso para iniciar a recuperação após sair da toxina",
+          "Value": "1,5 s"
+        },
+        {
+          "Name": "Recuperação da vida deteriorada",
+          "Value": "25 HP por segundo"
+        }
+      ],
+      "Limitations": "O combustível é compartilhado entre a Nuvem Venenosa e a Cortina Tóxica. Utilizar as duas simultaneamente aumenta o consumo em 50% em relação ao uso de apenas uma.\n\nAs fumaças não podem ser ativadas quando a reserva está abaixo de 30 unidades.\n\nQuando o combustível chega a zero, as fumaças são desativadas automaticamente.\n\nA Deterioração não causa uma eliminação diretamente: Ela reduz temporariamente a vida dos inimigos, que pode ser recuperada depois que deixam a área afetada.\n\nA passiva de Deterioração não é aplicada pela Mordida de Cobra (C), pois essa habilidade possui seu próprio efeito de dano e Vulnerável.",
+      "Tips": "A passiva possui duas funções fundamentais:\n\nCombustível: Viper possui uma reserva compartilhada que alimenta a Nuvem Venenosa (Q) e a Cortina Tóxica (E). Essa reserva se recupera automaticamente quando não está sendo consumida.\n\nDeterioração: Inimigos atingidos pela Nuvem Venenosa, Cortina Tóxica ou Poço Peçonhento sofrem redução temporária de vida, que aumenta enquanto permanecem expostos à toxina.\n\nAliados da Viper não sofrem Deterioração causada pelas fumaças dela.\n\nAdministre o combustível para evitar que a Viper fique sem fumaça durante momentos importantes da rodada.\n\nEvite manter a Nuvem Venenosa e a Cortina Tóxica ativadas simultaneamente sem necessidade, pois isso aumenta consideravelmente o consumo.\n\nUtilize a Deterioração para enfraquecer os inimigos antes de enfrentá-los, criando vantagem nos confrontos.\n\nAproveite o atraso de 1,5 segundo antes da recuperação da vida deteriorada para pressionar inimigos que acabaram de sair da fumaça.\n\nLembre-se de que a Deterioração afeta a vida dos inimigos mesmo quando eles possuem escudos.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Viper/Images/Toxina.png",
+      "VideoUrl": "https://www.youtube.com/embed/rGSOFuEwetE?autoplay=1&mute=1&loop=1&playlist=rGSOFuEwetE&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Mordida de Cobra",
+      "Key": "C",
+      "IsPassive": false,
+      "Description": "EQUIPE um lançador químico. DISPARE para lançar uma cápsula que se rompe ao atingir o chão, criando uma área química persistente que causa dano e aplica Vulnerável.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "300 créditos"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,7 s"
+        },
+        {
+          "Name": "Duração da área química",
+          "Value": "6,5 s"
+        },
+        {
+          "Name": "Raio da área química",
+          "Value": "4,5 m"
+        },
+        {
+          "Name": "Dano por segundo",
+          "Value": "12,5 HP"
+        },
+        {
+          "Name": "Intervalo entre aplicações de dano",
+          "Value": "0,08 s"
+        },
+        {
+          "Name": "Dano total aproximado",
+          "Value": "76–79 HP"
+        },
+        {
+          "Name": "Dano total com Vulnerável",
+          "Value": "152–158 HP"
+        },
+        {
+          "Name": "Duração de Vulnerável",
+          "Value": "2 s após sair da área"
+        },
+        {
+          "Name": "Dano contra objetos não jogadores",
+          "Value": "50% do dano normal"
+        }
+      ],
+      "Limitations": "A cápsula precisa atingir uma superfície válida para criar a área química.\n\nA área possui duração limitada de 6,5 segundos, desaparecendo automaticamente após esse período.\n\nInimigos que saem da área continuam com Vulnerável por mais 2 segundos, mas deixam de receber o dano contínuo da poça.\n\nA habilidade também pode causar dano a aliados que permaneçam na área, portanto é necessário cuidado ao utilizá-la próximo da equipe.\n\nO dano contra objetos não jogadores é reduzido para 50% do valor normal.",
+      "Tips": "A Mordida de Cobra é uma habilidade de controle de área. Ao atingir uma superfície válida, a cápsula se rompe e espalha uma poça química circular. Inimigos que entram na área recebem dano contínuo e o efeito Vulnerável, que faz com que recebam o dobro de dano de todas as fontes enquanto o efeito estiver ativo.\n\nUtilize a Mordida de Cobra para impedir que inimigos avancem por passagens estreitas ou permaneçam em posições importantes.\n\nCombine a habilidade com Vulnerável para aumentar o dano causado por seus disparos e pelas demais fontes de dano da equipe.\n\nAproveite o efeito para atrasar desarmes da Spike, obrigando os adversários a esperar a área química desaparecer.\n\nAprenda alinhamentos em diferentes mapas para atingir posições estratégicas sem precisar se expor.\n\nEvite desperdiçar a habilidade muito cedo, pois Viper possui apenas uma carga por rodada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Viper/Images/MordidadeCobra.png",
+      "VideoUrl": "https://www.youtube.com/embed/FxQsiG8E840?autoplay=1&mute=1&loop=1&playlist=FxQsiG8E840&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Nuvem Venenosa",
+      "Key": "Q",
+      "IsPassive": false,
+      "Description": "EQUIPE um emissor de gás. DISPARE para lançar o dispositivo. Use o DISPARO ALTERNATIVO para arremessá-lo por baixo. REATIVE a habilidade para criar uma nuvem de gás tóxico que causa Deterioração aos inimigos dentro dela, consumindo combustível. O dispositivo pode ser recolhido durante a Fase de Compra.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "200 créditos"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,7 s"
+        },
+        {
+          "Name": "Alcance de recolhimento na Fase de Compra",
+          "Value": "4 m"
+        },
+        {
+          "Name": "Tempo de preparação da fumaça",
+          "Value": "1,75 s"
+        },
+        {
+          "Name": "Tempo para expansão completa",
+          "Value": "1 s"
+        },
+        {
+          "Name": "Raio da fumaça",
+          "Value": "4,5 m"
+        },
+        {
+          "Name": "Duração máxima com uma fumaça ativa",
+          "Value": "12 s"
+        },
+        {
+          "Name": "Combustível mínimo para ativação",
+          "Value": "30"
+        },
+        {
+          "Name": "Tempo de recarga após desativação",
+          "Value": "5 s"
+        },
+        {
+          "Name": "Tempo de desativação da fumaça",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Atraso antes do consumo de combustível",
+          "Value": "0,5 s"
+        }
+      ],
+      "Limitations": "O emissor precisa atingir uma superfície válida para permanecer posicionado.\n\nO dispositivo não pode ser recolhido depois do início da rodada. O recolhimento é permitido somente durante a Fase de Compra.\n\nA fumaça consome o combustível compartilhado com a Cortina Tóxica. Quando o combustível chega a zero, a nuvem é desativada automaticamente.\n\nÉ necessário possuir pelo menos 30 unidades de combustível para ativar a fumaça.\n\nApós desativar a nuvem, existe um intervalo de 5 segundos antes de poder ativá-la novamente.",
+      "Tips": "A Nuvem Venenosa é uma habilidade de fumaça reutilizável. Viper lança um emissor que permanece no local durante a rodada. Ao reativá-lo, o dispositivo cria uma esfera de gás tóxico que bloqueia a visão e aplica a passiva Toxina aos inimigos que entram em contato.\n\nA habilidade compartilha o combustível com a Cortina Tóxica (E).\n\nPosicione o emissor em locais estratégicos antes do início dos confrontos para criar fumaças que bloqueiem a visão dos adversários.\n\nUtilize o disparo alternativo para realizar lançamentos curtos e posicionar o dispositivo com maior precisão.\n\nAproveite a possibilidade de reativar a habilidade várias vezes durante a rodada, desde que exista combustível suficiente.\n\nCombine a Nuvem Venenosa com a Cortina Tóxica para bloquear diferentes ângulos simultaneamente, mas controle o consumo de combustível.\n\nUtilize a fumaça para dificultar a entrada dos adversários e aproveitar a Deterioração aplicada pela passiva Toxina.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Viper/Images/NuvemVenenosa.png",
+      "VideoUrl": "https://www.youtube.com/embed/f_Kh8n7u-yY?autoplay=1&mute=1&loop=1&playlist=f_Kh8n7u-yY&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Cortina Tóxica",
+      "Key": "E",
+      "IsPassive": false,
+      "Description": "EQUIPE um lançador de emissores de gás que atravessa terrenos. DISPARE para posicionar uma longa linha de emissores de gás. REATIVE a habilidade para criar uma alta parede de gás tóxico que causa Deterioração aos inimigos que a atravessam, consumindo combustível. Essa habilidade pode ser REUTILIZADA mais de uma vez.",
+      "Statistics": [
+        {
+          "Name": "Cargas",
+          "Value": "1"
+        },
+        {
+          "Name": "Custo",
+          "Value": "Gratuito"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "0,7 s"
+        },
+        {
+          "Name": "Comprimento máximo da parede",
+          "Value": "60 m"
+        },
+        {
+          "Name": "Altura da parede",
+          "Value": "4 m"
+        },
+        {
+          "Name": "Distância entre emissores",
+          "Value": "2 m"
+        },
+        {
+          "Name": "Quantidade máxima de emissores",
+          "Value": "30"
+        },
+        {
+          "Name": "Tempo de preparação inicial",
+          "Value": "0,5 s"
+        },
+        {
+          "Name": "Tempo para formar a parede completa",
+          "Value": "1,55 s"
+        },
+        {
+          "Name": "Tempo para desativar",
+          "Value": "0,8 s"
+        },
+        {
+          "Name": "Tempo de recarga após desativação",
+          "Value": "5 s"
+        },
+        {
+          "Name": "Tempo de recarga após ativação",
+          "Value": "2 s"
+        },
+        {
+          "Name": "Consumo de combustível com uma fumaça ativa",
+          "Value": "8,33 por segundo"
+        },
+        {
+          "Name": "Consumo de combustível com duas fumaças ativas",
+          "Value": "12,5 por segundo"
+        }
+      ],
+      "Limitations": "A parede depende do posicionamento dos emissores. Terrenos e obstáculos podem alterar a trajetória e a distribuição dos dispositivos.\n\nA Cortina Tóxica não pode ser reposicionada depois que os emissores são lançados.\n\nA habilidade consome o mesmo combustível da Nuvem Venenosa. Utilizar ambas simultaneamente aumenta o consumo.\n\nÉ necessário possuir pelo menos 30 unidades de combustível para ativar a parede.\n\nApós desativar a parede, existe um intervalo de 5 segundos antes de poder ativá-la novamente.\n\nA parede bloqueia a visão, mas não bloqueia projéteis nem disparos.\n\nInimigos que atravessam a parede sofrem Deterioração, conforme a passiva Toxina.",
+      "Tips": "A Cortina Tóxica permite que Viper bloqueie a visão dos adversários criando uma parede vertical de gás. O projétil atravessa terrenos e posiciona emissores ao longo de sua trajetória. Depois de posicionados, os emissores permanecem no mapa e podem ser ativados ou desativados repetidamente durante a rodada.\n\nPosicione a parede de maneira que bloqueie vários ângulos de visão simultaneamente, dificultando a defesa adversária.\n\nUtilize a Cortina Tóxica para dividir áreas de combate e permitir que sua equipe avance com mais segurança.\n\nEvite ativar a parede muito cedo, pois o combustível pode acabar antes do momento mais importante da rodada.\n\nCombine a Cortina Tóxica com a Nuvem Venenosa para criar bloqueios de visão em diferentes posições.\n\nAprenda alinhamentos específicos de cada mapa para aproveitar o alcance máximo de 60 metros.\n\nLembre-se de que a parede pode ser desativada e reativada, permitindo adaptar o controle de visão conforme o andamento da rodada.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Viper/Images/CortinaToxica.png",
+      "VideoUrl": "https://www.youtube.com/embed/i-MWXuLMn9U?autoplay=1&mute=1&loop=1&playlist=i-MWXuLMn9U&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    },
+    {
+      "Name": "Poço Peçonhento",
+      "Key": "X",
+      "IsPassive": false,
+      "Description": "EQUIPE um pulverizador químico. DISPARE para espalhar uma nuvem química em todas as direções ao redor de Viper, criando uma grande nuvem que causa Visão Turva nos jogadores e Deterioração na vida dos inimigos dentro dela. SEGURE a tecla da habilidade para dispersar a nuvem antecipadamente.",
+      "Statistics": [
+        {
+          "Name": "Custo",
+          "Value": "9 pontos de ultimate"
+        },
+        {
+          "Name": "Tempo para equipar",
+          "Value": "0,5 s"
+        },
+        {
+          "Name": "Tempo para desequipar",
+          "Value": "1,35 s"
+        },
+        {
+          "Name": "Alcance máximo para posicionar o centro",
+          "Value": "7,25 m"
+        },
+        {
+          "Name": "Tempo de preparação",
+          "Value": "1 s"
+        },
+        {
+          "Name": "Tempo de expansão",
+          "Value": "5 s"
+        },
+        {
+          "Name": "Tempo total para formação",
+          "Value": "6 s"
+        },
+        {
+          "Name": "Raio máximo da nuvem",
+          "Value": "Aproximadamente 9 m"
+        },
+        {
+          "Name": "Raio de visão de inimigos",
+          "Value": "8,1 m"
+        },
+        {
+          "Name": "Tempo máximo fora da nuvem",
+          "Value": "8 s"
+        },
+        {
+          "Name": "Regeneração da integridade",
+          "Value": "4% por segundo"
+        },
+        {
+          "Name": "Tempo para dispersão manual",
+          "Value": "3,25 s"
+        },
+        {
+          "Name": "Deterioração inicial dentro da nuvem",
+          "Value": "30 HP"
+        },
+        {
+          "Name": "Deterioração contínua",
+          "Value": "10 HP por segundo"
+        }
+      ],
+      "Limitations": "Viper precisa permanecer dentro da nuvem para mantê-la ativa indefinidamente.\n\nAo sair da área, começa uma contagem regressiva de 8 segundos. Se não retornar antes do término, o Poço Peçonhento desaparece.\n\nA habilidade precisa de uma superfície horizontal válida para ser posicionada.\n\nA nuvem leva aproximadamente 6 segundos para se formar completamente, deixando Viper vulnerável durante a preparação.\n\nA Deterioração não substitui dano direto de armas e habilidades. Ela reduz temporariamente a vida dos inimigos, mas não pode eliminá-los sozinha.\n\nInimigos dentro da nuvem recebem um contorno vermelho quando entram no alcance de visão de Viper. Isso não significa que ela consiga enxergar através de toda a nuvem.",
+      "Tips": "O Poço Peçonhento é uma habilidade de controle de território. Viper cria uma extensa nuvem tóxica ao seu redor, dificultando a visão dos adversários e aplicando Deterioração continuamente aos inimigos que permanecem dentro dela.\n\nEnquanto Viper permanece dentro da nuvem, ela continua ativa. Caso Viper saia, começa uma contagem regressiva para o desaparecimento da habilidade. Se retornar antes do término, a integridade da nuvem é restaurada.\n\nViper pode dispersar a nuvem antecipadamente segurando a tecla da habilidade.\n\nA habilidade prejudica a visibilidade de aliados e inimigos, mas a Deterioração é aplicada aos adversários.\n\nUtilize o Poço Peçonhento para proteger a Spike após o plantio, dificultando a retomada do local pelos adversários.\n\nProcure posicionar a habilidade em áreas que ofereçam cobertura e opções de movimentação para Viper.\n\nAproveite o contorno vermelho dos inimigos para identificar movimentações dentro da nuvem.\n\nEvite permanecer em posições previsíveis, pois os adversários podem utilizar habilidades e disparos para tentar localizar Viper.\n\nSe precisar sair da nuvem para enfrentar um inimigo ou reposicionar-se, lembre-se do limite de 8 segundos para retornar.\n\nCombine o Poço Peçonhento com a Nuvem Venenosa e a Cortina Tóxica para dificultar ainda mais a visão e a movimentação dos adversários.",
+      "Damage": "",
+      "Duration": "",
+      "Cooldown": "",
+      "Charges": "",
+      "Range": "",
+      "IconPath": "",
+      "ImagePath": "Resources/Agents/Viper/Images/PocoPeconhento.png",
+      "VideoUrl": "https://www.youtube.com/embed/XaiDtN11sV0?autoplay=1&mute=1&loop=1&playlist=XaiDtN11sV0&controls=0&disablekb=1&fs=0&rel=0&iv_load_policy=3"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿@using NerdVal.Web.Models
+
+<h2>Habilidades</h2>
+
+<ul class="ability-list">
+    @foreach (var ability in Abilities)
+    {
+        <li>
+            <button class="ability-item @(SelectedAbility == ability ? "selected" : "")"
+                    @onclick="() => OnAbilitySelected.InvokeAsync(ability)">
+
+                <span class="ability-name">@ability.Name</span>
+                <span class="ability-key">@ability.Key</span>
+
+            </button>
+        </li>
+    }
+</ul>
+
+@code {
+    [Parameter]
+    public List<Ability> Abilities { get; set; } = new();
+
+    [Parameter]
+    public Ability? SelectedAbility { get; set; }
+
+    [Parameter]
+    public EventCallback<Ability> OnAbilitySelected { get; set; }
+}

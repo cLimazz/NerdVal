@@ -1,0 +1,77 @@
+﻿@using NerdVal.Web.Models
+
+@if (Ability is not null)
+{
+    <div class="ability-details">
+
+        <header class="ability-details-header">
+            <h2>@Ability.Name</h2>
+            <span class="ability-details-key">@Ability.Key</span>
+        </header>
+
+        <div class="ability-media">
+
+            @if (!string.IsNullOrWhiteSpace(Ability.ImagePath))
+            {
+                <img src="@Ability.ImagePath"
+                     alt="@Ability.Name"
+                     class="ability-image" />
+            }
+
+            @if (!string.IsNullOrWhiteSpace(Ability.VideoUrl))
+            {
+                <iframe @key="Ability"
+                        src="@Ability.VideoUrl"
+                        title="@Ability.Name"
+                        class="ability-youtube"
+                        allow="autoplay; encrypted-media; picture-in-picture"
+                        allowfullscreen>
+                </iframe>
+            }
+
+        </div>
+
+        <section class="ability-description">
+            <p>@Ability.Description</p>
+        </section>
+
+        @if (Ability.Statistics.Count > 0)
+        {
+            <section class="ability-section">
+                <h3>Estatísticas</h3>
+
+                <ul class="statistics-list">
+                    @foreach (var statistic in Ability.Statistics)
+                    {
+                        <li>
+                            <strong>@statistic.Name:</strong>
+                            <span>@statistic.Value</span>
+                        </li>
+                    }
+                </ul>
+            </section>
+        }
+
+        @if (!string.IsNullOrWhiteSpace(Ability.Limitations))
+        {
+            <section class="ability-section">
+                <h3>Limitações</h3>
+                <p class="ability-text">@Ability.Limitations</p>
+            </section>
+        }
+
+        @if (!string.IsNullOrWhiteSpace(Ability.Tips))
+        {
+            <section class="ability-section">
+                <h3>Dicas</h3>
+                <p class="ability-text">@Ability.Tips</p>
+            </section>
+        }
+
+    </div>
+}
+
+@code {
+    [Parameter]
+    public Ability? Ability { get; set; }
+}

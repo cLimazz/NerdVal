@@ -1,0 +1,39 @@
+﻿@using NerdVal.Web.Models
+
+<h2>Agentes</h2>
+
+<div class="agent-search">
+    <input type="text"
+           @bind="searchText"
+           @bind:event="oninput"
+           placeholder="Pesquisar agente..." />
+</div>
+
+<ul class="agent-list">
+    @foreach (var agent in FilteredAgents)
+    {
+        <li>
+            <button class="agent-item @(SelectedAgent == agent ? "selected" : "")"
+                    @onclick="() => OnAgentSelected.InvokeAsync(agent)">
+                @agent.Name
+            </button>
+        </li>
+    }
+</ul>
+
+@code {
+    [Parameter]
+    public List<Agent> Agents { get; set; } = new();
+
+    [Parameter]
+    public Agent? SelectedAgent { get; set; }
+
+    [Parameter]
+    public EventCallback<Agent> OnAgentSelected { get; set; }
+
+    private string searchText = string.Empty;
+
+    private IEnumerable<Agent> FilteredAgents =>
+        Agents.Where(agent =>
+            agent.Name.Contains(searchText, StringComparison.OrdinalIgnoreCase));
+}

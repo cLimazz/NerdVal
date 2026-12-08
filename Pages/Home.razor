@@ -1,0 +1,118 @@
+﻿@page "/"
+@using NerdVal.Web.Models
+@using NerdVal.Web.Services
+@using NerdVal.Web.Components
+
+@inject AgentService AgentService
+
+<PageTitle>NerdVal</PageTitle>
+
+<div class="nerdval-page">
+
+    <header class="nerdval-header">
+        <h1>NerdVal</h1>
+        <p>Enciclopédia de agentes e habilidades do Valorant</p>
+
+        <div class="project-info">
+            <span class="project-patch">PATCH 13.10</span>
+            <span class="project-author">Feito por Cainã Lima</span>
+        </div>
+    </header>
+
+    @if (agents is null)
+    {
+        <p>Carregando agentes...</p>
+    }
+    else
+    {
+        <div class="nerdval-layout">
+
+            <aside class="agents-panel">
+
+                <AgentList Agents="agents"
+                           SelectedAgent="selectedAgent"
+                           OnAgentSelected="SelectAgent" />
+            </aside>
+
+            <section class="abilities-panel">
+
+                @if (selectedAgent is not null)
+                {
+                    <div class="agent-heading">
+                        <h2>@selectedAgent.Name</h2>
+                        <p>@selectedAgent.Role</p>
+                    </div>
+
+                    <AbilityList Abilities="selectedAgent.Abilities"
+                                 SelectedAbility="selectedAbility"
+                                 OnAbilitySelected="SelectAbility" />
+
+                    @if (selectedAbility is null)
+                    {
+                        <div class="empty-state">
+                            <p>Selecione uma habilidade para visualizar seus detalhes.</p>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="empty-state">
+                        <h2>Selecione um agente</h2>
+                        <p>Escolha um agente na lista à esquerda para visualizar suas habilidades.</p>
+                    </div>
+                }
+
+            </section>
+
+            <main class="details-panel">
+
+                @if (selectedAbility is not null)
+                {
+                    <AbilityDetails Ability="selectedAbility" />
+                }
+                else
+                {
+                    <div class="welcome-state">
+                        <h2>Bem-vindo ao NerdVal</h2>
+
+                        <p>
+                            Sua enciclopédia de agentes e habilidades do Valorant.
+                        </p>
+
+                        <p>
+                            Explore os agentes, consulte suas habilidades e encontre
+                            informações detalhadas sobre estatísticas, limitações e dicas.
+                        </p>
+
+                        <span>Selecione um agente e uma habilidade para começar.</span>
+                    </div>
+                }
+
+            </main>
+
+        </div>
+    }
+
+</div>
+
+@code {
+    private List<Agent>? agents;
+    private Agent? selectedAgent;
+    private Ability? selectedAbility;
+
+    protected override async Task OnInitializedAsync()
+    {
+        agents = await AgentService.GetAllAgentsAsync();
+    }
+
+    private void SelectAgent(Agent agent)
+    {
+        selectedAgent = agent;
+        selectedAbility = null;
+    }
+
+    private void SelectAbility(Ability ability)
+    {
+        selectedAbility = ability;
+    }
+}

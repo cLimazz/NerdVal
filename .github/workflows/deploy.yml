@@ -1,0 +1,56 @@
+
+name: Deploy NerdVal to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v6
+
+      - name: Configurar .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Publicar NerdVal
+        run: dotnet publish NerdVal.Web.csproj -c Release
+
+      - name: Ajustar caminho do site
+        run: |
+          sed -i 's|<base href="/" />|<base href="/NerdVal/" />|' bin/Release/net10.0/publish/wwwroot/index.html
+          cp bin/Release/net10.0/publish/wwwroot/index.html bin/Release/net10.0/publish/wwwroot/404.html
+          touch bin/Release/net10.0/publish/wwwroot/.nojekyll
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+
+      - name: Enviar arquivos publicados
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: bin/Release/net10.0/publish/wwwroot
+
+      - name: Implantar site
+        id: deployment
+        uses: actions/deploy-pages@v4
